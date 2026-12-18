@@ -2,7 +2,7 @@
 
 这里保存小组的 SPL → LLVM IR 编译器、测试程序、测量数据和答辩笔记。**线上 AC 版在 [balanced](balanced/)，后续实验与它分目录保存。** 截止时间见[课程任务书](project6%28Chinese%29.pdf)。OJ 以最后一次成功的完整提交为准，全组共用提交额度。
 
-**最新进展**　先读 [Stream40 实测与答辩](stream40/实测与答辩.md)。这版专门处理变长分段、双路归并和不规则行访问，保留了此前未变化的 29 题和 B04 的三个近似程序作为固定对照。[逐题表](stream40/comparison.csv)、[输入分布实验](stream40/distributions.csv)与[分档情景](stream40/scenarios.csv)均可复算。20:35 的线上成绩暂估 30/50，40+ 有待验证。
+**最新进展**　先读 [Relay40 实测与答辩](relay40/实测与答辩.md)。[最终 43 题复测](relay40/final.csv)中，固定 29 题的几何平均相对 Stream40 提高 5.64%，相对 Fusion40 提高 2.61%。原先队友优势最大的六题仍落后 8.03%。B04 三道近似程序保持之前的表现。21:24 线上暂估 30/50，40+ 有待验证。
 
 [队友 Fusion40 分支复核](evaluation/fusion_review/README.md)包含同轮四版计时、两个复现程序和一个独立的试验补丁。原包与补丁版分开验证，未修改队友分支。
 
@@ -11,7 +11,8 @@
 | 版本 | 用途 | 资料 |
 | --- | --- | --- |
 | [balanced](balanced/) | 已通过 50/50 的基线，1,832 行 | [提交归档](measurements/balanced-1832-oj-20261218-1513.zip) · [答辩导读](balanced/答辩导读.md) |
-| [stream40](stream40/) | 最新候选，1,978 行，未交 OJ | [源码包](stream40/submission.zip) · [答辩](stream40/实测与答辩.md) · [复测](复测说明.md#stream40) |
+| [relay40](relay40/) | 最新候选，1,981 行，未交 OJ | [源码包](relay40/submission.zip) · [答辩](relay40/实测与答辩.md) · [复测](复测说明.md#relay40) |
+| [stream40](stream40/) | 本轮基线，1,978 行，未交 OJ | [源码包](stream40/submission.zip) · [答辩](stream40/实测与答辩.md) · [复测](复测说明.md#stream40) |
 | [branch40](branch40/) | 中间候选，保留单侧耗尽时的回退 | [实验记录](branch40/实测与答辩.md) · [复测](复测说明.md#branch40) |
 | [guard40](guard40/) | 上轮候选，1,984 行，未交 OJ | [源码包](guard40/submission.zip) · [答辩](guard40/实测与答辩.md) · [复测](复测说明.md#guard40) |
 | [flow40](flow40/) | 首轮实验，1,980 行，未交 OJ | [源码包](flow40/submission.zip) · [回退和复测](flow40/实测与答辩.md) · [命令](复测说明.md#flow40) |
@@ -31,10 +32,9 @@
 
 ```bash
 export ANTLR_JAR=/usr/local/share/antlr/antlr.jar
-python3 build.py balanced guard40 stream40 --test
-python3 evaluation/verify_branch.py build/audit --stream
-python3 evaluation/b04_scenarios.py build/audit
-python3 evaluation/compare_identical.py build/fixed29.json build/guard40.jar build/stream40.jar --suite all --only $(python3 evaluation/fixed29.py) --rounds 10
+python3 build.py balanced stream40 relay40 --test
+python3 evaluation/verify_relay.py build/audit
+python3 evaluation/compare_identical.py build/fixed29.json build/stream40.jar build/relay40.jar --suite all --only $(python3 evaluation/fixed29.py) --rounds 10
 ```
 
 构建脚本从当前源码打包，使用临时框架，不动任何已归档的 ZIP。产物在 `build/`。如果机器不能使用逻辑核 3，给评测命令加 `--core` 指定可用核心。更多用例、目录说明和复现限制见[复测说明](复测说明.md)。

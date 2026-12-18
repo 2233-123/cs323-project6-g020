@@ -1,0 +1,7 @@
+﻿program,group,fixed29,prior_lead_10pct,object_changed,C_ms,Stream40,Fusion40,Relay40,vs_Stream_pct,vs_Fusion_pct,Relay_cv_pct,repeat_Stream,repeat_Fusion,repeat_Relay
+spike_score,relaytests,0,0,,60.67867,15.39644,19.64506,23.46808,52.425,19.46,5.898,,,
+split_level,relaytests,0,0,,34.46292,14.58028,16.64272,16.92886,16.108,1.719,6.939,,,
+offset_diff,relaytests,0,0,,1.75642,1.75364,1.96889,1.98484,13.184,0.81,6.471,,,
+two_taps,relaytests,0,0,,3.776,2.45394,3.14252,3.19009,29.999,1.514,9.374,,,
+mark_stride,relaytests,0,0,,13.61058,1.0954,1.46808,1.48641,35.696,1.249,6.013,,,
+sibling_pick,relaytests,0,0,,51.76875,1.52646,1.44652,1.56095,2.259,7.91,1.838,,,
