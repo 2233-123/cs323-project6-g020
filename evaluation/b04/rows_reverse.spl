@@ -1,0 +1,45 @@
+int permutation[131072];
+int off[16385];
+int weight[16384];
+int main0(){
+    int n=read();
+    int scans=read();
+    int span=read();
+    int i=0;
+    int cursor=0;
+    int seed=217;
+    while(i<n){
+        off[i]=cursor;
+        seed=(seed*137+91)%65521;
+        int width=seed%span;
+        int j=0;
+        while(j<width){
+            seed=(seed*109+17)%65521;
+            permutation[cursor]=seed%n;
+            cursor=cursor+1;
+            j=j+1;
+        }
+        weight[i]=seed%101-52;
+        i=i+1;
+    }
+    off[n]=cursor;
+    int score=17;
+    int t=0;
+    while(t<scans){
+        i=0;
+        while(i<n){
+            int j=off[i];
+            int sum=0;
+            while(off[1+i]>j){
+                sum=sum+weight[permutation[j]];
+                j=j+1;
+            }
+            weight[i]=(weight[i]+sum)%199;
+            score=(score+sum)%1000003;
+            i=i+1;
+        }
+        t=t+1;
+    }
+    write(score);
+    return 0;
+}
