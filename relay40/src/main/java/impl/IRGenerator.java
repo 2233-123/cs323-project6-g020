@@ -161,8 +161,8 @@ final class Translation extends SplcBaseVisitor<Operand> {
         for (var s : block.statement()) {
             var e = s.expressionStatement();
             var nested = s.ifStatement();
-            if (nested != null && nested.expression() instanceof Splc.ComparisonContext cmp
-                    && safe(cmp.expression(0), List.of()) && safe(cmp.expression(1), List.of())
+            if (nested != null && (localTest(nested.expression()) || nested.expression() instanceof Splc.ComparisonContext cmp
+                    && safe(cmp.expression(0), List.of()) && safe(cmp.expression(1), List.of()))
                     && nested.block().stream().allMatch(this::localBlock)) continue;
             if (e == null || !(e.expression() instanceof Splc.AssignmentContext a)
                     || !(a.expression(0) instanceof Splc.VariableContext v)

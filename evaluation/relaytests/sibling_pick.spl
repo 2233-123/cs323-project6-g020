@@ -1,0 +1,27 @@
+int nodes[65536];
+int main0(){
+    int n=read();
+    int passes=read();
+    int i=0;
+    int seed=123;
+    while(i<n){
+        seed=(seed*313+37)%65521;
+        nodes[i]=seed;
+        i=i+1;
+    }
+    int score=0;
+    int t=0;
+    while(t<passes){
+        i=0;
+        while(i<n){
+            int j=i;
+            if(j+1<n && nodes[j+1]<nodes[j]){j=j+1;}
+            score=(score+nodes[j])%1000003;
+            i=i+2;
+        }
+        if(n>0){nodes[t%n]=score%65521;}
+        t=t+1;
+    }
+    write(score);
+    return 0;
+}

@@ -1,0 +1,28 @@
+int main0(){
+    int n=read();
+    int stride=read();
+    int rounds=read();
+    int state[16384];
+    int i=0;
+    while(i<n){
+        state[i]=(i*117-90003)%4093;
+        i=i+1;
+    }
+    int t=0;
+    while(t<rounds){
+        int gap=stride+t%7;
+        i=gap;
+        while(n>i){
+            int prev=state[i-gap];
+            int diff=prev-state[i];
+            state[i]=diff%4093;
+            i=1+i;
+        }
+        t=t+1;
+    }
+    int result=0;
+    i=0;
+    while(i<n){result=(result*31+state[i])%49999;i=i+1;}
+    write(result);
+    return 0;
+}
