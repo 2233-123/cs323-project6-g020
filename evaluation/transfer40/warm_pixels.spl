@@ -1,0 +1,24 @@
+int main0() {
+    int a[16384];
+    int n=read();
+    int passes=read();
+    int i=0;
+    while (i<n) {
+        a[i]=(i*277+13)%1021-511;
+        i=i+1;
+    }
+    int t=0;
+    int s=0;
+    while (t<passes) {
+        int bias=t%121;
+        i=0;
+        while (i<n) {
+            int y=a[i]*3-bias;
+            if (1<=y) { s=(s+y)%999983; }
+            i=1+i;
+        }
+        t=t+1;
+    }
+    write(s);
+    return 0;
+}

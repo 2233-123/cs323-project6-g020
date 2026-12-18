@@ -1,0 +1,25 @@
+int main0() {
+    int f[32768];
+    int n=read();
+    int t=read();
+    int d=read();
+    int i=0;
+    while (i<n) {
+        f[i]=(i*101)%799-370;
+        i=i+1;
+    }
+    while(t>0) {
+        i=n-1-d;
+        while(i>=0) {
+            int sum=f[i+d]-f[i];
+            f[i]=sum%4999;
+            i=i-1;
+        }
+        t=t-1;
+    }
+    i=0;
+    int h=0;
+    while (i<n) { h=(h*43+f[i])%1000003; i=i+1; }
+    write(h);
+    return 0;
+}

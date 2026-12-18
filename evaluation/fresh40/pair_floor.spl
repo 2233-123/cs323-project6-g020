@@ -1,0 +1,23 @@
+int main0() {
+    int x[32768];
+    int n=read();
+    int passes=read();
+    int i=0;
+    while(i<n) { x[i]=(i*83+11)%8191-4000; i=i+1; }
+    int total=0;
+    int t=0;
+    while(t<passes) {
+        int best=20000;
+        i=0;
+        while (1+i<n) {
+            int s=x[i]+x[1+i];
+            if(s<best) { best=s; }
+            i=2+i;
+        }
+        if(n>0){ x[t%n]=best%401; }
+        total=total+best;
+        t=t+1;
+    }
+    write(total);
+    return 0;
+}

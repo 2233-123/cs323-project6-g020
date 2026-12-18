@@ -1,0 +1,28 @@
+int main0() {
+    int a[16384];
+    int b[16384];
+    int n=read();
+    int rounds=read();
+    int pos=read();
+    int i=0;
+    while (i<n) {
+        a[i]=i%77-19;
+        b[i]=i%91-31;
+        i=i+1;
+    }
+    if (pos>=0 && pos<n) { b[pos]=400000; }
+    int t=0;
+    while (t<rounds) {
+        i=0;
+        while (i<n) {
+            a[i]=(a[i]+b[i])%193;
+            i=i+1;
+        }
+        t=t+1;
+    }
+    int h=0;
+    i=0;
+    while (i<n) {h=(h*43+a[i])%1000003; i=i+1;}
+    write(h);
+    return 0;
+}

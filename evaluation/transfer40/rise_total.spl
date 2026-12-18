@@ -1,0 +1,26 @@
+int main0() {
+    int x[32768];
+    int n=read();
+    int scans=read();
+    int i=0;
+    int state=957;
+    while (i<n) {
+        state=(state*137+13)%65521;
+        x[i]=state%1021;
+        i=i+1;
+    }
+    int s=7;
+    int t=0;
+    while (t<scans) {
+        i=1;
+        while (n>i) {
+            int diff=x[i]-x[i-1];
+            if (0<diff) { s=(diff+s)%65521; }
+            i=i+1;
+        }
+        x[t%n]=s%1021;
+        t=t+1;
+    }
+    write(s);
+    return 0;
+}

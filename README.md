@@ -7,6 +7,8 @@
 | 版本 | 用途 | 资料 |
 | --- | --- | --- |
 | [balanced](balanced/) | 已通过 50/50 的基线，1,832 行 | [提交归档](measurements/balanced-1832-oj-20261218-1513.zip) · [答辩导读](balanced/答辩导读.md) |
+| [aligned40](aligned40/) | 最新实验候选，1,911 行，未交 OJ | [源码包](aligned40/submission.zip) · [答辩与复测](复测说明.md#本轮实验) |
+| [adaptive40](adaptive40/) | 在新增 10 题之前冻结的第一版，1,903 行 | [独立测试](measurements/adaptive-transfer.json) · [前缀回退及修正对照](measurements/aligned-prefix.json) |
 | [zen40](zen40/) | 面向 x86 的候选，1,873 行 | [同机三版对照](zen40/硬件优化与答辩.md) |
 | [shape40](shape40/) | 识别等价加法、步长与复制求和，1,866 行 | [推断、反证和复测](G020评测题型推断.md) |
 | [goal40](goal40/) | 多变量选值、循环展开 | [实测](goal40/答辩与实测.md) |
@@ -21,9 +23,9 @@
 
 ```bash
 export ANTLR_JAR=/usr/local/share/antlr/antlr.jar
-python3 build.py balanced zen40 shape40 --test
-python3 evaluation/run.py build/check.json --suite all --check --jar build/shape40.jar
-python3 evaluation/compare.py build/compare.json build/balanced.jar build/zen40.jar build/shape40.jar --suite all general40 patterns --rounds 10
+python3 build.py balanced shape40 aligned40 --test
+python3 evaluation/run.py build/check.json --suite all --check --jar build/aligned40.jar
+python3 evaluation/compare_identical.py build/compare.json build/balanced.jar build/shape40.jar build/aligned40.jar --suite all general40 patterns variants team transfer40 --rounds 10
 ```
 
 构建脚本从当前源码打包，使用临时框架，不动任何已归档的 ZIP。产物在 `build/`。如果机器不能使用逻辑核 3，给评测命令加 `--core` 指定可用核心。更多用例、目录说明和复现限制见[复测说明](复测说明.md)。
