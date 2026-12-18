@@ -16,7 +16,7 @@ RUNTIME = SRC / "runtime/runtime.c"
 COUNTS = {"original": 5, "challenge": 5, "macro": 15, "correctness": 10, "micro": 10,
           "holdout": 5, "stress": 10, "pressure": 5, "transfer": 5,
           "frontier": 6, "irregular": 6, "contention": 10, "reserve": 8, "patterns": 2,
-          "general40": 5}
+          "general40": 5, "variants": 25}
 DEVELOPMENT = ("correctness", "original", "challenge", "macro", "micro",
                "stress", "pressure", "frontier", "irregular", "contention")
 

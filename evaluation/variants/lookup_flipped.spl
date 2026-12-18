@@ -1,0 +1,38 @@
+int keys[16384][5];
+int mark[512];
+int main0() {
+    int n = read();
+    int rounds = read();
+    int width = read();
+    int seed = 7;
+    int i = 0;
+    while (i < n) {
+        int j = 0;
+        while (j < 5) {
+            seed = (seed * 193 + 17) % 65521;
+            keys[i][j] = seed % 768 - 127;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    int total = 0;
+    int t = 1;
+    while (t <= rounds) {
+        i = 0;
+        while (i < n) {
+            int j = 0;
+            while (5 > j) {
+                int k = keys[i][j] + t % 3;
+                if (k >= 0 && k < 512 && mark[k] != t) {
+                    total = total + k;
+                    mark[k] = t;
+                }
+                j = j + 1;
+            }
+            i = i + 1;
+        }
+        t = t + 1;
+    }
+    write(total);
+    return 0;
+}
