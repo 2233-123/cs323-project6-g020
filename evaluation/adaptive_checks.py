@@ -84,6 +84,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("jar",type=Path)
     parser.add_argument("output",type=Path)
+    parser.add_argument("--checked-rows",action="store_true",
+                        help="expect individually guarded read-only short rows in Flow40")
     args = parser.parse_args()
     if args.output.exists():
         parser.error("choose a new output file")
@@ -91,6 +93,8 @@ def main():
     with tempfile.TemporaryDirectory() as folder:
         work = Path(folder)
         for name, code, rows, marker in cases():
+            if args.checked_rows and name.startswith("sum") and marker == "fullrow":
+                marker = "stop."
             src = work / (name + ".spl")
             src.write_text(code)
             ref = compile_c(src, work, sanitize=True)

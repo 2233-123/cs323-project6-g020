@@ -23,7 +23,7 @@ def main():
     args = p.parse_args()
     if args.output.exists():
         p.error('provide new output path')
-    files = {src.stem: src for suite in ('all', 'team', 'general40', 'patterns', 'variants', 'transfer40','fresh40')
+    files = {src.stem: src for suite in ('all', 'team', 'general40', 'patterns', 'variants', 'transfer40','fresh40','flowtests')
              for _,src,_,_,_ in programs(suite,Path('peer/bench'))}
     result = {}
     for path in args.reports:

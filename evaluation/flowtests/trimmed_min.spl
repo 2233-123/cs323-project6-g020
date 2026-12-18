@@ -1,0 +1,32 @@
+int row[8192][7];
+int main0(){
+    int n=read();
+    int passes=read();
+    int i=0;
+    while(i<n){
+        int j=0;
+        while(j<7) { row[i][j]=(i*7+j*23)%127-64; j=j+1; }
+        i=i+1;
+    }
+    int s=0;
+    int t=0;
+    while(t<passes){
+        i=0;
+        while(i<n){
+            int w=(i*19+t)%8;
+            int k=0;
+            int lo=999;
+            int pos=0-1;
+            while(k<w){
+                int v=row[i][k];
+                if(v<lo){lo=v; pos=k;}
+                k=1+k;
+            }
+            s=s+lo+pos;
+            i=i+1;
+        }
+        t=t+1;
+    }
+    write(s);
+    return 0;
+}

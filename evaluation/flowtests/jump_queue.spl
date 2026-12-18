@@ -1,0 +1,49 @@
+int neighbors[16384][4];
+int queue[16384];
+int tag[16384];
+int value[16384];
+int main0() {
+    int n=read();
+    int rounds=read();
+    int i=0;
+    int seed=422;
+    while(i<n){
+        int j=0;
+        while(j<4){
+            seed=(seed*71+51)%65521;
+            neighbors[i][j]=seed%n;
+            j=j+1;
+        }
+        neighbors[i][0]=(i+1)%n;
+        i=i+1;
+    }
+    int t=1;
+    int score=0;
+    while(t<=rounds){
+        int first=t%n;
+        queue[0]=first;
+        tag[first]=t;
+        value[first]=0;
+        int head=0;
+        int tail=1;
+        while(head<tail){
+            int at=queue[head];
+            head=head+1;
+            int k=0;
+            while(k<4){
+                int u=neighbors[at][k];
+                if(tag[u]!=t){
+                    tag[u]=t;
+                    value[u]=value[at]+1;
+                    queue[tail]=u;
+                    score=(score+value[u])%1000003;
+                    tail=tail+1;
+                }
+                k=k+1;
+            }
+        }
+        t=t+1;
+    }
+    write(score);
+    return 0;
+}

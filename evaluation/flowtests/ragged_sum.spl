@@ -1,0 +1,43 @@
+int off[16385];
+int perm[131072];
+int sample[16384];
+int main0(){
+    int n=read();
+    int laps=read();
+    int i=0;
+    int used=0;
+    int seed=821;
+    while(i<n){
+        off[i]=used;
+        int k=seed%9;
+        sample[i]=seed%89;
+        seed=(seed*157+3)%65521;
+        while(k>0){
+            seed=(seed*137+17)%65521;
+            perm[used]=seed%n;
+            used=used+1;
+            k=k-1;
+        }
+        i=i+1;
+    }
+    off[n]=used;
+    int score=0;
+    int t=0;
+    while(t<laps){
+        i=0;
+        while(i<n){
+            int j=off[i];
+            int sum=0;
+            while(j<off[1+i]){
+                sum=sum+sample[perm[j]];
+                j=j+1;
+            }
+            sample[i]=sum%233;
+            score=(score+sum)%1000003;
+            i=i+1;
+        }
+        t=t+1;
+    }
+    write(score);
+    return 0;
+}
