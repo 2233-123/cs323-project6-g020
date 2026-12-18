@@ -2,12 +2,14 @@
 
 这里保存小组的 SPL → LLVM IR 编译器、测试程序、测量数据和答辩笔记。**线上 AC 版在 [balanced](balanced/)，后续实验与它分目录保存。** 截止时间见[课程任务书](project6%28Chinese%29.pdf)。OJ 以最后一次成功的完整提交为准，全组共用提交额度。
 
+**最新进展**　先看 [Aligned40 实测与答辩](aligned40/实测与答辩.md)及[逐题表](aligned40/comparison.csv)。新写了 40 份程序，针对 5 种假设。旧 90 题相对 balanced 的几何平均提高 18.50%，相对 Shape40 提高 0.48%。低速旧题的目标文件没有进一步改变。线上暂估 30/50，40+ 有待验证。
+
 ## 从哪里开始
 
 | 版本 | 用途 | 资料 |
 | --- | --- | --- |
 | [balanced](balanced/) | 已通过 50/50 的基线，1,832 行 | [提交归档](measurements/balanced-1832-oj-20261218-1513.zip) · [答辩导读](balanced/答辩导读.md) |
-| [aligned40](aligned40/) | 最新实验候选，1,911 行，未交 OJ | [源码包](aligned40/submission.zip) · [答辩与复测](复测说明.md#本轮实验) |
+| [aligned40](aligned40/) | 最新实验候选，1,911 行，未交 OJ | [源码包](aligned40/submission.zip) · [答辩](aligned40/实测与答辩.md) · [复测](复测说明.md#本轮实验) |
 | [adaptive40](adaptive40/) | 在新增 10 题之前冻结的第一版，1,903 行 | [独立测试](measurements/adaptive-transfer.json) · [前缀回退及修正对照](measurements/aligned-prefix.json) |
 | [zen40](zen40/) | 面向 x86 的候选，1,873 行 | [同机三版对照](zen40/硬件优化与答辩.md) |
 | [shape40](shape40/) | 识别等价加法、步长与复制求和，1,866 行 | [推断、反证和复测](G020评测题型推断.md) |

@@ -179,7 +179,7 @@ def make():
                 assert prog.count(key) == 1
                 prog = prog.replace(key, new)
             slug = name + "_" + suffix
-            (OUT / (slug + ".spl")).write_text(prog, encoding="utf-8")
+            (OUT / (slug + ".spl")).write_bytes(prog.encode("utf-8"))
             inputs[slug] = rows
 
     family("signal", SUM, ("COND", "EXPR"), {
@@ -212,7 +212,7 @@ def make():
         "test": ("1 + i < n","i + 1","i + 2","energy + d * d"),
         "flipped": ("n > i + 1","1 + i","2 + i","d * d + energy"),
     }, [[n,r] for n,r in [(0,1),(1,5),(2,5),(15,3),(16,4),(17,2),(65,2),(512,3),(513,3),(65535,390)]])
-    (OUT / "inputs.json").write_text(json.dumps(inputs,indent=2)+"\n",encoding="utf-8")
+    (OUT / "inputs.json").write_bytes((json.dumps(inputs,indent=2)+"\n").encode())
 
 
 if __name__ == "__main__":
