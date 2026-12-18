@@ -1,0 +1,18 @@
+int main0() {
+    int n = read();
+    int offset = read();
+    int a[64];
+    int i = 0;
+    while (i < 64) {
+        a[i] = i * i;
+        i = i + 1;
+    }
+    i = 0;
+    int sum = 0;
+    while (i < n) {
+        sum = sum + a[2 * (i + offset)] + a[(i + offset) * 2 + 1];
+        i = i + 1;
+    }
+    write(sum);
+    return 0;
+}

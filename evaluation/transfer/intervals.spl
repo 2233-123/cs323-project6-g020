@@ -1,0 +1,29 @@
+int ends[524289];
+int best[524289];
+
+int main0() {
+    int n = read();
+    int seed = read();
+    int i = 1;
+    while (i <= n) {
+        seed = (seed * 307 + 17) % 1000003;
+        ends[i] = ends[i - 1] + 1 + seed % 5;
+        int start = ends[i] - 1 - seed % 4000;
+        int l = 0;
+        int r = i;
+        while (r - l > 1) {
+            int mid = (l + r) / 2;
+            if (ends[mid] <= start) {
+                l = mid;
+            } else {
+                r = mid;
+            }
+        }
+        int take = best[l] + seed % 211;
+        best[i] = best[i - 1];
+        if (take > best[i]) { best[i] = take; }
+        i = i + 1;
+    }
+    write(best[n]);
+    return 0;
+}

@@ -1,0 +1,44 @@
+int key[32768][3];
+int main0() {
+    int n = read();
+    int passes = read();
+    int seed = 33;
+    int i = 0;
+    while (i < n) {
+        int j = 0;
+        while (j < 3) {
+            seed = (seed * 31 + 9) % 65521;
+            key[i][j] = seed % 5;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    int bins[5];
+    int total = 0;
+    int t = 0;
+    while (t < passes) {
+        i = 0;
+        while (i < n) {
+            int b = 0;
+            while (b < 5) { bins[b] = 0; b = b + 1; }
+            int j = 0;
+            while (j < 3) {
+                int v = key[i][j];
+                bins[v] = bins[v] + 1;
+                j = j + 1;
+            }
+            int occupied = 0;
+            b = 0;
+            while (b < 5) {
+                if (bins[b] != 0) { occupied = occupied + 1; }
+                b = b + 1;
+            }
+            total = total + occupied;
+            key[i][0] = (t + occupied) % 5;
+            i = i + 1;
+        }
+        t = t + 1;
+    }
+    write(total);
+    return 0;
+}

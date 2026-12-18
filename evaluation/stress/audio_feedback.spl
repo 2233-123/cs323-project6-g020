@@ -1,0 +1,18 @@
+int main0() {
+    int n = read();
+    int x = read();
+    int y = 1;
+    int error = 0;
+    int i = 0;
+    while (i < n) {
+        int z = (x * 125 + y * 19 + 11) % 65536;
+        y = (x - z * 57 + error) % 32768;
+        error = (error + z / 256 - y / 128) % 1024;
+        x = z;
+        i = i + 1;
+    }
+    write(x);
+    write(y);
+    write(error);
+    return 0;
+}

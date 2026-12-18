@@ -1,0 +1,6 @@
+* -text
+*.sh text eol=lf
+Makefile text eol=lf
+*.zip binary
+*.pdf binary
+*.png binary

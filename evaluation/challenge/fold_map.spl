@@ -1,0 +1,31 @@
+int main0() {
+    int n = read();
+    int rounds = read();
+    int seed = read();
+    int state[32768];
+    int i = 0;
+    while (i < n) {
+        seed = (seed * 173 + 37) % 1000003;
+        state[i] = seed % 10008;
+        i = i + 1;
+    }
+    int t = 0;
+    while (t < rounds) {
+        i = 0;
+        while (i < n) {
+            int v = 2 * state[i] - 10007;
+            if (v < 0) { v = 0 - v; }
+            state[i] = v;
+            i = i + 1;
+        }
+        t = t + 1;
+    }
+    int digest = 0;
+    i = 0;
+    while (i < n) {
+        digest = (digest * 97 + state[i]) % 1000003;
+        i = i + 1;
+    }
+    write(digest);
+    return 0;
+}

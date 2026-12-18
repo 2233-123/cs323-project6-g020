@@ -1,0 +1,56 @@
+int edge[1536][1536];
+int used[1536];
+int cost[1536];
+int main0() {
+    int n = read();
+    int rounds = read();
+    int i = 0;
+    int x = 31;
+    while (i < n) {
+        int j = 0;
+        while (j < i) {
+            x = (x * 59 + 7) % 65521;
+            edge[i][j] = x;
+            edge[j][i] = x;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    int t = 0;
+    int checksum = 0;
+    while (t < rounds) {
+        i = 0;
+        while (i < n) {
+            used[i] = 0;
+            cost[i] = 100000;
+            i = i + 1;
+        }
+        cost[t % n] = 0;
+        i = 0;
+        while (i < n) {
+            int j = 0;
+            int best = 100001;
+            int v = 0;
+            while (j < n) {
+                if (used[j] == 0 && cost[j] < best) {
+                    best = cost[j];
+                    v = j;
+                }
+                j = j + 1;
+            }
+            used[v] = 1;
+            checksum = (checksum + best) % 1000003;
+            j = 0;
+            while (j < n) {
+                if (used[j] == 0 && edge[v][j] < cost[j]) {
+                    cost[j] = edge[v][j];
+                }
+                j = j + 1;
+            }
+            i = i + 1;
+        }
+        t = t + 1;
+    }
+    write(checksum);
+    return 0;
+}

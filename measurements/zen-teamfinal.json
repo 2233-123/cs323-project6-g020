@@ -1,0 +1,553 @@
+{
+  "core": 1,
+  "rounds": 0,
+  "jars": {
+    "release": "81b8c96fdd872db96efbc6cc4a56a1b855fdcaddde2cf31901b28aa32583d38d"
+  },
+  "cases": {
+    "c01_signed_mod_hoist": {
+      "group": "team_correctness",
+      "source_sha256": "94b83b367a8c77330287b9889d409c53a5b68821b08688523a5a12ee40c26522",
+      "inputs": [
+        "17 12345\n",
+        "50 77\n",
+        "128 999\n",
+        "200 54321\n"
+      ],
+      "answers": [
+        "-3408\n6\n89\n",
+        "6885\n-10\n-94\n",
+        "1145\n9\n83\n",
+        "-8826\n9\n6\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "66bc564f59f5f4fed24e1fcba622fefecdaca4d2324896302d27e2f6ca67db07",
+          "errors": [],
+          "vector_lines": 44
+        }
+      }
+    },
+    "c02_global_in_loop_call": {
+      "group": "team_correctness",
+      "source_sha256": "d789e743084e659804e898e0b21788ad4222bcc31eccfbe687e91bbcbe052f2b",
+      "inputs": [
+        "1\n",
+        "5\n",
+        "25\n"
+      ],
+      "answers": [
+        "7393\n7393\n",
+        "39059\n9664\n",
+        "182228\n5938\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "56bc5ec2bb21efc6dc9829d315607cfedcbbb0bcf7187ba3ff80e93e5162d0eb",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "c03_alias_overlap": {
+      "group": "team_correctness",
+      "source_sha256": "02a164bee337052123cef1e491cb16c2aee91f4a3edcfd2f7429fd08855a4d74",
+      "inputs": [
+        "3\n",
+        "15\n",
+        "64\n",
+        "129\n"
+      ],
+      "answers": [
+        "9278\n",
+        "740744\n",
+        "344479\n",
+        "499194\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "1ebb3bf35fb5738b11984147d85b49bb56336fa2c1497bf31305d5cd460aa29c",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "c04_short_circuit_side_effect": {
+      "group": "team_correctness",
+      "source_sha256": "019d4ecb298a8943a4e76f298c55484f2fdcf985e4ff7d6e98a70fc221b9841d",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "10\n",
+        "40\n"
+      ],
+      "answers": [
+        "5\n0\n",
+        "5\n1\n",
+        "74\n10\n",
+        "770\n40\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "8f8c80b68d34ef4548b43d4fd2e3ac0766d57f4ffefd67e7d2b060218ac03cf7",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "c05_int32_edge": {
+      "group": "team_correctness",
+      "source_sha256": "2370a4276384407832a136033c06dda738d992bdd99e03fade8703886a715123",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "5\n",
+        "11\n",
+        "12\n",
+        "13\n",
+        "31\n"
+      ],
+      "answers": [
+        "0\n1\n0\n-27\n512\n0\n",
+        "-10\n1\n0\n-27\n512\n1\n",
+        "-26\n1\n0\n-27\n512\n81\n",
+        "-32\n1\n0\n-27\n512\n256\n",
+        "-28\n1\n0\n-27\n512\n0\n",
+        "28\n1\n0\n-27\n512\n1\n",
+        "42\n1\n0\n-27\n512\n16\n",
+        "58\n1\n0\n-27\n512\n81\n",
+        "562\n1\n0\n-27\n512\n1\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "fc0c868db01cb3eee1a137ca0e8362758d2106b0fb02ec1a176cc42f7575a06a",
+          "errors": [],
+          "vector_lines": 14
+        }
+      }
+    },
+    "c06_struct_value_copy": {
+      "group": "team_correctness",
+      "source_sha256": "b088f9ee9275fe995add40186bef07c3a8c8bcf72c28ffd0d7cfbddd999df435",
+      "inputs": [
+        "1\n",
+        "7\n",
+        "32\n"
+      ],
+      "answers": [
+        "3\n",
+        "105\n",
+        "2080\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "8c89aedc55572da1d1a9d2d9df968076c2409ceecc3f413a736b9c7fc37c8783",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "b01_matmul_ijk": {
+      "group": "team_macro",
+      "source_sha256": "a42a697e45c42c9b7ec8cd443689201bb1133f08392cf74a3b490dfbec72596d",
+      "inputs": [
+        "1 1\n",
+        "5 2\n",
+        "13 2\n",
+        "80 300\n"
+      ],
+      "answers": [
+        "-172\n",
+        "132898\n",
+        "680385\n",
+        "72372\n"
+      ],
+      "ubsan_failures": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "572b53c5f2d2844d570d94da2e3c4c60b6b4b2f8891326d6065273468e96f521",
+          "errors": [],
+          "vector_lines": 58
+        }
+      }
+    },
+    "b02_matmul_ikj": {
+      "group": "team_macro",
+      "source_sha256": "76da57bb25c4e61688dbd044117562552e6a3b8dc3e2a3943d08670c6b9ba7d0",
+      "inputs": [
+        "1 1\n",
+        "5 2\n",
+        "13 2\n",
+        "80 400\n"
+      ],
+      "answers": [
+        "-84\n",
+        "36466\n",
+        "858002\n",
+        "133148\n"
+      ],
+      "ubsan_failures": [
+        2,
+        3,
+        4
+      ],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "94d76c611a2e19de7a948c56238626e8ed684ae0cc089b7f2179a9280ca445a9",
+          "errors": [],
+          "vector_lines": 30
+        }
+      }
+    },
+    "b03_conv2d": {
+      "group": "team_macro",
+      "source_sha256": "396d901830636628658f4596a3540cd8f08c5012003642e2753484ab02051d0a",
+      "inputs": [
+        "3 1\n",
+        "11 3\n",
+        "32 2\n",
+        "128 1100\n"
+      ],
+      "answers": [
+        "206784\n",
+        "922866\n",
+        "715592\n",
+        "687214\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "2430832696968705c2cd07c90b149ee59b95a8a1d52216cc5aaa11da8e2087d6",
+          "errors": [],
+          "vector_lines": 29
+        }
+      }
+    },
+    "b04_quicksort": {
+      "group": "team_macro",
+      "source_sha256": "65cb24ef1a4148f292e907a6341a34b895e566aaa599989e0734697fe71ef145",
+      "inputs": [
+        "1 7 1\n",
+        "15 13 2\n",
+        "1000 99 2\n",
+        "100000 17 14\n"
+      ],
+      "answers": [
+        "-479934\n",
+        "-496629\n",
+        "347930\n",
+        "205467\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "47a8b5f359031b961e2bd537bdee87b618dfd58e09d8b447f932d909dafe4cab",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "b05_dp_knapsack": {
+      "group": "team_macro",
+      "source_sha256": "149421d4b89bfa8f31647688354d8e4ab663999e46b1757944fbe0876b352d9f",
+      "inputs": [
+        "5 30\n",
+        "25 200\n",
+        "50 500\n",
+        "800 32000\n"
+      ],
+      "answers": [
+        "333\n",
+        "2299\n",
+        "4229\n",
+        "80004\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "405cdcbb27e77c5ead4a51c859d4cd7aa9c7882e338b465735c59b39f9337214",
+          "errors": [],
+          "vector_lines": 9
+        }
+      }
+    },
+    "b06_sieve_nt": {
+      "group": "team_macro",
+      "source_sha256": "c83968a4a523bf11f8e7e64ca21865883636a0d4dbc863aa22d6462f8167aaca",
+      "inputs": [
+        "10 1\n",
+        "100 2\n",
+        "2000 2\n",
+        "150000 120\n"
+      ],
+      "answers": [
+        "166\n",
+        "4152\n",
+        "157208\n",
+        "404919\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "a4a067d1280f7daa5b18cc8271422ade01bca30e45827e4953fc08c2f929154a",
+          "errors": [],
+          "vector_lines": 1
+        }
+      }
+    },
+    "b07_floyd_graph": {
+      "group": "team_macro",
+      "source_sha256": "52679a30d9483f0d28dbcbd58cefda89a8b512e6764ef75b5dc48a67df16dfa4",
+      "inputs": [
+        "4 1\n",
+        "15 2\n",
+        "40 1\n",
+        "220 10\n"
+      ],
+      "answers": [
+        "443\n",
+        "11630\n",
+        "20069\n",
+        "669587\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "a1ded0caaf40fe8046db451452b429b2b131f206990774c4bfbc9003cd5d2028",
+          "errors": [],
+          "vector_lines": 30
+        }
+      }
+    },
+    "b08_struct_physics": {
+      "group": "team_macro",
+      "source_sha256": "92fae0bdef37fafc8ee01f81f395333e25c87d07ec3a7985d730603266862a6f",
+      "inputs": [
+        "5 3\n",
+        "33 10\n",
+        "200 20\n",
+        "6000 4000\n"
+      ],
+      "answers": [
+        "-3987\n",
+        "14581\n",
+        "-2493\n",
+        "-3408\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "6d77a12cbab9fc284f1ac312f3af1a6b624a97d72a464c5198a15bdef3a5d8cc",
+          "errors": [],
+          "vector_lines": 35
+        }
+      }
+    },
+    "b09_param_array_dsp": {
+      "group": "team_macro",
+      "source_sha256": "2c8112016c4fb99a0ae881482d32a74fb57dda43bf58e5f37aff04e3ce0aaa95",
+      "inputs": [
+        "6 2\n",
+        "19 3\n",
+        "256 4\n",
+        "25000 960\n"
+      ],
+      "answers": [
+        "15560\n",
+        "109199\n",
+        "481225\n",
+        "985827\n"
+      ],
+      "ubsan_failures": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "26e56336f14214695f8d3ebc084a8a62b744cf47e55d914912298c4eeb3e7541",
+          "errors": [],
+          "vector_lines": 24
+        }
+      }
+    },
+    "b10_lcg_hash_mix": {
+      "group": "team_macro",
+      "source_sha256": "8b989829c20f882d0ef1f8e03a53bcf42419d0af8568ee37e4f2c0efd0e88f06",
+      "inputs": [
+        "0 42\n",
+        "17 42\n",
+        "1000 99\n",
+        "12000000 42\n"
+      ],
+      "answers": [
+        "0\n",
+        "946893\n",
+        "437858\n",
+        "61928\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "0185ad339bee8e6e16c5126b9a66135c3ff607b630be165efdfe38c4ba637315",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "b11_mergesort_rec": {
+      "group": "team_macro",
+      "source_sha256": "d5660efdd3b85d8169e96843a87a3c1856bb5ed6f7f11a0d506e4880db043a32",
+      "inputs": [
+        "1 5 1\n",
+        "17 11 2\n",
+        "512 29 2\n",
+        "100000 31 12\n"
+      ],
+      "answers": [
+        "-482140\n",
+        "-658017\n",
+        "492059\n",
+        "632543\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "a131043bf66e11b482ebdaaea7a3d6766af5030c6864da590c8c8a1b88c86c4f",
+          "errors": [],
+          "vector_lines": 2
+        }
+      }
+    },
+    "b12_branch_fsm": {
+      "group": "team_macro",
+      "source_sha256": "73117ec19eb953db6eaebe6b54f0fa37c22e659396fc43d85c9579dc7471f2ca",
+      "inputs": [
+        "10 2\n",
+        "100 5\n",
+        "500 5\n",
+        "20000 1200\n"
+      ],
+      "answers": [
+        "2218\n",
+        "38754\n",
+        "231684\n",
+        "550161\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "ee8385032289aa20e60a6c8e71bb2b8bc413e1f612c35c0bdf0d8e55ccbce602",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "channel_mix": {
+      "group": "patterns",
+      "source_sha256": "2b29c4eff5711e9f30b184b5aae666bb42ffada9ffe8facf11c6be93010fc95f",
+      "inputs": [
+        "0 0 0 0\n",
+        "1 0 8 2\n",
+        "2 4 1 1\n",
+        "3 1 7 1\n",
+        "7 2 8 3\n",
+        "8 17 9 2\n",
+        "19 11 32 3\n",
+        "25 29 33 1\n",
+        "161 101 193 1\n",
+        "157 97 189 9\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "960800\n0\n",
+        "18129\n4\n",
+        "143287\n1\n",
+        "718360\n2\n",
+        "70090\n17\n",
+        "700151\n11\n",
+        "593968\n29\n",
+        "348084\n101\n",
+        "648859\n97\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "20875825da9ba2a72924348e35a80d7eaac3bfbb0a05681e64f67a80e06b744e",
+          "errors": [],
+          "vector_lines": 36
+        }
+      }
+    },
+    "overlap_windows": {
+      "group": "patterns",
+      "source_sha256": "371d021b5a7e8a10d6383459d3439f8e9ac9343a55d27b1a43ed3638684e05ef",
+      "inputs": [
+        "0 1 1\n",
+        "1 3 2\n",
+        "7 16 1\n",
+        "8 16 8\n",
+        "9 10 3\n",
+        "16 1 7\n",
+        "17 8 22\n",
+        "257 73 13\n",
+        "65535 1 1\n",
+        "4093 8191 7\n"
+      ],
+      "answers": [
+        "0\n",
+        "690795\n",
+        "818462\n",
+        "313057\n",
+        "59872\n",
+        "331751\n",
+        "816389\n",
+        "279109\n",
+        "123250\n",
+        "510179\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "release": {
+          "compiler": "",
+          "ir_sha256": "173359537314a25370c0dcdcd733aa2d68dd6b894a515803cab9581924c1d2be",
+          "errors": [],
+          "vector_lines": 10
+        }
+      }
+    }
+  }
+}

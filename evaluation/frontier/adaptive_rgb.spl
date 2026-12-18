@@ -1,0 +1,38 @@
+int color[32768][3];
+int main0() {
+    int n = read();
+    int frames = read();
+    int i = 0;
+    while (i < n) {
+        color[i][0] = i * 73 % 256;
+        color[i][1] = i * 103 % 256;
+        color[i][2] = i * 47 % 256;
+        i = i + 1;
+    }
+    int frame = 0;
+    int clips = 0;
+    int state = 0;
+    while (frame < frames) {
+        i = 0;
+        while (i < n) {
+            int c = 0;
+            while (c < 3) {
+                int v = color[i][c] + state - 13;
+                if (v < 0) {
+                    v = v + 256;
+                    clips = clips + 1;
+                }
+                if (v >= 256) { v = v - 256; }
+                color[i][c] = v;
+                state = v / 8;
+                c = c + 1;
+            }
+            i = i + 1;
+        }
+        frame = frame + 1;
+    }
+    write(clips);
+    write(state);
+    write(color[n-1][2]);
+    return 0;
+}

@@ -1,0 +1,38 @@
+int parent[65536];
+int tasks[65536];
+int main0() {
+    int n = read();
+    int rounds = read();
+    int pass = 0;
+    int total = 0;
+    while (pass < rounds) {
+        int i = 0;
+        while (i < n) {
+            parent[i] = -1;
+            i = i + 1;
+        }
+        int head = 0;
+        int tail = 1;
+        tasks[0] = pass % n;
+        parent[tasks[0]] = 0;
+        while (head < tail) {
+            int v = tasks[head];
+            head = head + 1;
+            int k = 1;
+            while (k <= 3) {
+                int dst = v + k;
+                if (dst >= n) { dst = dst - n; }
+                if (dst < n && parent[dst] < 0) {
+                    parent[dst] = parent[v] + k;
+                    tasks[tail] = dst;
+                    tail = tail + 1;
+                }
+                k = k + 1;
+            }
+        }
+        total = total + parent[n-1];
+        pass = pass + 1;
+    }
+    write(total);
+    return 0;
+}

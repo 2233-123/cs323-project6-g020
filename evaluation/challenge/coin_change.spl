@@ -1,0 +1,27 @@
+int main0() {
+    int target = read();
+    int types = read();
+    int seed = read();
+    int ways[65536];
+    int i = 0;
+    while (i <= target) {
+        ways[i] = 0;
+        i = i + 1;
+    }
+    ways[0] = 1;
+    int coin = 0;
+    i = 0;
+    while (i < types) {
+        seed = (seed * 173 + 37) % 1000003;
+        coin = coin + 1 + seed % 5;
+        int amount = coin;
+        while (amount <= target) {
+            ways[amount] = (ways[amount] + ways[amount - coin]) % 1000003;
+            amount = amount + 1;
+        }
+        i = i + 1;
+    }
+    write(ways[target]);
+    write(ways[target / 2]);
+    return 0;
+}

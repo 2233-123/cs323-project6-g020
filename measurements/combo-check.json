@@ -1,0 +1,4378 @@
+{
+  "suite": "all",
+  "rounds": 0,
+  "flags": {},
+  "core": 3,
+  "clang": "Debian clang version 19.1.7 (3+b1)",
+  "jars": {
+    "combined": "a257cb8a2772f79483c4c31a014c066c530ede21aeede4dd458163298418aadd"
+  },
+  "cases": {
+    "cross_zero": {
+      "group": "correctness",
+      "source_sha256": "85408233003e8c234e261edbb4045f0b4f781c7fef34115670dfad3cd7285ac9",
+      "inputs": [
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          -7
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          -13
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          117,
+          11
+        ]
+      ],
+      "answers": [
+        "18\n0\n",
+        "0\n-7\n",
+        "5\n-2\n",
+        "10\n-2\n",
+        "-3\n11\n",
+        "4\n4\n",
+        "2\n-7\n",
+        "4\n-6\n",
+        "-11\n7\n",
+        "-1\n1\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6d3d8c42a1052efa5106a5f3bb5cb584f67331da305419312cea461ad773f3d5",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "global_calls": {
+      "group": "correctness",
+      "source_sha256": "f11ae70bfe149ce9926f5619f319d37249386ad07569cb0f380bf1486b693c98",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          65
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "129271\n",
+        "206550\n",
+        "326965\n",
+        "515349\n",
+        "794412\n",
+        "1169718\n",
+        "1705778\n",
+        "1821471\n",
+        "6496212\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f40ffa8e486bf4b2c709f6027d947afadeccfee8c82bf01cf86e8f9bbd83f98a",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "inline_phi": {
+      "group": "correctness",
+      "source_sha256": "15bf5db77042d23c37e1d53e83c77d7961568f8eaad8fbdc49991c2cf5f88711",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          17,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          -3,
+          7
+        ],
+        [
+          32,
+          1
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "2\n",
+        "0\n",
+        "3\n",
+        "0\n",
+        "2\n",
+        "0\n",
+        "1\n",
+        "2\n",
+        "3\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "3c1e9a50388f37e82ded9558d81070a704d555ab910fe68450bef3719b8b0d48",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "alias": {
+      "group": "correctness",
+      "source_sha256": "babeeaa5ec83ae5235bbaa8299c1ab8668093506ee27781857b892252bf13fa2",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          65
+        ]
+      ],
+      "answers": [
+        "1\n0\n",
+        "3\n4\n",
+        "6\n9\n",
+        "10\n15\n",
+        "15\n22\n",
+        "36\n49\n",
+        "78\n99\n",
+        "153\n184\n",
+        "171\n204\n",
+        "2211\n2340\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "408b75a26a88504cd82af97d70fd8404c377a6eebffcfcde2706e85854fffcdb",
+          "vector_lines": 15,
+          "pointer_phis": 12,
+          "div_rem": 0
+        }
+      }
+    },
+    "struct_value": {
+      "group": "correctness",
+      "source_sha256": "59e48f4079a3479ee86ccfdc8a921e6cdff23f61602a990761d08696c788a77c",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          -7,
+          -7
+        ],
+        [
+          257,
+          19
+        ],
+        [
+          -413,
+          77
+        ]
+      ],
+      "answers": [
+        "0\n0\n0\n0\n",
+        "1\n0\n-1\n1\n",
+        "0\n1\n1\n1\n",
+        "-1\n1\n2\n0\n",
+        "1\n-1\n-2\n0\n",
+        "5\n11\n6\n16\n",
+        "11\n5\n-6\n16\n",
+        "-7\n-7\n0\n-14\n",
+        "257\n19\n-238\n276\n",
+        "-413\n77\n490\n-336\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e3c1910684ad8397936f20459bce80c8c28b165dc4d51934346cba2e69e8582f",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "scaled_offset": {
+      "group": "correctness",
+      "source_sha256": "42ba24e5b1e992deac1a426ac5eada52895425f4b146e9553633c4724ced4bdb",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          25,
+          6
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "13\n",
+        "1526\n",
+        "764\n",
+        "11599\n",
+        "5511\n",
+        "12244\n",
+        "14625\n",
+        "17435\n",
+        "77025\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "48ee559273accd4887c8dbb39ac2bfa550ef94af40c2d688213f888b72c2026f",
+          "vector_lines": 25,
+          "pointer_phis": 8,
+          "div_rem": 0
+        }
+      }
+    },
+    "paired_index": {
+      "group": "correctness",
+      "source_sha256": "d0e5d440cd22a15e54cbaa0de3fe5fc4398fff9cf153d3b60ae1dec5e3131598",
+      "inputs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          30,
+          33
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "13\n",
+        "78\n",
+        "195\n",
+        "2093\n",
+        "1664\n",
+        "2028\n",
+        "1040\n",
+        "1989\n",
+        "12870\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "9b7f674b9db46272b41eedc6ba30f052e10b7f22f7356ea9cc346fb238bdc022",
+          "vector_lines": 45,
+          "pointer_phis": 14,
+          "div_rem": 0
+        }
+      }
+    },
+    "pow_sign": {
+      "group": "correctness",
+      "source_sha256": "9c023a039f35c26409159d79ccd963fc1b3cb41589944f471d0b9dc3a9d4e029",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -2,
+          0
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -2,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "answers": [
+        "1\n1\n0\n0\n1\n256\n",
+        "0\n1\n0\n0\n1\n256\n",
+        "0\n1\n1\n1\n16\n256\n",
+        "-1\n1\n-1\n-1\n0\n256\n",
+        "1\n1\n-2\n-8\n1\n256\n",
+        "-8\n1\n-2\n-8\n1\n256\n",
+        "16\n1\n-2\n-8\n1\n256\n",
+        "729\n1\n3\n27\n256\n256\n",
+        "16807\n1\n7\n343\n4096\n256\n",
+        "20736\n1\n12\n1728\n28561\n256\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "25f9a590993b0b7d571b998a73e5ac4c34a075ed578a646608a5d1ab07802dc1",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "guarded_reads": {
+      "group": "correctness",
+      "source_sha256": "9aa2cd4aa79a92c4c4467981c7324ac55d3437389c98695637862964a9b24456",
+      "inputs": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          -1,
+          1,
+          9,
+          7
+        ],
+        [
+          2,
+          1,
+          11,
+          17
+        ],
+        [
+          3,
+          0,
+          7,
+          8
+        ],
+        [
+          4,
+          2,
+          4,
+          5
+        ],
+        [
+          5,
+          1,
+          8,
+          6
+        ],
+        [
+          6,
+          0,
+          9,
+          1
+        ],
+        [
+          7,
+          1,
+          4,
+          8
+        ],
+        [
+          8,
+          2,
+          9,
+          0
+        ]
+      ],
+      "answers": [
+        "1\n3\n",
+        "1\n2\n5\n",
+        "2\n1\n",
+        "1\n17\n",
+        "1\n8\n",
+        "2\n2\n",
+        "2\n1\n",
+        "2\n0\n",
+        "2\n1\n",
+        "2\n2\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "de7dce639839fe7aec19837d58b78038a8362172c1af6aab1bb1b05376737e5d",
+          "vector_lines": 0,
+          "pointer_phis": 9,
+          "div_rem": 0
+        }
+      }
+    },
+    "div_tail": {
+      "group": "correctness",
+      "source_sha256": "16f44751773693e86e562c87fbc45e482e14b1e2344cb708903a21d30fedaea3",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1025
+        ],
+        [
+          3,
+          1023
+        ],
+        [
+          4,
+          -33
+        ],
+        [
+          7,
+          31
+        ],
+        [
+          9,
+          -257
+        ],
+        [
+          12,
+          -4095
+        ],
+        [
+          17,
+          8129
+        ],
+        [
+          33,
+          -20001
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "-2\n1\n",
+        "-40\n2\n",
+        "74\n3\n",
+        "-59\n4\n",
+        "63\n7\n",
+        "-169\n9\n",
+        "-1049\n12\n",
+        "2661\n17\n",
+        "-12183\n33\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "2e2bc35a48b5a3569c42906759f228fc569d46580329efc55b1223035604e231",
+          "vector_lines": 28,
+          "pointer_phis": 7,
+          "div_rem": 0
+        }
+      }
+    },
+    "correlation": {
+      "group": "original",
+      "source_sha256": "fc2fdb566680519299e0eed7664c07f89320106d2c6f4249d5982077b9cad1a3",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          37
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          16,
+          65
+        ],
+        [
+          65,
+          3
+        ],
+        [
+          1023,
+          1
+        ],
+        [
+          8191,
+          73
+        ]
+      ],
+      "answers": [
+        "-1\n-2147483647\n",
+        "0\n-8470\n",
+        "1\n9471\n",
+        "0\n6337\n",
+        "1\n12156\n",
+        "2\n20094\n",
+        "1\n13807\n",
+        "0\n78835\n",
+        "201\n455263\n",
+        "360\n1395253\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "36849b025d7b7232571ee229733fac36050aacf4e2eed15e443f65b97e362cc8",
+          "vector_lines": 31,
+          "pointer_phis": 23,
+          "div_rem": 0
+        }
+      }
+    },
+    "edit_distance": {
+      "group": "original",
+      "source_sha256": "a60cf82e032c7fd3e2c5a5dbfd231c554f8c5c15188e72eac78d4895ad9cd343",
+      "inputs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          13,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          7
+        ],
+        [
+          15,
+          16,
+          2
+        ],
+        [
+          16,
+          17,
+          5
+        ],
+        [
+          101,
+          37,
+          13
+        ],
+        [
+          7,
+          6144,
+          10
+        ],
+        [
+          5101,
+          4093,
+          57
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "13\n",
+        "3\n",
+        "1\n",
+        "2\n",
+        "13\n",
+        "13\n",
+        "71\n",
+        "6137\n",
+        "3174\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e161ccfa69200795737ef13ce2137d87983a965fd137d4e9eb675523db144de2",
+          "vector_lines": 0,
+          "pointer_phis": 5,
+          "div_rem": 0
+        }
+      }
+    },
+    "walk": {
+      "group": "original",
+      "source_sha256": "52b81ca77537df113018a37067418a2673abed3d13abd2bf1a1d3fab87198008",
+      "inputs": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          17,
+          60,
+          11
+        ],
+        [
+          63,
+          127,
+          2
+        ],
+        [
+          1024,
+          50,
+          13
+        ],
+        [
+          65537,
+          4000,
+          101
+        ],
+        [
+          1048576,
+          9000000,
+          39
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n1\n",
+        "2\n2\n",
+        "5\n2\n",
+        "1\n29\n",
+        "5\n63\n",
+        "959\n19\n",
+        "38471\n2027\n",
+        "65920\n4499785\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "7bb94a145b4f5591b69f7d2d5a8185fd9046574f63b6e8fd7d7237990b02199c",
+          "vector_lines": 0,
+          "pointer_phis": 1,
+          "div_rem": 5
+        }
+      }
+    },
+    "merge_sort": {
+      "group": "original",
+      "source_sha256": "ed8988d0002b64cdf2c3be357f90e91eeeb8676c27b114d39f9725608503dc0e",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          65
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          32,
+          2
+        ],
+        [
+          1025,
+          99
+        ],
+        [
+          524287,
+          19
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "7310\n",
+        "16891\n",
+        "853751\n",
+        "79314\n",
+        "994881\n",
+        "201015\n",
+        "403941\n",
+        "847741\n",
+        "260977\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "14b2847afc608592d6f279458268ec06ac715934a07020eac80e1e2107e7144c",
+          "vector_lines": 0,
+          "pointer_phis": 12,
+          "div_rem": 0
+        }
+      }
+    },
+    "escape": {
+      "group": "original",
+      "source_sha256": "809202407ce51662168b88682914cb517611b623ffb9737a47cb1521e88c5017",
+      "inputs": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          5,
+          5,
+          8
+        ],
+        [
+          7,
+          4,
+          5
+        ],
+        [
+          13,
+          11,
+          3
+        ],
+        [
+          16,
+          15,
+          32
+        ],
+        [
+          33,
+          22,
+          63
+        ],
+        [
+          100,
+          50,
+          20
+        ],
+        [
+          1200,
+          830,
+          72
+        ]
+      ],
+      "answers": [
+        "1\n1\n",
+        "6\n0\n",
+        "5\n11\n",
+        "8\n111\n",
+        "12\n100\n",
+        "112\n384\n",
+        "53\n2488\n",
+        "158\n12664\n",
+        "1183\n39342\n",
+        "209142\n19003451\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "8856f36d6bcfa7e46822ec69c40db48721e60a741c64b6897d1464a774ceaae9",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 2
+        }
+      }
+    },
+    "fold_map": {
+      "group": "challenge",
+      "source_sha256": "f27b977756ba5b3d3d4100af1aeaa0739204ae01c0768ef85bb953867c530f0c",
+      "inputs": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          4,
+          5,
+          19
+        ],
+        [
+          7,
+          3,
+          5
+        ],
+        [
+          11,
+          2,
+          42
+        ],
+        [
+          12,
+          8,
+          11
+        ],
+        [
+          13,
+          8,
+          11
+        ],
+        [
+          128,
+          12,
+          8
+        ],
+        [
+          32767,
+          900,
+          73
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "556\n",
+        "955302\n",
+        "674720\n",
+        "774152\n",
+        "175658\n",
+        "210857\n",
+        "455386\n",
+        "46664\n",
+        "648099\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "8479e3190e4df8191b31cc12f0e3b54591a953ee5688125130c39f7f449db8ac",
+          "vector_lines": 35,
+          "pointer_phis": 8,
+          "div_rem": 0
+        }
+      }
+    },
+    "differences": {
+      "group": "challenge",
+      "source_sha256": "b7d2f969e77055f4040ec504b78597a2c1484faf52a3a37a5954b523a8ad4acb",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          127
+        ],
+        [
+          5,
+          31
+        ],
+        [
+          12,
+          20
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          256,
+          77
+        ],
+        [
+          8191,
+          9
+        ]
+      ],
+      "answers": [
+        "37\n0\n",
+        "6037\n6037\n",
+        "7379\n18085\n",
+        "13570\n55322\n",
+        "22145\n113857\n",
+        "1226\n84465\n",
+        "17\n57465\n",
+        "353\n182565\n",
+        "0\n119863\n",
+        "1\n211876\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "7dca09a406e0556db6d33fc8311eec69fc8c10951210ed72c3d23864c8a63f69",
+          "vector_lines": 31,
+          "pointer_phis": 21,
+          "div_rem": 0
+        }
+      }
+    },
+    "short_windows": {
+      "group": "challenge",
+      "source_sha256": "53924edc8a5362dbfcdad1fadecfc7a17148dae83bcab5092b69ac08b597c103",
+      "inputs": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          7,
+          3,
+          3
+        ],
+        [
+          8,
+          4,
+          2
+        ],
+        [
+          11,
+          5,
+          1
+        ],
+        [
+          12,
+          8,
+          99
+        ],
+        [
+          13,
+          9,
+          13
+        ],
+        [
+          2048,
+          250,
+          47
+        ],
+        [
+          65536,
+          110,
+          37
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "83\n",
+        "555\n",
+        "5283\n",
+        "3186\n",
+        "5321\n",
+        "12289\n",
+        "16564\n",
+        "714648\n",
+        "202604\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "1c7d944111d09d13adbb541b4283096d577ae469260255eb3db40febce70bcd7",
+          "vector_lines": 31,
+          "pointer_phis": 7,
+          "div_rem": 0
+        }
+      }
+    },
+    "heap_sort": {
+      "group": "challenge",
+      "source_sha256": "5b573506aaf586472ffc24d735cfb7cfa4d4a1404012d099f15a5f79f1490bbe",
+      "inputs": [
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          5
+        ],
+        [
+          3,
+          9,
+          2
+        ],
+        [
+          8,
+          3,
+          7
+        ],
+        [
+          17,
+          42,
+          11
+        ],
+        [
+          126,
+          13,
+          17
+        ],
+        [
+          127,
+          7,
+          257
+        ],
+        [
+          4097,
+          2,
+          1024
+        ],
+        [
+          524287,
+          19,
+          1000003
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "175\n",
+        "0\n",
+        "25033\n",
+        "684294\n",
+        "769369\n",
+        "54131\n",
+        "489201\n",
+        "69215\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "415212e2517d0986b306896334c29723efb7f047e7c3bc478f563f4279557f2f",
+          "vector_lines": 0,
+          "pointer_phis": 1,
+          "div_rem": 5
+        }
+      }
+    },
+    "coin_change": {
+      "group": "challenge",
+      "source_sha256": "aee6d200455e8b95f71a5e95c4aed918020d47993c4cca6d10485a3eb94bfede",
+      "inputs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          13
+        ],
+        [
+          7,
+          4,
+          31
+        ],
+        [
+          13,
+          7,
+          5
+        ],
+        [
+          32,
+          17,
+          1
+        ],
+        [
+          127,
+          43,
+          2
+        ],
+        [
+          1023,
+          120,
+          11
+        ],
+        [
+          65535,
+          650,
+          41
+        ]
+      ],
+      "answers": [
+        "1\n1\n",
+        "1\n1\n",
+        "0\n1\n",
+        "1\n0\n",
+        "4\n1\n",
+        "2\n1\n",
+        "240\n24\n",
+        "31517\n337\n",
+        "299181\n151609\n",
+        "773162\n422185\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e56b104e4c9722aaaae2da3bf30c73166d685969ec43249d9c9b98c22e71acde",
+          "vector_lines": 41,
+          "pointer_phis": 7,
+          "div_rem": 0
+        }
+      }
+    },
+    "matmul_ijk": {
+      "group": "macro",
+      "source_sha256": "14d35ed3f77f0d99eb01c2d61da57fcb500844d60c85a5cea618a5bb50d7c6c4",
+      "inputs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          19
+        ],
+        [
+          4,
+          3,
+          50
+        ],
+        [
+          7,
+          7,
+          41
+        ],
+        [
+          16,
+          5,
+          31
+        ],
+        [
+          31,
+          2,
+          13
+        ],
+        [
+          64,
+          1,
+          42
+        ],
+        [
+          127,
+          35,
+          23
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-161\n",
+        "206016\n",
+        "861028\n",
+        "154233\n",
+        "510623\n",
+        "547764\n",
+        "422954\n",
+        "249886\n",
+        "252516\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "fbb7e369d5cafe4527830543e4b7790f496ce1ffe9817fa83cbe71e14fca4e15",
+          "vector_lines": 68,
+          "pointer_phis": 34,
+          "div_rem": 0
+        }
+      }
+    },
+    "matmul_ikj": {
+      "group": "macro",
+      "source_sha256": "9ed3071c6a81985f1c7484a6f1ad4b33997d756ce4bc4ec73ee39765766420ea",
+      "inputs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          19
+        ],
+        [
+          4,
+          3,
+          50
+        ],
+        [
+          7,
+          7,
+          41
+        ],
+        [
+          16,
+          5,
+          31
+        ],
+        [
+          31,
+          2,
+          13
+        ],
+        [
+          64,
+          1,
+          42
+        ],
+        [
+          127,
+          35,
+          23
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-161\n",
+        "206016\n",
+        "861028\n",
+        "154233\n",
+        "510623\n",
+        "547764\n",
+        "422954\n",
+        "249886\n",
+        "252516\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d2253ed7f9577b75538ff6c34ad578fd3c3c656150125b65ea83a0d884fba844",
+          "vector_lines": 68,
+          "pointer_phis": 34,
+          "div_rem": 0
+        }
+      }
+    },
+    "blur": {
+      "group": "macro",
+      "source_sha256": "bb1a855f242e31b55574a7b332270bc12f95aba6d8bc74a5f2dd3ed9d6d832ad",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          99,
+          2
+        ],
+        [
+          255,
+          305
+        ]
+      ],
+      "answers": [
+        "-1267\n-1267\n",
+        "-1744\n-809\n",
+        "-7748\n-786\n",
+        "-5674\n-199\n",
+        "-18629\n97\n",
+        "-17232\n323\n",
+        "8472\n-163\n",
+        "-4287\n493\n",
+        "22154\n801\n",
+        "373802\n0\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "0dabdff0cbac105a27bd788b918e36c622937f30b7bec3ea7d1cb273c26cc711",
+          "vector_lines": 73,
+          "pointer_phis": 42,
+          "div_rem": 0
+        }
+      }
+    },
+    "quicksort": {
+      "group": "macro",
+      "source_sha256": "4c0ae21a1e383073def3eee66e59c968c6e9f9d8a64c6713b6029b02a03ef17a",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          31,
+          97
+        ],
+        [
+          256,
+          8
+        ],
+        [
+          1025,
+          17
+        ],
+        [
+          786431,
+          1000003
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "2\n",
+        "0\n",
+        "7661\n",
+        "500192\n",
+        "161530\n",
+        "899920\n",
+        "675603\n",
+        "204484\n",
+        "47238\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "43a09f2b2f9c457bd0eb11db7cf31a0e18786a405d03fc8fc9e20257e3a2ab34",
+          "vector_lines": 0,
+          "pointer_phis": 1,
+          "div_rem": 5
+        }
+      }
+    },
+    "knapsack": {
+      "group": "macro",
+      "source_sha256": "6456af0c6d926275d010d497a5f5032f446f45826029573cf478fb14fd65157d",
+      "inputs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          9,
+          1,
+          3
+        ],
+        [
+          17,
+          5,
+          23
+        ],
+        [
+          32,
+          10,
+          17
+        ],
+        [
+          64,
+          16,
+          5
+        ],
+        [
+          101,
+          40,
+          43
+        ],
+        [
+          2048,
+          77,
+          21
+        ],
+        [
+          65535,
+          750,
+          19
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "520\n403\n",
+        "1879\n1237\n",
+        "15956\n11727\n",
+        "248780\n180912\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "95979611e96512bbd1a7743a8c682449f79ed7980fa00e7d875365118c3b302a",
+          "vector_lines": 49,
+          "pointer_phis": 8,
+          "div_rem": 0
+        }
+      }
+    },
+    "sieve": {
+      "group": "macro",
+      "source_sha256": "59fce1c479023e89367c2cff813dfaa5c7ec721dbfad97c83da3bf138cce5108",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          17
+        ],
+        [
+          49
+        ],
+        [
+          97
+        ],
+        [
+          8191
+        ],
+        [
+          4000000
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "1\n8\n",
+        "2\n35\n",
+        "2\n35\n",
+        "7\n467\n",
+        "15\n978\n",
+        "25\n1851\n",
+        "1028\n75582\n",
+        "283146\n20821617\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "5b55e64e672811c307cf72b54efbb90bd318bd3bc86f299d0b7d6b2aac4b7387",
+          "vector_lines": 0,
+          "pointer_phis": 3,
+          "div_rem": 0
+        }
+      }
+    },
+    "floyd": {
+      "group": "macro",
+      "source_sha256": "6270eec0bc7899a7b959d9795286418d18b3e6947c0aa1dc8cd05811a266be6b",
+      "inputs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          16,
+          23
+        ],
+        [
+          17,
+          99
+        ],
+        [
+          31,
+          7
+        ],
+        [
+          64,
+          31
+        ],
+        [
+          320,
+          13
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "188955\n",
+        "571342\n",
+        "321532\n",
+        "602506\n",
+        "751334\n",
+        "508347\n",
+        "907525\n",
+        "158238\n",
+        "898389\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "0e191587e4e6b93ff24d7839f4ee31f73b5b8e0a732f44b738dc0de23496b4bc",
+          "vector_lines": 0,
+          "pointer_phis": 15,
+          "div_rem": 0
+        }
+      }
+    },
+    "particles": {
+      "group": "macro",
+      "source_sha256": "7ff5c65c71fdeae5b7c1dbe9397b95a94301efc6a72591084e12a369528d311c",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          200
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          17,
+          50
+        ],
+        [
+          511,
+          15
+        ],
+        [
+          16383,
+          960
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-12\n",
+        "-58\n",
+        "22145\n",
+        "13740\n",
+        "70477\n",
+        "77794\n",
+        "137529\n",
+        "4154295\n",
+        "134220633\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "c1d307218a3427268bfac3e3ed8628b5bd2a3cd90f890affc6d9254e9d9b2022",
+          "vector_lines": 0,
+          "pointer_phis": 7,
+          "div_rem": 0
+        }
+      }
+    },
+    "fir": {
+      "group": "macro",
+      "source_sha256": "16a65b76597e39d52981f92f8e49640a61aad27c836f487c54c30491d5b7663a",
+      "inputs": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          1027,
+          13
+        ],
+        [
+          32767,
+          420
+        ]
+      ],
+      "answers": [
+        "-3442\n",
+        "-4448\n",
+        "-4740\n",
+        "-1624\n",
+        "17972\n",
+        "-5703\n",
+        "-13102\n",
+        "-11327\n",
+        "-9347\n",
+        "-106030\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4129a062419c491647dfab42932fd413cd14f93f8f0a6e5b162e6d9a1e9fcb48",
+          "vector_lines": 44,
+          "pointer_phis": 29,
+          "div_rem": 0
+        }
+      }
+    },
+    "lcg_mix": {
+      "group": "macro",
+      "source_sha256": "08b2dce82fec9c693efddd663a6ccaa24d80b4855e0b2c222be821caf732e9a2",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          5,
+          -7
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          16,
+          -53
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          97,
+          71
+        ],
+        [
+          4096,
+          -99
+        ],
+        [
+          26000000,
+          513
+        ]
+      ],
+      "answers": [
+        "0\n0\n0\n",
+        "421\n73\n15\n",
+        "-177507\n-8424\n-9379\n",
+        "-609673\n-4347\n-10734\n",
+        "233971\n51184\n3310\n",
+        "-60125\n-29191\n-16641\n",
+        "430824\n9742\n18495\n",
+        "904146\n-15371\n59242\n",
+        "-795672\n-5518\n-93475\n",
+        "-250080\n-6340\n-27564\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "1b31b6ddba01f5ceaabe3ab24c13f8ecc412f5ac39e2864a1703207ceda53c97",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "fsm": {
+      "group": "macro",
+      "source_sha256": "6d808745ea367a40301491c9ad1786e743ed937d3113fac79c7f9fdcebb80bd6",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          17,
+          99
+        ],
+        [
+          8193,
+          117
+        ],
+        [
+          10500000,
+          65
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "1\n0\n",
+        "4\n0\n",
+        "2\n0\n",
+        "10\n14\n",
+        "4\n3\n",
+        "9\n22\n",
+        "5\n40\n",
+        "0\n9488\n",
+        "4\n12226653\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "86d66722770a66f7842a91a032f34169c9a8f3fa48212912560ebc5f9d5e0c72",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "bfs": {
+      "group": "macro",
+      "source_sha256": "08018a1333dc9a3e5f5c0e3e88dc5567ffdab78bec85d47873d7403d88faf806",
+      "inputs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          127,
+          3
+        ],
+        [
+          1013,
+          15
+        ],
+        [
+          65521,
+          90
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "3\n",
+        "11\n",
+        "52\n",
+        "238\n",
+        "110\n",
+        "508\n",
+        "1624\n",
+        "92068\n",
+        "124457\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "8e8d7259df0be9526b86175de5c4d2c0cb65a088887f0b7ce6a45de1b72da71e",
+          "vector_lines": 41,
+          "pointer_phis": 8,
+          "div_rem": 3
+        }
+      }
+    },
+    "matrix_chain": {
+      "group": "macro",
+      "source_sha256": "a61c86853a976788afeac276aa3c6d00247737a1bac301b92b624f397965005b",
+      "inputs": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          31,
+          29
+        ],
+        [
+          67,
+          8
+        ],
+        [
+          511,
+          37
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "8470\n",
+        "2576\n",
+        "112838\n",
+        "18846\n",
+        "31240\n",
+        "10778\n",
+        "19386\n",
+        "33165\n",
+        "309138\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "829c8e02e98f410a4cbbe88004541c1bd63deb760fb3ac0b7a99e9f525e52aba",
+          "vector_lines": 0,
+          "pointer_phis": 13,
+          "div_rem": 0
+        }
+      }
+    },
+    "components": {
+      "group": "macro",
+      "source_sha256": "fd87939d2414d3a3548d6929b25b2fb4369bbbd3b168127a9032bb49af202ec0",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          15,
+          43
+        ],
+        [
+          16,
+          0
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          127,
+          55
+        ],
+        [
+          1000,
+          8192
+        ],
+        [
+          524287,
+          8500000
+        ]
+      ],
+      "answers": [
+        "1\n0\n",
+        "1\n0\n",
+        "2\n1\n",
+        "1\n29\n",
+        "1\n395\n",
+        "16\n0\n",
+        "4\n38\n",
+        "73\n1\n",
+        "1\n78391\n",
+        "1\n902532\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b4b6d3cbbfdb9feb188655d564575b5013aa568fffcdc4beb9fc244f35f8e195",
+          "vector_lines": 12,
+          "pointer_phis": 4,
+          "div_rem": 2
+        }
+      }
+    },
+    "kmp": {
+      "group": "macro",
+      "source_sha256": "1ec0d078d2da8323cb4677fea456b3e18c5a113780134f5d8e1f23645f14d127",
+      "inputs": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          2
+        ],
+        [
+          7,
+          3,
+          1
+        ],
+        [
+          15,
+          5,
+          2
+        ],
+        [
+          17,
+          9,
+          3
+        ],
+        [
+          257,
+          17,
+          2
+        ],
+        [
+          4096,
+          127,
+          3
+        ],
+        [
+          8192,
+          256,
+          5
+        ],
+        [
+          20000000,
+          13,
+          2
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "1\n0\n",
+        "0\n1\n",
+        "5\n2\n",
+        "0\n1\n",
+        "0\n1\n",
+        "0\n2\n",
+        "0\n1\n",
+        "0\n0\n",
+        "1999\n1\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "25a43333db10773d7bc6e5700ce50bbe53a88642b508434ea908956109762c81",
+          "vector_lines": 0,
+          "pointer_phis": 1,
+          "div_rem": 6
+        }
+      }
+    },
+    "m0_control": {
+      "group": "micro",
+      "source_sha256": "2d7e3d5f2327a52087e3ce32d722eb1ab4d66cacd36be284ccd4f791269fc083",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-472\n",
+        "490\n",
+        "895\n",
+        "1706\n",
+        "1951\n",
+        "1801\n",
+        "530\n",
+        "4009\n",
+        "-117777\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b07fcc3d494719c3a2f2e399419eeda13a0586dd08e56fc67d9d656bd18dbc33",
+          "vector_lines": 15,
+          "pointer_phis": 12,
+          "div_rem": 0
+        }
+      }
+    },
+    "m1_clamp": {
+      "group": "micro",
+      "source_sha256": "7efe2fd973c1caa3f6ae1e4682a1e3eae124bc1cb97af2c49ef33dfa7db3b271",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "473\n",
+        "1433\n",
+        "1837\n",
+        "4103\n",
+        "5152\n",
+        "5303\n",
+        "7051\n",
+        "128880\n",
+        "982257\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "51eac05506fc39ac4f86a270ac6c09625eb5f71d81a89b408ad7dd2dfb789868",
+          "vector_lines": 25,
+          "pointer_phis": 12,
+          "div_rem": 0
+        }
+      }
+    },
+    "m2_maxred": {
+      "group": "micro",
+      "source_sha256": "86037036c26e631220fa00906b3378325658a4dbda9d5e19547fc27dd2b0afae",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "592896\n",
+        "592896\n",
+        "22973\n",
+        "22973\n",
+        "22973\n",
+        "22973\n",
+        "22973\n",
+        "23997\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e09a906d70b1e795f04a97d791442e52d9c8696262502bd137c1298fe07e95f7",
+          "vector_lines": 29,
+          "pointer_phis": 6,
+          "div_rem": 0
+        }
+      }
+    },
+    "m3_shift": {
+      "group": "micro",
+      "source_sha256": "570698459ea9b278f571750c05e12f9dcedf9030389ef6d1497ea1614a7c81cd",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-466\n",
+        "1454\n",
+        "2262\n",
+        "3878\n",
+        "4360\n",
+        "4058\n",
+        "1506\n",
+        "7984\n",
+        "-315072\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "688e1b91efa5160e63cf7534d5463dc9c77485a1697063048abcc81c0e315b28",
+          "vector_lines": 20,
+          "pointer_phis": 16,
+          "div_rem": 0
+        }
+      }
+    },
+    "m4_stride": {
+      "group": "micro",
+      "source_sha256": "ab45d42b224a9d313d7849d98ec8860538ac3307c13761e7f42efae92f3ff9cf",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-473\n",
+        "-821\n",
+        "178\n",
+        "-528\n",
+        "-1998\n",
+        "-2308\n",
+        "-113\n",
+        "-3200\n",
+        "54053\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "ddf24bddd9295ff3ec07db764f48a0fa2a50af8c26fa1f275e948d5ec22d8356",
+          "vector_lines": 20,
+          "pointer_phis": 11,
+          "div_rem": 0
+        }
+      }
+    },
+    "m5_condadd": {
+      "group": "micro",
+      "source_sha256": "cb5960e0e14b697987b9a13a8678acec9a37b689c1cd516f30c4d3740655b8d6",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "983040\n",
+        "396733\n",
+        "970618\n",
+        "631095\n",
+        "631095\n",
+        "872759\n",
+        "907383\n",
+        "133006\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "5730f2380b13d6cd8cb74fed6283a9f3b98621828cace941e4dea59d8c4dba3f",
+          "vector_lines": 0,
+          "pointer_phis": 4,
+          "div_rem": 1
+        }
+      }
+    },
+    "n4_hash": {
+      "group": "micro",
+      "source_sha256": "079be1e804abc0b9058ce5f2379869d3890a06eab8de0522e20b1d750ef4bc7e",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-473\n",
+        "-815317\n",
+        "-291550\n",
+        "-11171\n",
+        "-308360\n",
+        "-120211\n",
+        "-287424\n",
+        "-490744\n",
+        "-241571\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e59dec2dc69b0c36f2ea3b01a4bb89d470612cf603b717ecc3ea559865542f96",
+          "vector_lines": 0,
+          "pointer_phis": 4,
+          "div_rem": 0
+        }
+      }
+    },
+    "n5_select": {
+      "group": "micro",
+      "source_sha256": "24ae0173fcf31e6b03a5a3d40c40d8cdf8cdf6d63f966da85b10c4c1e2f97abe",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-1412\n",
+        "1482\n",
+        "2701\n",
+        "5146\n",
+        "5897\n",
+        "5451\n",
+        "1658\n",
+        "13055\n",
+        "-193335\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d67be5661c15c7253b22fa7c76405cd75db194fa6b26b5ccccd274de64a5e4df",
+          "vector_lines": 25,
+          "pointer_phis": 12,
+          "div_rem": 0
+        }
+      }
+    },
+    "r1_short": {
+      "group": "micro",
+      "source_sha256": "77cb1210d554bb1771ba9c5e4ed9ddfbb48f753cacc5021c5a854f33ef29e5ad",
+      "inputs": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          13
+        ],
+        [
+          16
+        ],
+        [
+          17
+        ],
+        [
+          4096
+        ]
+      ],
+      "answers": [
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "49fc872dd7b25df944174e66a1429335635bbceb8a1578402b1bebad9f02ba5d",
+          "vector_lines": 0,
+          "pointer_phis": 13,
+          "div_rem": 0
+        }
+      }
+    },
+    "signed_dot": {
+      "group": "micro",
+      "source_sha256": "16e8e285ca9fb195392b8589a236b9e41228fb2dffe24d0c5ceb58d32b207f11",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "237117\n",
+        "609099\n",
+        "254769\n",
+        "-295301\n",
+        "-493810\n",
+        "-117775\n",
+        "-808771\n",
+        "-939394\n",
+        "852557\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "5dd2794083c33c3e1389283c5596653fa8d2f4c2457bb7601be0f91b9cce475d",
+          "vector_lines": 0,
+          "pointer_phis": 8,
+          "div_rem": 0
+        }
+      }
+    },
+    "prediction": {
+      "group": "stress",
+      "source_sha256": "aed885ca1121be1e88d1e48c0452d13f5339f04c2fde73f9dd444c8b307f9571",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          3,
+          123
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          17,
+          61
+        ],
+        [
+          1023,
+          99
+        ],
+        [
+          17000000,
+          39
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "10\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "9\n0\n",
+        "0\n0\n",
+        "7\n0\n",
+        "19\n0\n",
+        "248\n119\n",
+        "4401769\n2545321\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a0efd0d1b5acd01793948bdd8f459ce784532496ff9dd56502d1fc7cf0436e75",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "audio_feedback": {
+      "group": "stress",
+      "source_sha256": "e6873137e7a2f320ade6115e7d9df4ded7ef00672e578a532391d72ffd8dff23",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -7
+        ],
+        [
+          3,
+          173
+        ],
+        [
+          7,
+          -32767
+        ],
+        [
+          8,
+          32767
+        ],
+        [
+          15,
+          -31
+        ],
+        [
+          16,
+          77
+        ],
+        [
+          1777,
+          -296
+        ],
+        [
+          16000000,
+          -391
+        ]
+      ],
+      "answers": [
+        "0\n1\n0\n",
+        "155\n-8834\n69\n",
+        "55724\n-31508\n340\n",
+        "36263\n-2084\n728\n",
+        "-29564\n28995\n-679\n",
+        "50557\n-21360\n308\n",
+        "57415\n-7935\n771\n",
+        "34967\n-8330\n347\n",
+        "34185\n-27080\n326\n",
+        "24506\n-15602\n478\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "ace9090c055b9c79ac5a456060ffe5bab7b2faa6fdec995c739ab5f8c9d967f9",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "rolling_register": {
+      "group": "stress",
+      "source_sha256": "7144bd46ebc6637175031373da001532393db76746cfd6536d2027540698d43e",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          3,
+          123
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          17,
+          61
+        ],
+        [
+          1023,
+          99
+        ],
+        [
+          21000000,
+          39
+        ]
+      ],
+      "answers": [
+        "465\n5652\n",
+        "1018\n75857\n",
+        "1726\n70040\n",
+        "3254\n486492\n",
+        "176742\n846571\n",
+        "299424\n358885\n",
+        "388836\n796441\n",
+        "562883\n771747\n",
+        "649867\n617341\n",
+        "377490\n605135\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "7cd1ecf9c3835353017d4631cdb5a0ab7a5127aed6888fd5b037a57abd5839b8",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "striped_dp": {
+      "group": "stress",
+      "source_sha256": "284a16077c73eb6e8e843eb42ba16cf9c0cafb623b9c78d596470f6e7224566a",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          33,
+          17
+        ],
+        [
+          513,
+          151
+        ],
+        [
+          65535,
+          950
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "1\n",
+        "202508\n",
+        "858272\n",
+        "134784\n",
+        "882733\n",
+        "789492\n",
+        "764568\n",
+        "350916\n",
+        "993295\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "3cc1c17023f554f182f5fabfc7281e2e204a7348d5ca63abd98b31605c2b4b63",
+          "vector_lines": 8,
+          "pointer_phis": 12,
+          "div_rem": 0
+        }
+      }
+    },
+    "relaxation": {
+      "group": "stress",
+      "source_sha256": "997ed18dc87d65b36ef6db7115b271a9fb1930027925549459f30a0068b8e9d7",
+      "inputs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          29,
+          33
+        ],
+        [
+          101,
+          43
+        ],
+        [
+          233,
+          700
+        ]
+      ],
+      "answers": [
+        "2755\n",
+        "7784\n",
+        "18325\n",
+        "52447\n",
+        "159289\n",
+        "458058\n",
+        "585642\n",
+        "1685048\n",
+        "20717786\n",
+        "98054533\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b443662e0304e2015cbefa91258c1f446a8b4ebd88c307346b82e41d0d5b2940",
+          "vector_lines": 64,
+          "pointer_phis": 34,
+          "div_rem": 0
+        }
+      }
+    },
+    "viterbi": {
+      "group": "stress",
+      "source_sha256": "c094f1c4a2389b7e61b6037f18002dd17a981a9f9005de7c8ada48a6e0a2553b",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          3,
+          123
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          17,
+          61
+        ],
+        [
+          1023,
+          99
+        ],
+        [
+          3500000,
+          39
+        ]
+      ],
+      "answers": [
+        "0\n40\n80\n120\n",
+        "2\n42\n82\n21\n",
+        "3\n43\n43\n22\n",
+        "19\n50\n29\n10\n",
+        "47\n36\n29\n40\n",
+        "51\n50\n55\n56\n",
+        "97\n94\n91\n92\n",
+        "99\n102\n101\n98\n",
+        "5782\n5783\n5782\n5781\n",
+        "20179939\n20179938\n20179937\n20179938\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "ec1c87b94092d25a139cc32efea228608e7c2f32274ee6d0c02d804da02b429e",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "ring_buffer": {
+      "group": "stress",
+      "source_sha256": "5ef58809d85c4a70dfcde8bad29fbe0519724743a938f346b3512b5a50fd39b2",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          3,
+          123
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          17,
+          61
+        ],
+        [
+          1023,
+          99
+        ],
+        [
+          20000000,
+          39
+        ]
+      ],
+      "answers": [
+        "0\n7\n",
+        "14304\n8\n",
+        "19614\n84\n",
+        "63354\n130\n",
+        "194124\n12\n",
+        "261712\n21434\n",
+        "578906\n39326\n",
+        "474952\n45460\n",
+        "997782\n51594\n",
+        "351263\n30570\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "2cbd610c43f206e9477bc0af332fe162fe90733c2267e9b486e83f699d9dd97a",
+          "vector_lines": 27,
+          "pointer_phis": 8,
+          "div_rem": 0
+        }
+      }
+    },
+    "tiny_dot": {
+      "group": "stress",
+      "source_sha256": "56be395668b1d77c4fabc6aa93eae1c4055ea54d2fba48e6b2ab83865a1fc7b9",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          713
+        ],
+        [
+          4,
+          16000000
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "-19267\n",
+        "-6\n",
+        "9865\n",
+        "17601\n",
+        "53307\n",
+        "37332\n",
+        "22317\n",
+        "33761\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "81e9e8ff27ca61b92aaf9d1ebf9da3b74fd74d3a1b7fe7df85870c4b6920e402",
+          "vector_lines": 47,
+          "pointer_phis": 14,
+          "div_rem": 1
+        }
+      }
+    },
+    "telemetry": {
+      "group": "stress",
+      "source_sha256": "c0e586b6f6d114e5a446b347e0bd1bb25faeda41fdb145e36a039f19c3051bce",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          65,
+          19
+        ],
+        [
+          32765,
+          700
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "17\n",
+        "54\n",
+        "74\n",
+        "140\n",
+        "164\n",
+        "208\n",
+        "425\n",
+        "34960\n",
+        "65254027\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "da95f07554e31f9094f00ad71894b3ce29bd210ba0fd14680b1a5fa3d89dfd88",
+          "vector_lines": 49,
+          "pointer_phis": 19,
+          "div_rem": 0
+        }
+      }
+    },
+    "sparse_events": {
+      "group": "stress",
+      "source_sha256": "a95fb42c2c6758c989a69b0adef9e6c84b18e91e2bcfd1782d2915644c20468c",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          3,
+          123
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          17,
+          61
+        ],
+        [
+          1023,
+          99
+        ],
+        [
+          15000000,
+          39
+        ]
+      ],
+      "answers": [
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "13\n13\n1\n364\n0\n0\n364\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "140\n901\n3\n518\n602\n299\n249\n",
+        "16\n14999814\n88827\n270736\n758\n31270\n369\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f3f6869267824f9f2f41675964c4a2570db82958a1e157a5e102b087e64c7b9f",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 0
+        }
+      }
+    },
+    "bottleneck": {
+      "group": "pressure",
+      "source_sha256": "9f07b4b41b85dd08aa28115e9699009f73279eb8d794581fc9c6d2609ff7c924",
+      "inputs": [
+        [
+          1,
+          31
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          7,
+          31
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          15,
+          73
+        ],
+        [
+          17,
+          123
+        ],
+        [
+          65,
+          43
+        ],
+        [
+          321,
+          29
+        ]
+      ],
+      "answers": [
+        "1001\n",
+        "565981\n",
+        "60878\n",
+        "143821\n",
+        "417298\n",
+        "35950\n",
+        "144735\n",
+        "484888\n",
+        "275906\n",
+        "437411\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "3dde0faaa7e63dd00e6df89b0417520fd27310ebc4b2f2f1fd720d721cdbf16c",
+          "vector_lines": 0,
+          "pointer_phis": 16,
+          "div_rem": 0
+        }
+      }
+    },
+    "stair_cost": {
+      "group": "pressure",
+      "source_sha256": "a5a80d2a7e2ed29ba9e6bd571e082b0e56385087b2a5d6eb4fc2167d9c8fcccd",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          17,
+          31
+        ],
+        [
+          64,
+          100
+        ],
+        [
+          32767,
+          1300
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "931\n931\n",
+        "909\n909\n",
+        "430\n249\n",
+        "284\n243\n",
+        "696\n359\n",
+        "510\n125\n",
+        "963\n569\n",
+        "3860\n2287\n",
+        "1815021\n907771\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b0c65a63e7a28132c08331e3c47c3adaa6dffad4530806ac284621e6f8b5ad3b",
+          "vector_lines": 16,
+          "pointer_phis": 13,
+          "div_rem": 0
+        }
+      }
+    },
+    "motion_sad": {
+      "group": "pressure",
+      "source_sha256": "f6df50d7ce9e55a01f5fb21a6110371857aded71b26d4c5cdab6abb21e2665c1",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          31,
+          51
+        ],
+        [
+          63,
+          11000
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "205\n",
+        "692153\n",
+        "939791\n",
+        "839891\n",
+        "988182\n",
+        "171844\n",
+        "465699\n",
+        "361913\n",
+        "764365\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "fb3850925490ab7b0bb4010b36c1795e786d1b133e3e782abdd25d15b0b0223e",
+          "vector_lines": 0,
+          "pointer_phis": 16,
+          "div_rem": 3
+        }
+      }
+    },
+    "parity_scan": {
+      "group": "pressure",
+      "source_sha256": "b969705fc56dd582044913d02a86d31da2424057735bf5885fad3b397db91fb4",
+      "inputs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          17,
+          31
+        ],
+        [
+          32,
+          6
+        ],
+        [
+          103,
+          13
+        ],
+        [
+          65534,
+          1600
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "793\n",
+        "0\n",
+        "4146\n",
+        "9500\n",
+        "49782\n",
+        "18853\n",
+        "132922\n",
+        "106111200\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f16b6325424f4fc13258ff31e8cbb85056dbe4b9f3f6e09b80721671c7547dc4",
+          "vector_lines": 0,
+          "pointer_phis": 11,
+          "div_rem": 1
+        }
+      }
+    },
+    "triangle": {
+      "group": "pressure",
+      "source_sha256": "06c2a5a798500465c98da6e83cc59bfd597b3fae608c2d47f011906382c45f8f",
+      "inputs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          63,
+          100
+        ],
+        [
+          512,
+          430
+        ]
+      ],
+      "answers": [
+        "90\n",
+        "1794\n",
+        "4789\n",
+        "2308\n",
+        "12498\n",
+        "31219\n",
+        "8271\n",
+        "14139\n",
+        "1815466\n",
+        "55825912\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "7f10bf7f69f188f4a685870f4593d474f63089934840bf69e27912c7d2adc273",
+          "vector_lines": 41,
+          "pointer_phis": 20,
+          "div_rem": 1
+        }
+      }
+    },
+    "shell_sort": {
+      "group": "holdout",
+      "source_sha256": "3ba48da89f0e93a72820b14b8f7be2fd2f941cf3d2ae0b420f5f554eb7c3d282",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          16,
+          37
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          511,
+          31
+        ],
+        [
+          300001,
+          71
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-32140\n",
+        "-929580\n",
+        "-703004\n",
+        "-11498\n",
+        "-791294\n",
+        "-390087\n",
+        "-890929\n",
+        "-45191\n",
+        "86449\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "98e96f6770b1348793b54804c4e2772f22c10b3c592cacf2392b762130299c5b",
+          "vector_lines": 0,
+          "pointer_phis": 3,
+          "div_rem": 0
+        }
+      }
+    },
+    "sparse": {
+      "group": "holdout",
+      "source_sha256": "ab673f83f49d82d2f80be5560f0a0761b63511dfacdd6937317f9e8b4ead5272",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          23,
+          13
+        ],
+        [
+          1025,
+          3
+        ],
+        [
+          65535,
+          75
+        ]
+      ],
+      "answers": [
+        "-50\n",
+        "250\n",
+        "1478\n",
+        "-11810\n",
+        "1431\n",
+        "3628\n",
+        "9490\n",
+        "-21057\n",
+        "-423447\n",
+        "-1701627\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "0793ae7f1812ae77d0d3c58fd6b4fab7fd2a6cf02fb1a5d048d372cc3f21b0e1",
+          "vector_lines": 49,
+          "pointer_phis": 19,
+          "div_rem": 5
+        }
+      }
+    },
+    "rectangle": {
+      "group": "holdout",
+      "source_sha256": "ed1d90d9858cdaa30b3c758ac2b37304fdb696583828f4f9ee459192f26cdc26",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          4096,
+          11
+        ],
+        [
+          262143,
+          40
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "4472\n",
+        "5769\n",
+        "0\n",
+        "1130\n",
+        "6945\n",
+        "25460\n",
+        "18344\n",
+        "88284\n",
+        "348160\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "42a20b375f60b94fdce86bfa50602f420f3db0b6775239d586b9be41c6d997ba",
+          "vector_lines": 0,
+          "pointer_phis": 3,
+          "div_rem": 0
+        }
+      }
+    },
+    "grid_path": {
+      "group": "holdout",
+      "source_sha256": "f6a6a7e45d3d02612330ba424e93e8f28e12809d59e300f2eb5a3469a604316e",
+      "inputs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          32,
+          31
+        ],
+        [
+          255,
+          256
+        ],
+        [
+          5000,
+          6001
+        ]
+      ],
+      "answers": [
+        "8\n",
+        "-51\n",
+        "-22\n",
+        "-14\n",
+        "-86\n",
+        "-198\n",
+        "-392\n",
+        "-768\n",
+        "-6907\n",
+        "-151013\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a02a8c0aee1301ea804c419c1776d695484ed7e16bc0c95f485f1b9c3f9e56c1",
+          "vector_lines": 41,
+          "pointer_phis": 8,
+          "div_rem": 0
+        }
+      }
+    },
+    "segments": {
+      "group": "holdout",
+      "source_sha256": "9c9432ed306aa9d7c97a92bac4146bd38835ac1b924ed3f2e30b80faa477d253",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          11,
+          31
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          32
+        ],
+        [
+          127,
+          113
+        ],
+        [
+          512,
+          4095
+        ],
+        [
+          131072,
+          450000
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "882\n",
+        "882\n",
+        "24305\n",
+        "41498\n",
+        "17258\n",
+        "51002\n",
+        "622721\n",
+        "134829\n",
+        "991900\n"
+      ],
+      "builds": {
+        "combined": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "bfbcd872bb4e87415e43de87a70f35e4199584f6b763aca2f67bfa9f06bbdf57",
+          "vector_lines": 0,
+          "pointer_phis": 0,
+          "div_rem": 2
+        }
+      }
+    }
+  },
+  "failures": {},
+  "edges": {
+    "passed": 80,
+    "compiler": "[P6-OPT] lvl=2 skip=none",
+    "ir_sha256": "20553fb9b2ea1f581a7871e75f3a7630dfee2e6f4ddca0e608ca6c8a3e242fb5",
+    "global_record": {
+      "passed": 10,
+      "compiler": "[P6-OPT] lvl=2 skip=none",
+      "ir_sha256": "132059ded301e33a7593594c1601fe3a104e01786e5a07bf873b7af2ae475318"
+    }
+  }
+}

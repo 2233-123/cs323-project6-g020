@@ -1,0 +1,14 @@
+/build/
+**/target/
+*.jar
+*.class
+*.pyc
+**/__pycache__/
+.env*
+*.key
+*.pem
+.vscode/
+.idea/
+.DS_Store
+*.log
+*.tmp

@@ -1,0 +1,36 @@
+int stream[65536];
+int main0() {
+    int n = read();
+    int rounds = read();
+    int i = 0;
+    int seed = 791;
+    while (i < n) {
+        seed = (seed * 41 + 7) % 65521;
+        stream[i] = seed % 31 - 15;
+        i = i + 1;
+    }
+    int t = 0;
+    int total = 0;
+    int count = 0;
+    while (t < rounds) {
+        i = 0;
+        while (i < n) {
+            int lo = i;
+            int budget = 7 + t % 13;
+            while (i < n && budget > 0 && stream[i] >= 0) {
+                budget = budget - stream[i];
+                i = i + 1;
+            }
+            if (i > lo) {
+                count = count + 1;
+                total = total + budget;
+            }
+            if (i < n) { i = i + 1; }
+        }
+        stream[t % n] = t % 19 - 9;
+        t = t + 1;
+    }
+    write(total);
+    write(count);
+    return 0;
+}

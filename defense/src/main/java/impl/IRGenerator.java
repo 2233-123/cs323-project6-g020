@@ -1,0 +1,452 @@
+package impl;
+
+import generated.Splc;
+import generated.SplcBaseVisitor;
+import java.math.BigInteger;
+import java.util.ArrayDeque;
+import java.util.ArrayList;
+import java.util.Deque;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.StringJoiner;
+
+import static impl.Types.*;
+
+/** Project 6 答辩版。沿用 Project 5 的访问器，在生成 IR 时完成优化。 */
+public class IRGenerator {
+    public String generate(Splc.ProgramContext program) {
+        return new Translation().translate(program);
+    }
+}
+
+// 每个源程序都有自己的符号表。先看 visitWhileStatement 和 visitArithmetic。
+final class Translation extends SplcBaseVisitor<Operand> {
+    private final StringBuilder module = new StringBuilder();
+    private final Map<String, Map<String, Field>> structures = new HashMap<>();
+    private final Map<String, Operand> globals = new HashMap<>();
+    private final Map<String, Signature> functions = new HashMap<>();
+    private final Deque<Map<String, Operand>> scopes = new ArrayDeque<>();
+    private FunctionBody body;
+    private IntMath math;
+
+    String translate(Splc.ProgramContext program) {
+        functions.put("read", new Signature("@read", INT, List.of()));
+        functions.put("write", new Signature("@write", INT, List.of(new Parameter("x", INT))));
+        module.append("declare i32 @read()\n")
+              .append("declare i32 @write(i32)\n")
+              .append("declare i32 @__spl_pow(i32, i32)\n\n");
+        // 先收集声明，保证函数可以递归、互相调用。
+        for (var def : program.globalDef()) {
+            if (def.structDef() != null) {
+                visit(def.structDef());
+            } else if (def.globalVarDef() != null) {
+                visit(def.globalVarDef());
+            } else {
+                declareFunction(def.functionDef());
+            }
+        }
+        for (var def : program.globalDef()) {
+            if (def.functionDef() != null) {
+                visit(def.functionDef());
+            }
+        }
+        return module.toString();
+    }
+
+    private Type typeOf(Splc.TypeContext type) {
+        return type.INT() != null ? INT : new StructType(type.Identifier().getText());
+    }
+
+    private Type typeOf(Splc.VariableDeclContext declaration) {
+        Type type = typeOf(declaration.type());
+        List<Splc.ArrayDimensionContext> dimensions = declaration.arrayDimension();
+        for (int i = dimensions.size() - 1; i >= 0; i--) {
+            int length = Integer.parseInt(dimensions.get(i).Number().getText());
+            type = new ArrayType(length, type);
+        }
+        return type;
+    }
+
+    @Override
+    public Operand visitStructDef(Splc.StructDefContext ctx) {
+        String name = ctx.Identifier().getText();
+        Map<String, Field> fields = new LinkedHashMap<>();
+        StringJoiner layout = new StringJoiner(", ", "{ ", " }");
+        for (Splc.FieldDefContext field : ctx.fieldDef()) {
+            Splc.VariableDeclContext declaration = field.variableDecl();
+            Type type = typeOf(declaration);
+            fields.put(declaration.Identifier().getText(), new Field(type, fields.size()));
+            layout.add(type.ir());
+        }
+        structures.put(name, fields);
+        module.append(new StructType(name).ir()).append(" = type ").append(layout).append('\n');
+        return null;
+    }
+
+    @Override
+    public Operand visitGlobalVarDef(Splc.GlobalVarDefContext ctx) {
+        Splc.VariableDeclContext declaration = ctx.variableDecl();
+        String name = declaration.Identifier().getText();
+        Type type = typeOf(declaration);
+        String symbol = "@spl.global." + name;
+        globals.put(name, new Operand(type, symbol, Kind.ADDRESS));
+        module.append(symbol).append(" = internal global ").append(type.ir())
+              .append(" zeroinitializer\n");
+        return null;
+    }
+
+    private void declareFunction(Splc.FunctionDefContext ctx) {
+        String name = ctx.Identifier().getText();
+        boolean entry = name.equals("main0");
+        String symbol = entry ? "@main0" : "@spl.fn." + name;
+        List<Parameter> parameters = new ArrayList<>();
+        if (ctx.parameterList() != null) {
+            for (Splc.ParameterContext parameter : ctx.parameterList().parameter()) {
+                Splc.VariableDeclContext declaration = parameter.variableDecl();
+                parameters.add(new Parameter(declaration.Identifier().getText(), typeOf(declaration)));
+            }
+        }
+        Type returnType = typeOf(ctx.type());
+        functions.put(name, new Signature(symbol, returnType, parameters));
+    }
+
+    @Override
+    public Operand visitFunctionDef(Splc.FunctionDefContext ctx) {
+        String name = ctx.Identifier().getText();
+        Signature function = functions.get(name);
+        Type returnType = function.returnType();
+        List<Parameter> parameters = function.parameters();
+        boolean entry = name.equals("main0");
+        body = new FunctionBody();
+        math = new IntMath(body);
+        scopes.push(new HashMap<>());
+        StringJoiner formalArguments = new StringJoiner(", ");
+        for (int i = 0; i < parameters.size(); i++) {
+            Parameter parameter = parameters.get(i);
+            String argument = "%arg" + i;
+            formalArguments.add(parameter.irType() + " " + argument);
+            Operand storage;
+            if (parameter.type() instanceof ArrayType) {
+                storage = new Operand(parameter.type(), argument, Kind.ADDRESS);
+            } else {
+                storage = body.declare(parameter.type(), parameter.name());
+                body.store(new Operand(parameter.type(), argument, Kind.VALUE), storage);
+            }
+            scopes.peek().put(parameter.name(), storage);
+        }
+        translateStatements(ctx.block());
+        if (!body.terminated) {
+            body.terminate("ret " + returnType.ir() + " zeroinitializer");
+        }
+        scopes.pop();
+        module.append("\ndefine ").append(entry ? "" : "internal ").append(returnType.ir())
+              .append(' ').append(function.irName()).append('(').append(formalArguments).append(") {\n")
+              .append(body.render()).append("}\n");
+        return null;
+    }
+
+    @Override
+    public Operand visitBlock(Splc.BlockContext ctx) {
+        scopes.push(new HashMap<>());
+        translateStatements(ctx);
+        body.leaveScope(scopes.pop());
+        return null;
+    }
+
+    private void translateStatements(Splc.BlockContext ctx) {
+        for (Splc.StatementContext statement : ctx.statement()) {
+            if (body.terminated) {
+                break;
+            }
+            visit(statement);
+        }
+    }
+
+    @Override
+    public Operand visitLocalVarDef(Splc.LocalVarDefContext ctx) {
+        Splc.VariableDeclContext declaration = ctx.variableDecl();
+        Operand storage = body.declare(typeOf(declaration), declaration.Identifier().getText());
+        scopes.peek().put(declaration.Identifier().getText(), storage);
+        if (ctx.expression() != null) {
+            body.store(valueOf(visit(ctx.expression())), storage);
+        }
+        return null;
+    }
+
+    // 两个分支独立生成。返回的分支不会向 if.end 传值。
+    @Override
+    public Operand visitIfStatement(Splc.IfStatementContext ctx) {
+        String thenLabel = body.label("if.then");
+        String endLabel = body.label("if.end");
+        boolean hasElse = ctx.ELSE() != null;
+        String elseLabel = hasElse ? body.label("if.else") : endLabel;
+        branchOn(ctx.expression(), thenLabel, elseLabel);
+
+        body.startBlock(thenLabel);
+        visit(ctx.block(0));
+        boolean thenFallsThrough = !body.terminated;
+        if (thenFallsThrough) {
+            body.jump(endLabel);
+        }
+        if (hasElse) {
+            body.startBlock(elseLabel);
+            visit(ctx.block(1));
+            if (body.terminated && !thenFallsThrough) {
+                return null;
+            }
+            if (!body.terminated) {
+                body.jump(endLabel);
+            }
+        }
+        body.startBlock(endLabel);
+        return null;
+    }
+
+    @Override
+    public Operand visitWhileStatement(Splc.WhileStatementContext ctx) {
+        Loops analysis = new Loops(ctx);
+        int copies = analysis.trips(ctx, this::lookup, body);
+        if (copies >= 0) {
+            // 例如 j 从 0 到 2，访问三次循环体，j 的值依次被折叠为 0、1、2。
+            for (int i = 0; i < copies && !body.terminated; i++) {
+                visit(ctx.block());
+            }
+            return null;
+        }
+
+        // 次数未知时保留循环。beginLoop 预留 phi，endLoop 补上回边。
+        var loop = body.beginLoop(analysis.modified(this::lookup));
+        String bodyLabel = body.label("while.body");
+        String endLabel = body.label("while.end");
+        branchOn(ctx.expression(), bodyLabel, endLabel);
+        body.startBlock(bodyLabel);
+        visit(ctx.block());
+        body.endLoop(loop);
+        body.startBlock(endLabel);
+        return null;
+    }
+
+    @Override
+    public Operand visitReturnStatement(Splc.ReturnStatementContext ctx) {
+        Operand result = valueOf(visit(ctx.expression()));
+        body.terminate("ret " + result.typed());
+        return null;
+    }
+
+    @Override
+    public Operand visitIntegerLiteral(Splc.IntegerLiteralContext ctx) {
+        int number = new BigInteger(ctx.Number().getText()).intValue();
+        return new Operand(INT, Integer.toString(number), Kind.VALUE);
+    }
+
+    @Override
+    public Operand visitVariable(Splc.VariableContext ctx) {
+        String name = ctx.Identifier().getText();
+        Operand variable = lookup(name);
+        if (variable == null) {
+            throw new IllegalArgumentException("Unknown SPL variable: " + name);
+        }
+        return variable;
+    }
+
+    private Operand lookup(String name) {
+        for (Map<String, Operand> scope : scopes) {
+            if (scope.containsKey(name)) {
+                return scope.get(name);
+            }
+        }
+        return globals.get(name);
+    }
+
+    @Override
+    public Operand visitParenthesized(Splc.ParenthesizedContext ctx) {
+        return visit(ctx.expression());
+    }
+
+    @Override
+    public Operand visitAssignment(Splc.AssignmentContext ctx) {
+        Operand destination = visit(ctx.expression(0));
+        Operand value = valueOf(visit(ctx.expression(1)));
+        body.store(value, destination);
+        return value;
+    }
+
+    @Override
+    public Operand visitSubscript(Splc.SubscriptContext ctx) {
+        Operand array = addressOf(visit(ctx.expression(0)));
+        Operand index = valueOf(visit(ctx.expression(1)));
+        Type element = ((ArrayType) array.type()).element();
+        String address = body.pure("getelementptr " + array.type().ir() + ", " + array.typed()
+                                     + ", i32 0, " + index.typed());
+        return new Operand(element, address, Kind.ADDRESS);
+    }
+
+    @Override
+    public Operand visitMember(Splc.MemberContext ctx) {
+        Operand structure = visit(ctx.expression());
+        StructType type = (StructType) structure.type();
+        Field field = structures.get(type.name()).get(ctx.Identifier().getText());
+        if (structure.address()) {
+            String address = body.pure("getelementptr " + type.ir() + ", " + structure.typed()
+                                         + ", i32 0, i32 " + field.index());
+            return new Operand(field.type(), address, Kind.ADDRESS);
+        }
+        String value = body.assign("extractvalue " + structure.typed() + ", " + field.index());
+        return new Operand(field.type(), value, Kind.VALUE);
+    }
+
+    @Override
+    public Operand visitFunctionCall(Splc.FunctionCallContext ctx) {
+        String name = ctx.Identifier().getText();
+        Signature function = functions.get(name);
+        if (function == null) {
+            throw new IllegalArgumentException("Unknown SPL function: " + name);
+        }
+        StringJoiner arguments = new StringJoiner(", ");
+        if (ctx.argumentList() != null) {
+            List<Splc.ExpressionContext> expressions = ctx.argumentList().expression();
+            for (int i = 0; i < expressions.size(); i++) {
+                Operand argument = visit(expressions.get(i));
+                Type type = function.parameters().get(i).type();
+                arguments.add((type instanceof ArrayType ? addressOf(argument) : valueOf(argument)).typed());
+            }
+        }
+        Type type = function.returnType();
+        String result = body.assign("call " + type.ir() + " " + function.irName() + "(" + arguments + ")");
+        return new Operand(type, result, Kind.VALUE);
+    }
+
+    @Override
+    public Operand visitPower(Splc.PowerContext ctx) {
+        Operand base = valueOf(visit(ctx.expression(0)));
+        Operand exponent = valueOf(visit(ctx.expression(1)));
+        return new Operand(INT, math.power(base.ir(), exponent.ir()), Kind.VALUE);
+    }
+
+    @Override
+    public Operand visitUnary(Splc.UnaryContext ctx) {
+        Operand operand = valueOf(visit(ctx.expression()));
+        return switch (ctx.op.getType()) {
+            case Splc.PLUS -> operand;
+            case Splc.MINUS -> new Operand(INT, math.binary("sub", "0", operand.ir()), Kind.VALUE);
+            case Splc.NOT -> booleanValue(body.assign("icmp eq " + operand.typed() + ", 0"));
+            default -> throw new IllegalArgumentException("Unknown unary operator: " + ctx.op.getText());
+        };
+    }
+
+    @Override
+    public Operand visitArithmetic(Splc.ArithmeticContext ctx) {
+        String operation = switch (ctx.op.getType()) {
+            case Splc.PLUS -> "add";
+            case Splc.MINUS -> "sub";
+            case Splc.MUL -> "mul";
+            case Splc.DIV -> "sdiv";
+            case Splc.MOD -> "srem";
+            default -> throw new IllegalArgumentException("Unknown arithmetic operator: " + ctx.op.getText());
+        };
+        Operand left = valueOf(visit(ctx.expression(0)));
+        Operand right = valueOf(visit(ctx.expression(1)));
+        // 先按顺序求值，保留 read() 等副作用，再简化纯算术。
+        return new Operand(INT, math.binary(operation, left.ir(), right.ir()), Kind.VALUE);
+    }
+
+    @Override
+    public Operand visitComparison(Splc.ComparisonContext ctx) {
+        return booleanValue(compare(ctx));
+    }
+
+    private String compare(Splc.ComparisonContext ctx) {
+        String predicate = switch (ctx.op.getType()) {
+            case Splc.LT -> "slt";
+            case Splc.LE -> "sle";
+            case Splc.GT -> "sgt";
+            case Splc.GE -> "sge";
+            case Splc.EQ -> "eq";
+            case Splc.NEQ -> "ne";
+            default -> throw new IllegalArgumentException("Unknown comparison operator: " + ctx.op.getText());
+        };
+        Operand left = valueOf(visit(ctx.expression(0)));
+        Operand right = valueOf(visit(ctx.expression(1)));
+        return body.pure("icmp " + predicate + " " + left.typed() + ", " + right.ir());
+    }
+
+    @Override
+    public Operand visitLogicalAnd(Splc.LogicalAndContext ctx) {
+        return shortCircuit(ctx.expression(0), ctx.expression(1), true);
+    }
+
+    @Override
+    public Operand visitLogicalOr(Splc.LogicalOrContext ctx) {
+        return shortCircuit(ctx.expression(0), ctx.expression(1), false);
+    }
+
+    // 当逻辑表达式本身需要一个值时，例如 x = a && b，汇合后再得到 0 或 1。
+    private Operand shortCircuit(Splc.ExpressionContext left, Splc.ExpressionContext right,
+                                 boolean conjunction) {
+        String leftTest = condition(visit(left));
+        String leftBlock = body.currentBlock;
+        String rightLabel = body.label("logic.rhs");
+        String endLabel = body.label("logic.end");
+        if (conjunction) {
+            body.branch(leftTest, rightLabel, endLabel);
+        } else {
+            body.branch(leftTest, endLabel, rightLabel);
+        }
+        body.startBlock(rightLabel);
+        String rightTest = condition(visit(right));
+        String rightBlock = body.currentBlock;
+        body.jump(endLabel);
+        body.startBlock(endLabel);
+        String merged = body.assign("phi i1 [ " + !conjunction + ", %" + leftBlock
+                                    + " ], [ " + rightTest + ", %" + rightBlock + " ]");
+        return booleanValue(merged);
+    }
+
+    // if 和 while 只需要跳向正确的分支。左边为假时，&& 不计算右边。
+    private void branchOn(Splc.ExpressionContext expr, String yes, String no) {
+        if (expr instanceof Splc.ParenthesizedContext group) {
+            branchOn(group.expression(), yes, no);
+        } else if (expr instanceof Splc.LogicalAndContext and) {
+            String rhs = body.label("and.rhs");
+            branchOn(and.expression(0), rhs, no);
+            body.startBlock(rhs);
+            branchOn(and.expression(1), yes, no);
+        } else if (expr instanceof Splc.LogicalOrContext or) {
+            String rhs = body.label("or.rhs");
+            branchOn(or.expression(0), yes, rhs);
+            body.startBlock(rhs);
+            branchOn(or.expression(1), yes, no);
+        } else if (expr instanceof Splc.ComparisonContext comparison) {
+            body.branch(compare(comparison), yes, no);
+        } else {
+            body.branch(condition(visit(expr)), yes, no);
+        }
+    }
+
+    private Operand valueOf(Operand operand) {
+        return body.read(operand);
+    }
+
+    private Operand addressOf(Operand operand) {
+        if (operand.address()) {
+            return operand;
+        }
+        Operand storage = body.allocate(operand.type());
+        body.store(valueOf(operand), storage);
+        return storage;
+    }
+
+    private Operand integer(String instruction) {
+        return new Operand(INT, body.assign(instruction), Kind.VALUE);
+    }
+
+    private String condition(Operand operand) {
+        return body.assign("icmp ne " + valueOf(operand).typed() + ", 0");
+    }
+
+    private Operand booleanValue(String bit) {
+        return integer("zext i1 " + bit + " to i32");
+    }
+}

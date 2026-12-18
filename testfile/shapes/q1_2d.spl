@@ -1,0 +1,33 @@
+int main0() {
+    int n = read();
+    int m[64][64];
+    int i = 0;
+    int j = 0;
+    int s = 0;
+    int k = 0;
+    int x = 12345;
+    while (i < 64) {
+        j = 0;
+        while (j < 64) {
+            x = (x * 1103 + 12345) % 1000003;
+            m[i][j] = x % 2001 - 1000;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    while (k < 2000) {
+        i = 0;
+        s = 0;
+        while (i < 64) {
+            j = 0;
+            while (j < 64) {
+                s = (s + m[i][j]) % 1000003;
+                j = j + 1;
+            }
+            i = i + 1;
+        }
+        k = k + 1;
+    }
+    write(s);
+    return 0;
+}

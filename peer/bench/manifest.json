@@ -1,0 +1,373 @@
+{
+  "suites": {
+    "correctness": [
+      {
+        "name": "c01_signed_mod_hoist",
+        "category": "correctness/mod-sign",
+        "spl": "bench/suites/correctness/c01_signed_mod_hoist.spl",
+        "c": "bench/suites/correctness/c01_signed_mod_hoist.c",
+        "link_runtime_c": true,
+        "perf": false,
+        "inputs": [
+          "17 12345\n",
+          "50 77\n",
+          "128 999\n",
+          "200 54321\n"
+        ]
+      },
+      {
+        "name": "c02_global_in_loop_call",
+        "category": "correctness/global-state",
+        "spl": "bench/suites/correctness/c02_global_in_loop_call.spl",
+        "c": "bench/suites/correctness/c02_global_in_loop_call.c",
+        "link_runtime_c": true,
+        "perf": false,
+        "inputs": [
+          "1\n",
+          "5\n",
+          "25\n"
+        ]
+      },
+      {
+        "name": "c03_alias_overlap",
+        "category": "correctness/loop-dep",
+        "spl": "bench/suites/correctness/c03_alias_overlap.spl",
+        "c": "bench/suites/correctness/c03_alias_overlap.c",
+        "link_runtime_c": true,
+        "perf": false,
+        "inputs": [
+          "3\n",
+          "15\n",
+          "64\n",
+          "129\n"
+        ]
+      },
+      {
+        "name": "c04_short_circuit_side_effect",
+        "category": "correctness/short-circuit",
+        "spl": "bench/suites/correctness/c04_short_circuit_side_effect.spl",
+        "c": "bench/suites/correctness/c04_short_circuit_side_effect.c",
+        "link_runtime_c": true,
+        "perf": false,
+        "inputs": [
+          "0\n",
+          "1\n",
+          "10\n",
+          "40\n"
+        ]
+      },
+      {
+        "name": "c05_int32_edge",
+        "category": "correctness/div-pow-tails",
+        "spl": "bench/suites/correctness/c05_int32_edge.spl",
+        "c": "bench/suites/correctness/c05_int32_edge.c",
+        "link_runtime_c": true,
+        "perf": false,
+        "inputs": [
+          "0\n",
+          "1\n",
+          "3\n",
+          "4\n",
+          "5\n",
+          "11\n",
+          "12\n",
+          "13\n",
+          "31\n"
+        ]
+      },
+      {
+        "name": "c06_struct_value_copy",
+        "category": "correctness/struct-semantics",
+        "spl": "bench/suites/correctness/c06_struct_value_copy.spl",
+        "c": "bench/suites/correctness/c06_struct_value_copy.c",
+        "link_runtime_c": true,
+        "perf": false,
+        "inputs": [
+          "1\n",
+          "7\n",
+          "32\n"
+        ]
+      }
+    ],
+    "macro": [
+      {
+        "name": "b01_matmul_ijk",
+        "category": "dense-2d/strided",
+        "spl": "bench/suites/macro/b01_matmul_ijk.spl",
+        "c": "bench/suites/macro/b01_matmul_ijk.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "1 1\n",
+          "5 2\n",
+          "13 2\n",
+          "80 300\n"
+        ]
+      },
+      {
+        "name": "b02_matmul_ikj",
+        "category": "dense-2d/streaming",
+        "spl": "bench/suites/macro/b02_matmul_ikj.spl",
+        "c": "bench/suites/macro/b02_matmul_ikj.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "1 1\n",
+          "5 2\n",
+          "13 2\n",
+          "80 400\n"
+        ]
+      },
+      {
+        "name": "b03_conv2d",
+        "category": "stencil-2d/global",
+        "spl": "bench/suites/macro/b03_conv2d.spl",
+        "c": "bench/suites/macro/b03_conv2d.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "3 1\n",
+          "11 3\n",
+          "32 2\n",
+          "128 1100\n"
+        ]
+      },
+      {
+        "name": "b04_quicksort",
+        "category": "recursion/param-arr",
+        "spl": "bench/suites/macro/b04_quicksort.spl",
+        "c": "bench/suites/macro/b04_quicksort.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "1 7 1\n",
+          "15 13 2\n",
+          "1000 99 2\n",
+          "100000 17 14\n"
+        ]
+      },
+      {
+        "name": "b05_dp_knapsack",
+        "category": "dp/reverse-loop",
+        "spl": "bench/suites/macro/b05_dp_knapsack.spl",
+        "c": "bench/suites/macro/b05_dp_knapsack.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "5 30\n",
+          "25 200\n",
+          "50 500\n",
+          "800 32000\n"
+        ]
+      },
+      {
+        "name": "b06_sieve_nt",
+        "category": "number-theory/pow",
+        "spl": "bench/suites/macro/b06_sieve_nt.spl",
+        "c": "bench/suites/macro/b06_sieve_nt.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "10 1\n",
+          "100 2\n",
+          "2000 2\n",
+          "150000 120\n"
+        ]
+      },
+      {
+        "name": "b07_floyd_graph",
+        "category": "graph/3d-min-dp",
+        "spl": "bench/suites/macro/b07_floyd_graph.spl",
+        "c": "bench/suites/macro/b07_floyd_graph.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "4 1\n",
+          "15 2\n",
+          "40 1\n",
+          "220 10\n"
+        ]
+      },
+      {
+        "name": "b08_struct_physics",
+        "category": "struct/aos-inline",
+        "spl": "bench/suites/macro/b08_struct_physics.spl",
+        "c": "bench/suites/macro/b08_struct_physics.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "5 3\n",
+          "33 10\n",
+          "200 20\n",
+          "6000 4000\n"
+        ]
+      },
+      {
+        "name": "b09_param_array_dsp",
+        "category": "dsp/param-arr",
+        "spl": "bench/suites/macro/b09_param_array_dsp.spl",
+        "c": "bench/suites/macro/b09_param_array_dsp.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "6 2\n",
+          "19 3\n",
+          "256 4\n",
+          "25000 960\n"
+        ]
+      },
+      {
+        "name": "b10_lcg_hash_mix",
+        "category": "scalar/div-mod-dep",
+        "spl": "bench/suites/macro/b10_lcg_hash_mix.spl",
+        "c": "bench/suites/macro/b10_lcg_hash_mix.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "0 42\n",
+          "17 42\n",
+          "1000 99\n",
+          "12000000 42\n"
+        ]
+      },
+      {
+        "name": "b11_mergesort_rec",
+        "category": "recursion/global-arr",
+        "spl": "bench/suites/macro/b11_mergesort_rec.spl",
+        "c": "bench/suites/macro/b11_mergesort_rec.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "1 5 1\n",
+          "17 11 2\n",
+          "512 29 2\n",
+          "100000 31 12\n"
+        ]
+      },
+      {
+        "name": "b12_branch_fsm",
+        "category": "control/branch-logic",
+        "spl": "bench/suites/macro/b12_branch_fsm.spl",
+        "c": "bench/suites/macro/b12_branch_fsm.c",
+        "link_runtime_c": true,
+        "perf": true,
+        "inputs": [
+          "10 2\n",
+          "100 5\n",
+          "500 5\n",
+          "20000 1200\n"
+        ]
+      }
+    ],
+    "shapes": [
+      {
+        "name": "m0_control",
+        "category": "shape/vec-copy",
+        "spl": "testfile/shapes/m0_control.spl",
+        "c": "testfile/shapes/m0_control.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["17\n", "40000\n"]
+      },
+      {
+        "name": "m1_clamp",
+        "category": "shape/vec-ifconv",
+        "spl": "testfile/shapes/m1_clamp.spl",
+        "c": "testfile/shapes/m1_clamp.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["17\n", "40000\n"]
+      },
+      {
+        "name": "m2_maxred",
+        "category": "shape/vec-maxred",
+        "spl": "testfile/shapes/m2_maxred.spl",
+        "c": "testfile/shapes/m2_maxred.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["17\n", "40000\n"]
+      },
+      {
+        "name": "m3_shift",
+        "category": "shape/vec-window",
+        "spl": "testfile/shapes/m3_shift.spl",
+        "c": "testfile/shapes/m3_shift.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["17\n", "40000\n"]
+      },
+      {
+        "name": "m4_stride",
+        "category": "shape/stride-2",
+        "spl": "testfile/shapes/m4_stride.spl",
+        "c": "testfile/shapes/m4_stride.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["17\n", "40000\n"]
+      },
+      {
+        "name": "m5_condadd",
+        "category": "shape/cond-modacc",
+        "spl": "testfile/shapes/m5_condadd.spl",
+        "c": "testfile/shapes/m5_condadd.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["17\n", "40000\n"]
+      },
+      {
+        "name": "n1_dot",
+        "category": "shape/vec-dot",
+        "spl": "testfile/shapes/n1_dot.spl",
+        "c": "testfile/shapes/n1_dot.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["17\n", "40000\n"]
+      },
+      {
+        "name": "n2_matmul",
+        "category": "shape/matmul-64",
+        "spl": "testfile/shapes/n2_matmul.spl",
+        "c": "testfile/shapes/n2_matmul.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["40000\n"]
+      },
+      {
+        "name": "n4_hash",
+        "category": "shape/scalar-lcg",
+        "spl": "testfile/shapes/n4_hash.spl",
+        "c": "testfile/shapes/n4_hash.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["17\n", "40000\n"]
+      },
+      {
+        "name": "n5_select",
+        "category": "shape/vec-mulconst",
+        "spl": "testfile/shapes/n5_select.spl",
+        "c": "testfile/shapes/n5_select.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["17\n", "40000\n"]
+      },
+      {
+        "name": "r1_short",
+        "category": "shape/short-loop-1",
+        "spl": "testfile/shapes/r1_short.spl",
+        "c": "testfile/shapes/r1_short.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["4\n"]
+      },
+      {
+        "name": "r2_short",
+        "category": "shape/short-loop-2",
+        "spl": "testfile/shapes/r2_short.spl",
+        "c": "testfile/shapes/r2_short.c",
+        "link_runtime_c": false,
+        "perf": true,
+        "inputs": ["4\n"]
+      }
+    ]
+  }
+}

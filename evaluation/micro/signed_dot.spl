@@ -1,0 +1,26 @@
+int main0() {
+    int n = read();
+    int a[40000];
+    int b[40000];
+    int x = 12345;
+    int i = 0;
+    while (i < n) {
+        x = (x * 1103 + 12345) % 1000003;
+        a[i] = x % 2001 - 1000;
+        x = (x * 791 + 104729) % 1000003;
+        b[i] = x % 2001 - 1000;
+        i = i + 1;
+    }
+    int sum = 0;
+    int round = 0;
+    while (round < 700) {
+        i = 0;
+        while (i < n) {
+            sum = (sum + a[i] * b[i]) % 1000003;
+            i = i + 1;
+        }
+        round = round + 1;
+    }
+    write(sum);
+    return 0;
+}

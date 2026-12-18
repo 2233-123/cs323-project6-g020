@@ -1,0 +1,58 @@
+int signals[161][101];
+int weights[101][193];
+int out[161][193];
+
+int main0() {
+    int frames = read();
+    int channels = read();
+    int bands = read();
+    int repeats = read();
+    int row = 0;
+    int k = 0;
+    int j = 0;
+    while (row < frames) {
+        k = 0;
+        while (k < channels) {
+            signals[row][k] = (row * 173 + k * 43) % 109 - 54;
+            k = k + 1;
+        }
+        row = row + 1;
+    }
+    k = 0;
+    while (k < channels) {
+        j = 0;
+        while (j < bands) {
+            weights[k][j] = (k * 83 + j * 131) % 59 - 29;
+            j = j + 1;
+        }
+        k = k + 1;
+    }
+    int total = 0;
+    int t = 0;
+    while (t < repeats) {
+        row = 0;
+        while (row < frames) {
+            j = 0;
+            while (j < bands) {
+                int value = 0;
+                k = 0;
+                while (k < channels) {
+                    value = value + signals[row][k] * weights[k][j];
+                    k = k + 1;
+                }
+                out[row][j] = value + t;
+                j = j + 1;
+            }
+            j = 0;
+            while (j < bands) {
+                total = (total * 7 + out[row][j]) % 1000003;
+                j = j + 1;
+            }
+            row = row + 1;
+        }
+        t = t + 1;
+    }
+    write(total);
+    write(k);
+    return 0;
+}

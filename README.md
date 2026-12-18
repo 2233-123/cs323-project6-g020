@@ -1,0 +1,35 @@
+# CS323 Project 6 · G020
+
+这里保存小组的 SPL → LLVM IR 编译器、测试程序、测量数据和答辩笔记。**线上 AC 版在 [balanced](balanced/)，后续实验与它分目录保存。** 截止时间见[课程任务书](project6%28Chinese%29.pdf)。OJ 以最后一次成功的完整提交为准，全组共用提交额度。
+
+## 从哪里开始
+
+| 版本 | 用途 | 资料 |
+| --- | --- | --- |
+| [balanced](balanced/) | 已通过 50/50 的基线，1,832 行 | [提交归档](measurements/balanced-1832-oj-20261218-1513.zip) · [答辩导读](balanced/答辩导读.md) |
+| [zen40](zen40/) | 面向 x86 的候选，1,873 行 | [同机三版对照](zen40/硬件优化与答辩.md) |
+| [shape40](shape40/) | 识别等价加法、步长与复制求和，1,866 行 | [推断、反证和复测](G020评测题型推断.md) |
+| [goal40](goal40/) | 多变量选值、循环展开 | [实测](goal40/答辩与实测.md) |
+| [peer](peer/) | 交接版源码与原题库 | [与历史版本的对照](队友版对比.md) |
+| [combined](combined/) · [defense](defense/) | 高性能版及精简版，用于比较和入门 | [项目流程](项目流程.md) |
+
+行数统计包括语法和提交范围内的 Java，有效行排除空行、纯注释。根目录 `submission.zip` 是早期历史包。**请按目录核对版本，勿直接提交根目录压缩包。**
+
+## 在课程 Linux 环境复测
+
+需要 JDK 17+、ANTLR 4.13.2 complete、LLVM 19（含 clang-19 和 opt-19）、Python 3.10+、Make 和 Bash。将 ANTLR_JAR 指向本机的 complete JAR，在仓库根目录执行。
+
+```bash
+export ANTLR_JAR=/usr/local/share/antlr/antlr.jar
+python3 build.py balanced zen40 shape40 --test
+python3 evaluation/run.py build/check.json --suite all --check --jar build/shape40.jar
+python3 evaluation/compare.py build/compare.json build/balanced.jar build/zen40.jar build/shape40.jar --suite all general40 patterns --rounds 10
+```
+
+构建脚本从当前源码打包，使用临时框架，不动任何已归档的 ZIP。产物在 `build/`。如果机器不能使用逻辑核 3，给评测命令加 `--core` 指定可用核心。更多用例、目录说明和复现限制见[复测说明](复测说明.md)。
+
+## 小组协作
+
+开始前运行 `git pull --ff-only`，按改动开分支，保留 AC 与历史候选原样。新实验记录对照版本、题组、输入、硬件、计时轮数与错误。提交前检查 `git diff --cached`，不要推送本机配置、账户凭据、个人密钥和编译缓存。更改若影响原有样例，也要保留回退数据。
+
+[题型对照交互图](G020评测题型对照.html)可下载后用浏览器打开。公开榜单不提供隐藏源码，B01–B05 的算法身份均未证实。

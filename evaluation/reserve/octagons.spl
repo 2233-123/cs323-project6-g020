@@ -1,0 +1,36 @@
+int main0() {
+    int n = read();
+    int rounds = read();
+    int dx[8];
+    int dy[8];
+    int i = 0;
+    while (i < 8) {
+        dx[i] = (i * 73 % 101) - 50;
+        dy[i] = (i * 97 % 137) - 68;
+        i = i + 1;
+    }
+    int t = 0;
+    int hash = 0;
+    while (t < rounds) {
+        i = 0;
+        while (i < n) {
+            int x = i % 31 - t % 23;
+            int y = t % 41 - i % 11;
+            int best = 200000;
+            int slot = 0;
+            int k = 0;
+            while (k <= 7) {
+                int a = x - dx[k];
+                int b = y - dy[k];
+                int d = a * a + b * b;
+                if (d < best) { best = d; slot = k; }
+                k = k + 1;
+            }
+            hash = (hash + best + slot) % 1000003;
+            i = i + 1;
+        }
+        t = t + 1;
+    }
+    write(hash);
+    return 0;
+}

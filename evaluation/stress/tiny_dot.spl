@@ -1,0 +1,27 @@
+int main0() {
+    int n = read();
+    int rounds = read();
+    int history[16];
+    int weights[16];
+    int i = 0;
+    while (i < n) {
+        history[i] = 1 + i;
+        weights[i] = 3 * i - 5;
+        i = i + 1;
+    }
+    int t = 0;
+    int result = 0;
+    while (t < rounds) {
+        int sum = 0;
+        i = 0;
+        while (i < n) {
+            sum = sum + history[i] * weights[i];
+            i = i + 1;
+        }
+        result = (result * 17 + sum) % 65521;
+        if (n > 0) { history[t % n] = result % 101; }
+        t = t + 1;
+    }
+    write(result);
+    return 0;
+}

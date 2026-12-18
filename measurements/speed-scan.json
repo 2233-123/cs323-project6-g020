@@ -1,0 +1,2122 @@
+{
+  "bfs": {
+    "full": {
+      "hash": "8e8d7259df0be9526b86175de5c4d2c0cb65a088887f0b7ce6a45de1b72da71e",
+      "code": "9d20233d5eefaaacb62386affd33425c107dfbc6edebbb7079871ee21efc6c9c",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          89989,
+          99520
+        ],
+        [
+          93433,
+          101154
+        ],
+        [
+          92229,
+          100595
+        ],
+        [
+          93691,
+          106830
+        ],
+        [
+          92453,
+          107127
+        ]
+      ],
+      "speedup": 0.8962959943791656,
+      "cv_percent_c_spl": [
+        1.5848556290156914,
+        3.5322489581644767
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "69765c91c9dbdda3c91d72a7c309be492573f6d46b635934f881dd3d9998fb24",
+      "code": "6beb150012ae9cea66f42105b0beb6800accbc24b5eb1eb52ce7d74aecc8e0d3",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          89989,
+          93616
+        ],
+        [
+          93433,
+          93144
+        ],
+        [
+          92229,
+          95144
+        ],
+        [
+          93691,
+          95855
+        ],
+        [
+          92453,
+          94715
+        ]
+      ],
+      "speedup": 0.9773976980743914,
+      "cv_percent_c_spl": [
+        1.5848556290156914,
+        1.173313556261334
+      ]
+    },
+    "NO_IVSR": {
+      "hash": "5ab46698a13957a0eb53d95fc203669d36ae665c6146e4d6ae48a1c9405bf7e7",
+      "code": "d7d6fb28cdab545fd87c23431ff2c4e4f2296e66f2ca86b324aed17147c42811",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          89989,
+          98929
+        ],
+        [
+          93433,
+          98771
+        ],
+        [
+          92229,
+          101654
+        ],
+        [
+          93691,
+          103701
+        ],
+        [
+          92453,
+          107268
+        ]
+      ],
+      "speedup": 0.9049072842101963,
+      "cv_percent_c_spl": [
+        1.5848556290156914,
+        3.484791569535609
+      ]
+    },
+    "NO_ROTATE": {
+      "hash": "1ea17202b62edf03eb543d5b7c8635699ff11dcc2de16be57e836b668eae0948",
+      "code": "00414ef436d385af75b2a56dea43b60bf2289e61df10f403d9c027370d2edaf5",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          89989,
+          101547
+        ],
+        [
+          93433,
+          99538
+        ],
+        [
+          92229,
+          99855
+        ],
+        [
+          93691,
+          107910
+        ],
+        [
+          92453,
+          103852
+        ]
+      ],
+      "speedup": 0.9007084037120979,
+      "cv_percent_c_spl": [
+        1.5848556290156914,
+        3.3700182873821465
+      ]
+    },
+    "NO_IFCONV": {
+      "hash": "19c2ca3d28b9bc7b1b162994d7ddf1c8872633eeca227956b2d5e0f1efdb0246",
+      "code": "f12db8d06dfabbec59b215e1af3c6a9e56947972749b3295aa4f5caea4d9b343",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          89989,
+          100838
+        ],
+        [
+          93433,
+          100120
+        ],
+        [
+          92229,
+          100500
+        ],
+        [
+          93691,
+          100215
+        ],
+        [
+          92453,
+          101063
+        ]
+      ],
+      "speedup": 0.9185636198720601,
+      "cv_percent_c_spl": [
+        1.5848556290156914,
+        0.3995903696551491
+      ]
+    },
+    "NO_VEC": {
+      "hash": "3b46cf279e427cb1dce94a9c41dc0bab7830ed3548e9c073fa8c4fe113ffb173",
+      "code": "2ca91628342213699b4535ecc55411806faeba8c6d4d5252ec3746501490a328",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          89989,
+          100159
+        ],
+        [
+          93433,
+          104581
+        ],
+        [
+          92229,
+          101733
+        ],
+        [
+          93691,
+          102146
+        ],
+        [
+          92453,
+          112752
+        ]
+      ],
+      "speedup": 0.8857320410993323,
+      "cv_percent_c_spl": [
+        1.5848556290156914,
+        4.792388529306769
+      ]
+    },
+    "NO_DIV": {
+      "hash": "babe82506e8d3ed5f4ce463cebb00f9be24b8838898da744c3721137b9321754",
+      "code": "67bcf3a0368f8f24e8c7c2713d3bbe8a710642e02ce353a5590f6cf29bd3ce23",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          89989,
+          103989
+        ],
+        [
+          93433,
+          101631
+        ],
+        [
+          92229,
+          104687
+        ],
+        [
+          93691,
+          104513
+        ],
+        [
+          92453,
+          103818
+        ]
+      ],
+      "speedup": 0.8903994693794129,
+      "cv_percent_c_spl": [
+        1.5848556290156914,
+        1.1816697458805587
+      ]
+    },
+    "NO_VUNROLL": {
+      "hash": "8e8d7259df0be9526b86175de5c4d2c0cb65a088887f0b7ce6a45de1b72da71e",
+      "code": "9d20233d5eefaaacb62386affd33425c107dfbc6edebbb7079871ee21efc6c9c",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  },
+  "stair_cost": {
+    "full": {
+      "hash": "a3d76a6ea704ef80daef8ab8d8bf733568e5d148d2710c0673ad8055420a940a",
+      "code": "974942814679b24bcc888df1c96c420cfcfef7a1e572067d23d4c414c4bc8071",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          182733,
+          66681
+        ],
+        [
+          179689,
+          65238
+        ],
+        [
+          178150,
+          66782
+        ],
+        [
+          188835,
+          68910
+        ],
+        [
+          184635,
+          68842
+        ]
+      ],
+      "speedup": 2.7167004009475315,
+      "cv_percent_c_spl": [
+        2.306155146310088,
+        2.3347194424458837
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "7c8951b25462f684ee49297d7f1a847b46c662a9fa3fa76dc18268754ab9a6cd",
+      "code": "206174b3dd610dc67803ab7d85b70d43ec6130a91b761a959ca2deafb513aec6",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          182733,
+          79477
+        ],
+        [
+          179689,
+          76579
+        ],
+        [
+          178150,
+          81206
+        ],
+        [
+          188835,
+          80669
+        ],
+        [
+          184635,
+          82410
+        ]
+      ],
+      "speedup": 2.283158607287288,
+      "cv_percent_c_spl": [
+        2.306155146310088,
+        2.769118709003971
+      ]
+    },
+    "NO_IVSR": {
+      "hash": "663f91979a728489c7a89f922bb3833d1e07e86fd9eb7183ab486cdee902323c",
+      "code": "6304d4a7e529f9cb50faf5a5b296f5c9567c83e78c8486c9b741761cd2f3ac32",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          182733,
+          80687
+        ],
+        [
+          179689,
+          78742
+        ],
+        [
+          178150,
+          78345
+        ],
+        [
+          188835,
+          76582
+        ],
+        [
+          184635,
+          79972
+        ]
+      ],
+      "speedup": 2.3179738694690712,
+      "cv_percent_c_spl": [
+        2.306155146310088,
+        2.009133065475083
+      ]
+    },
+    "NO_ROTATE": {
+      "hash": "b138070931baf317c784c4fcf8d47b39bcfda0695da19dfbc3444621d2d8a19b",
+      "code": "799a60df497b774337de83dbf7efd6111d033524725b5981bab09a56e7adceb7",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          182733,
+          67513
+        ],
+        [
+          179689,
+          66538
+        ],
+        [
+          178150,
+          66674
+        ],
+        [
+          188835,
+          66585
+        ],
+        [
+          184635,
+          66611
+        ]
+      ],
+      "speedup": 2.7373001398534385,
+      "cv_percent_c_spl": [
+        2.306155146310088,
+        0.6144592130324091
+      ]
+    },
+    "NO_IFCONV": {
+      "hash": "43071749be4be9e4989c43ca88d76c0e8ccd3087d000c1426fa654d24b978ee9",
+      "code": "774b9a4982e3b5742390a1cd8072750b5c4cad12647bc1d7d632e3c72f78ce12",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          182733,
+          134999
+        ],
+        [
+          179689,
+          126358
+        ],
+        [
+          178150,
+          126309
+        ],
+        [
+          188835,
+          129827
+        ],
+        [
+          184635,
+          131834
+        ]
+      ],
+      "speedup": 1.40767594755801,
+      "cv_percent_c_spl": [
+        2.306155146310088,
+        2.8600230966038347
+      ]
+    },
+    "NO_VEC": {
+      "hash": "e565988239e059fc945aa3e009f12a11a2cd1f972e46d328450cc2c1b8ee33e6",
+      "code": "974942814679b24bcc888df1c96c420cfcfef7a1e572067d23d4c414c4bc8071",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_DIV": {
+      "hash": "7db94f0e312b9c1e5db8f4e0fd1c2164fa15401bb3ce4264da7a6de5aa55b125",
+      "code": "8c31534442bbf22136ee345ba1c6ad8f5cea35849fb855b8261614c1c961ccad",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          182733,
+          65967
+        ],
+        [
+          179689,
+          68044
+        ],
+        [
+          178150,
+          65949
+        ],
+        [
+          188835,
+          66309
+        ],
+        [
+          184635,
+          67038
+        ]
+      ],
+      "speedup": 2.7423426450689607,
+      "cv_percent_c_spl": [
+        2.306155146310088,
+        1.334873946204169
+      ]
+    },
+    "NO_VUNROLL": {
+      "hash": "a3d76a6ea704ef80daef8ab8d8bf733568e5d148d2710c0673ad8055420a940a",
+      "code": "974942814679b24bcc888df1c96c420cfcfef7a1e572067d23d4c414c4bc8071",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  },
+  "merge_sort": {
+    "full": {
+      "hash": "14b2847afc608592d6f279458268ec06ac715934a07020eac80e1e2107e7144c",
+      "code": "fe686de727d5a2b33fff7b69797e604b0fbe666f358d2c574793331f006fddfc",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          63632,
+          59129
+        ],
+        [
+          61499,
+          62150
+        ],
+        [
+          61265,
+          56084
+        ],
+        [
+          60259,
+          56955
+        ],
+        [
+          63701,
+          58250
+        ]
+      ],
+      "speedup": 1.0607995406196167,
+      "cv_percent_c_spl": [
+        2.46361902834548,
+        4.00831646423962
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "c3ac7bb7d0987cfb17532e79b6845d6c6e23c2d905caac95aecece3e7b65c32e",
+      "code": "0760ed5ccee00460c9f89c87148a735c33468052d0f7ca5eb736351b1141f8c9",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          63632,
+          64228
+        ],
+        [
+          61499,
+          64031
+        ],
+        [
+          61265,
+          61180
+        ],
+        [
+          60259,
+          61212
+        ],
+        [
+          63701,
+          63313
+        ]
+      ],
+      "speedup": 0.9885082366131148,
+      "cv_percent_c_spl": [
+        2.46361902834548,
+        2.383973151712992
+      ]
+    },
+    "NO_IVSR": {
+      "hash": "0adbbbbdef15eb81e963f587211c0e29917283e823bb0a8f4ca89b0a63757682",
+      "code": "18b5ffc985dac19b5870b3add834e17a5e5c7e5be48c31a26a7db4ebf231bc98",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          63632,
+          62134
+        ],
+        [
+          61499,
+          60637
+        ],
+        [
+          61265,
+          62064
+        ],
+        [
+          60259,
+          58226
+        ],
+        [
+          63701,
+          58652
+        ]
+      ],
+      "speedup": 1.0286464288910322,
+      "cv_percent_c_spl": [
+        2.46361902834548,
+        3.0554104925119274
+      ]
+    },
+    "NO_ROTATE": {
+      "hash": "e8bdef3928420e8ccecd0d3c2e035b6ef22edd5f08f0f965e7c175f0c6ff3f35",
+      "code": "024233c118084e32bcff9e5039a2dfae816e7a2d67e9db785f27a74602a0a058",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          63632,
+          57971
+        ],
+        [
+          61499,
+          58413
+        ],
+        [
+          61265,
+          57219
+        ],
+        [
+          60259,
+          60302
+        ],
+        [
+          63701,
+          58576
+        ]
+      ],
+      "speedup": 1.0611150809796193,
+      "cv_percent_c_spl": [
+        2.46361902834548,
+        1.9456325831786718
+      ]
+    },
+    "NO_IFCONV": {
+      "hash": "0dd126f19af7eff5c66595f2e2b520ff760bcc1e2b4d9ba7eceae0dcd93f0fc2",
+      "code": "76d367aba9be077d7243a0847166d5510bcfa0744202489e4d688986815cc7b1",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          63632,
+          56783
+        ],
+        [
+          61499,
+          63443
+        ],
+        [
+          61265,
+          57506
+        ],
+        [
+          60259,
+          56970
+        ],
+        [
+          63701,
+          58136
+        ]
+      ],
+      "speedup": 1.0598214712571457,
+      "cv_percent_c_spl": [
+        2.46361902834548,
+        4.739454284984305
+      ]
+    },
+    "NO_VEC": {
+      "hash": "31751dddbbef31b87e8f432adc2948fcc33a341f4feca239aebaab7ece01d68f",
+      "code": "fe686de727d5a2b33fff7b69797e604b0fbe666f358d2c574793331f006fddfc",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_DIV": {
+      "hash": "fe40a0f66acf5af7cf85979a2e851c1b33df9fab4b36415a10ef2696bc102241",
+      "code": "0982a93b3a9295ab5bcb9cfdf099296694ee84cd9de3ad9eea528e8d3f16f987",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          63632,
+          59766
+        ],
+        [
+          61499,
+          58537
+        ],
+        [
+          61265,
+          60082
+        ],
+        [
+          60259,
+          56677
+        ],
+        [
+          63701,
+          60577
+        ]
+      ],
+      "speedup": 1.0497803063871816,
+      "cv_percent_c_spl": [
+        2.46361902834548,
+        2.6436385234702104
+      ]
+    },
+    "NO_VUNROLL": {
+      "hash": "14b2847afc608592d6f279458268ec06ac715934a07020eac80e1e2107e7144c",
+      "code": "fe686de727d5a2b33fff7b69797e604b0fbe666f358d2c574793331f006fddfc",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  },
+  "kmp": {
+    "full": {
+      "hash": "25a43333db10773d7bc6e5700ce50bbe53a88642b508434ea908956109762c81",
+      "code": "c553c5676edf1e1d5aac3d16fdea0001140aa4eb87f9a40b2935578be43bc6cd",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          198897,
+          151321
+        ],
+        [
+          211045,
+          184030
+        ],
+        [
+          199988,
+          151701
+        ],
+        [
+          207664,
+          155031
+        ],
+        [
+          206369,
+          154730
+        ]
+      ],
+      "speedup": 1.2850731602019545,
+      "cv_percent_c_spl": [
+        2.533334486979355,
+        8.717911286487933
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "2d20668c4a40f5b7fd239290b24a4dc1c7d8c736f2562472e032276ed7433806",
+      "code": "ee583acef106bfb5d9da3edc66b2febb1d9ecc0b2cf1728133f88fc3edd93498",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          198897,
+          147936
+        ],
+        [
+          211045,
+          164839
+        ],
+        [
+          199988,
+          153081
+        ],
+        [
+          207664,
+          148344
+        ],
+        [
+          206369,
+          155548
+        ]
+      ],
+      "speedup": 1.3302574349007728,
+      "cv_percent_c_spl": [
+        2.533334486979355,
+        4.470610605627292
+      ]
+    },
+    "NO_IVSR": {
+      "hash": "76ff0732c421f65b3b2f8fd26ecaf90f2dabb3d1142c1d206045cadce596b69b",
+      "code": "31ae39ed02b5945b19f9db0944403bd5959d667318ef1e8745fda98f2f163ef9",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          198897,
+          151165
+        ],
+        [
+          211045,
+          169861
+        ],
+        [
+          199988,
+          155697
+        ],
+        [
+          207664,
+          152655
+        ],
+        [
+          206369,
+          151924
+        ]
+      ],
+      "speedup": 1.3105854074352812,
+      "cv_percent_c_spl": [
+        2.533334486979355,
+        4.988591269707712
+      ]
+    },
+    "NO_ROTATE": {
+      "hash": "173348ef21a2cfaf6b37e78eb9ec5393518b479bd3b7900ffc56ac745b35f480",
+      "code": "1bf11f9069b9e389c3239b2d721768660a79742b514554433339e8d51e5c733e",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          198897,
+          149571
+        ],
+        [
+          211045,
+          198002
+        ],
+        [
+          199988,
+          158278
+        ],
+        [
+          207664,
+          151841
+        ],
+        [
+          206369,
+          158691
+        ]
+      ],
+      "speedup": 1.2542679110172554,
+      "cv_percent_c_spl": [
+        2.533334486979355,
+        12.135641890348
+      ]
+    },
+    "NO_IFCONV": {
+      "hash": "6eb5843b2ac907d6b7065cc4eccdb536feec9401e73d5662407593e1d5392faa",
+      "code": "1a6607042b052f488d44dffe24db2952141d52b2977a1da5ffd457676d4e1b79",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          198897,
+          165487
+        ],
+        [
+          211045,
+          176822
+        ],
+        [
+          199988,
+          172187
+        ],
+        [
+          207664,
+          163190
+        ],
+        [
+          206369,
+          168005
+        ]
+      ],
+      "speedup": 1.2108003987271947,
+      "cv_percent_c_spl": [
+        2.533334486979355,
+        3.2157348300610047
+      ]
+    },
+    "NO_VEC": {
+      "hash": "3d8fe60501476ebc8d9f9ce020382cef02c3e9c788645ea40ef4474dc707e568",
+      "code": "c553c5676edf1e1d5aac3d16fdea0001140aa4eb87f9a40b2935578be43bc6cd",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_DIV": {
+      "hash": "9b0cc1556b4cb6c36359da1a5db82fa188355ee991aa8f09e6bdc650f0b8df22",
+      "code": "baf37548e7349b20d3c2f08a8e916d98634bf39307d6abfb61abe57851fd54c0",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          198897,
+          177349
+        ],
+        [
+          211045,
+          176781
+        ],
+        [
+          199988,
+          179345
+        ],
+        [
+          207664,
+          173494
+        ],
+        [
+          206369,
+          172121
+        ]
+      ],
+      "speedup": 1.1647988260587654,
+      "cv_percent_c_spl": [
+        2.533334486979355,
+        1.6771445054148064
+      ]
+    },
+    "NO_VUNROLL": {
+      "hash": "25a43333db10773d7bc6e5700ce50bbe53a88642b508434ea908956109762c81",
+      "code": "c553c5676edf1e1d5aac3d16fdea0001140aa4eb87f9a40b2935578be43bc6cd",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  },
+  "shell_sort": {
+    "full": {
+      "hash": "98e96f6770b1348793b54804c4e2772f22c10b3c592cacf2392b762130299c5b",
+      "code": "fb1805351e43dcfddfa9241aea58ec3d578a2dcb1e72d65765229579c1320b9e",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          50049,
+          42419
+        ],
+        [
+          48667,
+          42108
+        ],
+        [
+          47012,
+          40858
+        ],
+        [
+          48177,
+          42527
+        ],
+        [
+          47215,
+          44734
+        ]
+      ],
+      "speedup": 1.1339032946775394,
+      "cv_percent_c_spl": [
+        2.5431067213986815,
+        3.29261391172483
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "3d1008fef5c0d59b07b289bce75cfd98d1eac72499af04c1db1eb3466ba9b0b6",
+      "code": "a15d7e40691b9c7ede4a389414150d62464a31e3bf3d9f114ff5f8bcc2cc1b88",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          50049,
+          43280
+        ],
+        [
+          48667,
+          41912
+        ],
+        [
+          47012,
+          44055
+        ],
+        [
+          48177,
+          42955
+        ],
+        [
+          47215,
+          46592
+        ]
+      ],
+      "speedup": 1.102041189429326,
+      "cv_percent_c_spl": [
+        2.5431067213986815,
+        4.0237310173913405
+      ]
+    },
+    "NO_IVSR": {
+      "hash": "b7eb7b97bdd1e8da918af13d06dc4a08ec373a1090f9ff0fb395a261fbc7af15",
+      "code": "e100f4a705331bde4b2735b6207970ebcf27d870dd781aa3890891cc4ceef627",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          50049,
+          41656
+        ],
+        [
+          48667,
+          41528
+        ],
+        [
+          47012,
+          41414
+        ],
+        [
+          48177,
+          41277
+        ],
+        [
+          47215,
+          40833
+        ]
+      ],
+      "speedup": 1.1664763821429263,
+      "cv_percent_c_spl": [
+        2.5431067213986815,
+        0.7665199746792922
+      ]
+    },
+    "NO_ROTATE": {
+      "hash": "68a348b8aa58ed3ed1afeeafd1702fe451afcc4cd10bc82e6254716025b7e2c9",
+      "code": "dedd99d8e5c4c61f7610ac68cd3d402f76bac6244c3f139d1b19dd822041e730",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          50049,
+          43244
+        ],
+        [
+          48667,
+          43599
+        ],
+        [
+          47012,
+          42266
+        ],
+        [
+          48177,
+          41187
+        ],
+        [
+          47215,
+          43171
+        ]
+      ],
+      "speedup": 1.1295422711707195,
+      "cv_percent_c_spl": [
+        2.5431067213986815,
+        2.2839611309251406
+      ]
+    },
+    "NO_IFCONV": {
+      "hash": "98e96f6770b1348793b54804c4e2772f22c10b3c592cacf2392b762130299c5b",
+      "code": "fb1805351e43dcfddfa9241aea58ec3d578a2dcb1e72d65765229579c1320b9e",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_VEC": {
+      "hash": "0703d980bdd7edfc0ec82f6924311a8d4711427fa2d573b70d3e19c1299b82ef",
+      "code": "50b1e08efc897ebea05afca4e3d6866f95e3ca889cb22ee311293f2259a62fe2",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          50049,
+          43793
+        ],
+        [
+          48667,
+          42070
+        ],
+        [
+          47012,
+          41559
+        ],
+        [
+          48177,
+          42276
+        ],
+        [
+          47215,
+          42929
+        ]
+      ],
+      "speedup": 1.1340046184162877,
+      "cv_percent_c_spl": [
+        2.5431067213986815,
+        2.0273802311151408
+      ]
+    },
+    "NO_DIV": {
+      "hash": "f3e8fc0b08cfb09be37ab03adc55c8bc610eec3ee8c5a2e0471d4c33aa58376a",
+      "code": "53e88c3d56b751f05d6ebab4fb7f55b61831ac0ffe0ae2b2a377f291f0cf3024",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          50049,
+          44136
+        ],
+        [
+          48667,
+          43481
+        ],
+        [
+          47012,
+          44598
+        ],
+        [
+          48177,
+          45638
+        ],
+        [
+          47215,
+          44070
+        ]
+      ],
+      "speedup": 1.086502976257531,
+      "cv_percent_c_spl": [
+        2.5431067213986815,
+        1.814293498808032
+      ]
+    },
+    "NO_VUNROLL": {
+      "hash": "98e96f6770b1348793b54804c4e2772f22c10b3c592cacf2392b762130299c5b",
+      "code": "fb1805351e43dcfddfa9241aea58ec3d578a2dcb1e72d65765229579c1320b9e",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  },
+  "quicksort": {
+    "full": {
+      "hash": "43a09f2b2f9c457bd0eb11db7cf31a0e18786a405d03fc8fc9e20257e3a2ab34",
+      "code": "6a51c531e33d7518db827499298b18fc4ca793a891ce70e53157519a3f6f845b",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          75604,
+          63265
+        ],
+        [
+          73656,
+          63736
+        ],
+        [
+          73893,
+          63845
+        ],
+        [
+          74588,
+          64145
+        ],
+        [
+          75041,
+          62961
+        ]
+      ],
+      "speedup": 1.1724474134460547,
+      "cv_percent_c_spl": [
+        1.0780564794238663,
+        0.7441201322762557
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "ad289ce68955f98add9d803ff1d544123f29794d9347d3065ad527e5567d1ca2",
+      "code": "b1b2bdc230cf24ae6ff276eda61407a6b518f107255076f55bbd79410996a6e9",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          75604,
+          62967
+        ],
+        [
+          73656,
+          61768
+        ],
+        [
+          73893,
+          62818
+        ],
+        [
+          74588,
+          64188
+        ],
+        [
+          75041,
+          64608
+        ]
+      ],
+      "speedup": 1.1783884254415218,
+      "cv_percent_c_spl": [
+        1.0780564794238663,
+        1.799498439837735
+      ]
+    },
+    "NO_IVSR": {
+      "hash": "e76adb901ea64b496c22850ef2002367741b123f0cfdeaa8dd4ac47a6d38aded",
+      "code": "4edf3f815585b8ca944edb74fbce0235bb4959f9f10b8269cbb687abb452f0da",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          75604,
+          60930
+        ],
+        [
+          73656,
+          62271
+        ],
+        [
+          73893,
+          64558
+        ],
+        [
+          74588,
+          64112
+        ],
+        [
+          75041,
+          63540
+        ]
+      ],
+      "speedup": 1.1818928318923563,
+      "cv_percent_c_spl": [
+        1.0780564794238663,
+        2.3429919899094203
+      ]
+    },
+    "NO_ROTATE": {
+      "hash": "f21784d75ed07cda0b61bbd2db65cf9325d1ec576bdeb7e9466312e7032298c9",
+      "code": "af36d44be0d90ec093b26fac4a864ce4fbbf38956b6817008dc785a0034d7c9b",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          75604,
+          70616
+        ],
+        [
+          73656,
+          63978
+        ],
+        [
+          73893,
+          64655
+        ],
+        [
+          74588,
+          64044
+        ],
+        [
+          75041,
+          64950
+        ]
+      ],
+      "speedup": 1.1356891083739789,
+      "cv_percent_c_spl": [
+        1.0780564794238663,
+        4.27572751644925
+      ]
+    },
+    "NO_IFCONV": {
+      "hash": "9ef7a215b30d3b7398da7db5f1cd0b988352ea83004aac1baa1b93cf86c96318",
+      "code": "1209c4b35a08ccd77d3aa871f1aea37dbcfdd2467d588145fd64102787992552",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          75604,
+          68286
+        ],
+        [
+          73656,
+          60110
+        ],
+        [
+          73893,
+          63320
+        ],
+        [
+          74588,
+          62237
+        ],
+        [
+          75041,
+          63012
+        ]
+      ],
+      "speedup": 1.176098307384096,
+      "cv_percent_c_spl": [
+        1.0780564794238663,
+        4.745928119547722
+      ]
+    },
+    "NO_VEC": {
+      "hash": "934813caca71a6fadf9669bc9f5550ca417ce98281ef4ff6768211b7fef6fae0",
+      "code": "6a51c531e33d7518db827499298b18fc4ca793a891ce70e53157519a3f6f845b",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_DIV": {
+      "hash": "20fae9c165a9c50bdd7496052647305e43661f4bda0cd9200897d4c264f6d9e9",
+      "code": "7fe19a5387473695114dd03262c37cbff3e610a47b40cf77773bbdae7c8746ec",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          75604,
+          64711
+        ],
+        [
+          73656,
+          64423
+        ],
+        [
+          73893,
+          66308
+        ],
+        [
+          74588,
+          65591
+        ],
+        [
+          75041,
+          66351
+        ]
+      ],
+      "speedup": 1.1386689636634655,
+      "cv_percent_c_spl": [
+        1.0780564794238663,
+        1.3585530609558605
+      ]
+    },
+    "NO_VUNROLL": {
+      "hash": "43a09f2b2f9c457bd0eb11db7cf31a0e18786a405d03fc8fc9e20257e3a2ab34",
+      "code": "6a51c531e33d7518db827499298b18fc4ca793a891ce70e53157519a3f6f845b",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  },
+  "rectangle": {
+    "full": {
+      "hash": "42a20b375f60b94fdce86bfa50602f420f3db0b6775239d586b9be41c6d997ba",
+      "code": "4648fe3730d6528cb8b17cb1fa9a997e2fd0e997f1e050e6624314d398e3e167",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          150373,
+          120005
+        ],
+        [
+          143685,
+          115737
+        ],
+        [
+          147116,
+          119177
+        ],
+        [
+          152391,
+          125014
+        ],
+        [
+          151885,
+          119907
+        ]
+      ],
+      "speedup": 1.2427480661509736,
+      "cv_percent_c_spl": [
+        2.4522117256059794,
+        2.764410506646108
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "cb2f025a5b29494c25cf2f07895672bb63a9f579f9cfeadd67d80df97b0d9323",
+      "code": "ac9b5a3b87d4ef25d2e5c24367d4ae1d4bd0b391279300faf9d2b6cf13aedd3e",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          150373,
+          122154
+        ],
+        [
+          143685,
+          118440
+        ],
+        [
+          147116,
+          117002
+        ],
+        [
+          152391,
+          119094
+        ],
+        [
+          151885,
+          121198
+        ]
+      ],
+      "speedup": 1.246805421751231,
+      "cv_percent_c_spl": [
+        2.4522117256059794,
+        1.7454591752667625
+      ]
+    },
+    "NO_IVSR": {
+      "hash": "144a1bf1d0cbbbbc76201fc084ccb9ad152a176a72a9c7ecf8eccecf27787001",
+      "code": "e42ad31fd1c7d698e63da1bbc5a94b09743436b74d55bca3750c1ab968ea129b",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          150373,
+          127036
+        ],
+        [
+          143685,
+          121843
+        ],
+        [
+          147116,
+          124503
+        ],
+        [
+          152391,
+          125386
+        ],
+        [
+          151885,
+          127568
+        ]
+      ],
+      "speedup": 1.1901758800388291,
+      "cv_percent_c_spl": [
+        2.4522117256059794,
+        1.8180071201351682
+      ]
+    },
+    "NO_ROTATE": {
+      "hash": "6936faa098a9cdddfc5b14eca923d870e36dd4eda94144a62a4e169660e3f609",
+      "code": "729e84701a8f7307150ae5a9fee645c03e57176aa2ebf9a29abc38dce4f14041",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          150373,
+          124469
+        ],
+        [
+          143685,
+          118286
+        ],
+        [
+          147116,
+          119580
+        ],
+        [
+          152391,
+          124713
+        ],
+        [
+          151885,
+          119948
+        ]
+      ],
+      "speedup": 1.2280970550053047,
+      "cv_percent_c_spl": [
+        2.4522117256059794,
+        2.454394422101466
+      ]
+    },
+    "NO_IFCONV": {
+      "hash": "b4deccc53a280ab6754fb9a84f23cd71f61db87473dd36a85882360e4e130531",
+      "code": "86ab9b39e6bcf3afd45e6f94740d162bea9e47622db68e8382387528816f1e1d",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          150373,
+          125348
+        ],
+        [
+          143685,
+          122211
+        ],
+        [
+          147116,
+          121924
+        ],
+        [
+          152391,
+          136067
+        ],
+        [
+          151885,
+          122172
+        ]
+      ],
+      "speedup": 1.187547990989642,
+      "cv_percent_c_spl": [
+        2.4522117256059794,
+        4.8181171633870425
+      ]
+    },
+    "NO_VEC": {
+      "hash": "93669ed42f909b479ea765f70995ed54dc90dbc6078cbe28f0215aec9b481a10",
+      "code": "3a332f1955a19d813fbe13a40d675af4189056126fa8c1c14aeff3bbacf19621",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          150373,
+          124209
+        ],
+        [
+          143685,
+          121149
+        ],
+        [
+          147116,
+          123031
+        ],
+        [
+          152391,
+          122451
+        ],
+        [
+          151885,
+          124647
+        ]
+      ],
+      "speedup": 1.2111547441294455,
+      "cv_percent_c_spl": [
+        2.4522117256059794,
+        1.138428624847161
+      ]
+    },
+    "NO_DIV": {
+      "hash": "93d315856fd4c3d5e030ab6de55ea6819eeeebb1b3fa31685026b7309b31943a",
+      "code": "e3915616a3f82b317ea719f62b9ba9c6b60c0308de847a4288e115e4bbd7fbcf",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          150373,
+          133184
+        ],
+        [
+          143685,
+          133223
+        ],
+        [
+          147116,
+          137196
+        ],
+        [
+          152391,
+          134197
+        ],
+        [
+          151885,
+          137876
+        ]
+      ],
+      "speedup": 1.1032654704325742,
+      "cv_percent_c_spl": [
+        2.4522117256059794,
+        1.6589362310024829
+      ]
+    },
+    "NO_VUNROLL": {
+      "hash": "42a20b375f60b94fdce86bfa50602f420f3db0b6775239d586b9be41c6d997ba",
+      "code": "4648fe3730d6528cb8b17cb1fa9a997e2fd0e997f1e050e6624314d398e3e167",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  },
+  "delta_decode": {
+    "full": {
+      "hash": "25911eaa377406a0912af6511d963fad03d161fe75da2d912321f7170b9eb2e2",
+      "code": "fd834eeed8e437b56ea1668b0df182b4f6cf2fb45c16b944dd6a53465764f07f",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          45146,
+          42394
+        ],
+        [
+          45585,
+          42800
+        ],
+        [
+          44843,
+          42120
+        ],
+        [
+          45837,
+          43163
+        ],
+        [
+          45435,
+          42025
+        ]
+      ],
+      "speedup": 1.0675005411713772,
+      "cv_percent_c_spl": [
+        0.8511234474638003,
+        1.1227820459903834
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "c8a30f258a7c25b48f24db1a6b42befc4729742e90f3897ff74508fdaf900f70",
+      "code": "78449d53cd63d4892fe190b7e82f5d0e3ee0fc93f47928484526df59f4fbc535",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          45146,
+          41845
+        ],
+        [
+          45585,
+          42626
+        ],
+        [
+          44843,
+          41719
+        ],
+        [
+          45837,
+          42474
+        ],
+        [
+          45435,
+          41117
+        ]
+      ],
+      "speedup": 1.0813467377884556,
+      "cv_percent_c_spl": [
+        0.8511234474638003,
+        1.4545001223386538
+      ]
+    },
+    "NO_IVSR": {
+      "hash": "e3f0bf38bbeb34919ebd6c0856802b0c071e1e8ab31b191e1aa766daa030fff8",
+      "code": "2c8f89050c9a72f6a31dcb4fabae2f2bdb6b429581535210ee71c088713123b3",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          45146,
+          42300
+        ],
+        [
+          45585,
+          41990
+        ],
+        [
+          44843,
+          43936
+        ],
+        [
+          45837,
+          41779
+        ],
+        [
+          45435,
+          42552
+        ]
+      ],
+      "speedup": 1.0672243210056596,
+      "cv_percent_c_spl": [
+        0.8511234474638003,
+        1.9974186082243404
+      ]
+    },
+    "NO_ROTATE": {
+      "hash": "3442b50bff7bc0c1d728572768855f358d3132cee7baa37a5c12217774d1701e",
+      "code": "881dc91e01c0cdd5d4b0996381073db1ae0ea79080ecbfdc15a87a2dfe093877",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          45146,
+          41594
+        ],
+        [
+          45585,
+          41370
+        ],
+        [
+          44843,
+          45424
+        ],
+        [
+          45837,
+          41590
+        ],
+        [
+          45435,
+          41392
+        ]
+      ],
+      "speedup": 1.073217580545962,
+      "cv_percent_c_spl": [
+        0.8511234474638003,
+        4.172963988328654
+      ]
+    },
+    "NO_IFCONV": {
+      "hash": "d525bb1fdaba113cd2aee7d29ef81a3658ea2cc95ce9091b0ae2995e922c0b06",
+      "code": "e1b6b0b398f8260a120e0b58c938bd024aac376e70f713c0196ca66361f0997d",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          45146,
+          42788
+        ],
+        [
+          45585,
+          42436
+        ],
+        [
+          44843,
+          42197
+        ],
+        [
+          45837,
+          43556
+        ],
+        [
+          45435,
+          41335
+        ]
+      ],
+      "speedup": 1.0684558574173857,
+      "cv_percent_c_spl": [
+        0.8511234474638003,
+        1.914731088881682
+      ]
+    },
+    "NO_VEC": {
+      "hash": "a0c85ed1e983b9532a326dd6e619e83b3485d613192bc45fd9221ae324211628",
+      "code": "b0087c1d14bcc2b95c43eaa7c34e773a6c98cae9e4db822aaaba9d24f288ead8",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          45146,
+          41895
+        ],
+        [
+          45585,
+          44677
+        ],
+        [
+          44843,
+          42170
+        ],
+        [
+          45837,
+          41281
+        ],
+        [
+          45435,
+          41173
+        ]
+      ],
+      "speedup": 1.0741017822307242,
+      "cv_percent_c_spl": [
+        0.8511234474638003,
+        3.373344544388162
+      ]
+    },
+    "NO_DIV": {
+      "hash": "77f59e433b60c64caaa769dfadb4a348d31abba5a4da03f1244f976e0024f3a9",
+      "code": "d4a192962f7b2dceac9ef715e4e3cd82be8fb0994dfab2c654946b9598c3c2c3",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          45146,
+          41750
+        ],
+        [
+          45585,
+          42332
+        ],
+        [
+          44843,
+          41684
+        ],
+        [
+          45837,
+          42320
+        ],
+        [
+          45435,
+          42397
+        ]
+      ],
+      "speedup": 1.07774024505542,
+      "cv_percent_c_spl": [
+        0.8511234474638003,
+        0.8279619445443924
+      ]
+    },
+    "NO_VUNROLL": {
+      "hash": "25911eaa377406a0912af6511d963fad03d161fe75da2d912321f7170b9eb2e2",
+      "code": "fd834eeed8e437b56ea1668b0df182b4f6cf2fb45c16b944dd6a53465764f07f",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  },
+  "escape": {
+    "full": {
+      "hash": "8856f36d6bcfa7e46822ec69c40db48721e60a741c64b6897d1464a774ceaae9",
+      "code": "f8037d1cee140ea864fbb8cf1d21b8f3410eaec26255ab2225f4cca8d6f5ff94",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          92655,
+          47440
+        ],
+        [
+          95826,
+          47538
+        ],
+        [
+          93095,
+          48665
+        ],
+        [
+          90824,
+          47990
+        ],
+        [
+          93262,
+          49798
+        ]
+      ],
+      "speedup": 1.9287581130840696,
+      "cv_percent_c_spl": [
+        1.9230366788832371,
+        2.016585716350113
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "8856f36d6bcfa7e46822ec69c40db48721e60a741c64b6897d1464a774ceaae9",
+      "code": "f8037d1cee140ea864fbb8cf1d21b8f3410eaec26255ab2225f4cca8d6f5ff94",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_IVSR": {
+      "hash": "8856f36d6bcfa7e46822ec69c40db48721e60a741c64b6897d1464a774ceaae9",
+      "code": "f8037d1cee140ea864fbb8cf1d21b8f3410eaec26255ab2225f4cca8d6f5ff94",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_ROTATE": {
+      "hash": "8856f36d6bcfa7e46822ec69c40db48721e60a741c64b6897d1464a774ceaae9",
+      "code": "f8037d1cee140ea864fbb8cf1d21b8f3410eaec26255ab2225f4cca8d6f5ff94",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_IFCONV": {
+      "hash": "3d2a13eca2ca8303e38a18c563ccb2d98f76d24ef31c5c8c717823b8b2aad6d6",
+      "code": "cd31e4b06332a49ce077c9bf28406ee5633bd57c712693ad172ebe0c0b770305",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          92655,
+          48906
+        ],
+        [
+          95826,
+          49463
+        ],
+        [
+          93095,
+          49473
+        ],
+        [
+          90824,
+          48868
+        ],
+        [
+          93262,
+          49848
+        ]
+      ],
+      "speedup": 1.8886509462276624,
+      "cv_percent_c_spl": [
+        1.9230366788832371,
+        0.8471206363904075
+      ]
+    },
+    "NO_VEC": {
+      "hash": "8856f36d6bcfa7e46822ec69c40db48721e60a741c64b6897d1464a774ceaae9",
+      "code": "f8037d1cee140ea864fbb8cf1d21b8f3410eaec26255ab2225f4cca8d6f5ff94",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_DIV": {
+      "hash": "8856f36d6bcfa7e46822ec69c40db48721e60a741c64b6897d1464a774ceaae9",
+      "code": "f8037d1cee140ea864fbb8cf1d21b8f3410eaec26255ab2225f4cca8d6f5ff94",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    },
+    "NO_VUNROLL": {
+      "hash": "8856f36d6bcfa7e46822ec69c40db48721e60a741c64b6897d1464a774ceaae9",
+      "code": "f8037d1cee140ea864fbb8cf1d21b8f3410eaec26255ab2225f4cca8d6f5ff94",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  },
+  "sieve": {
+    "full": {
+      "hash": "5b55e64e672811c307cf72b54efbb90bd318bd3bc86f299d0b7d6b2aac4b7387",
+      "code": "c4c1e94c78fb6e1e23984a9dfe7c4286fc4459f692d3ad3fdb71530384c6cea5",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          22599,
+          16080
+        ],
+        [
+          27355,
+          18201
+        ],
+        [
+          23351,
+          15772
+        ],
+        [
+          22441,
+          16741
+        ],
+        [
+          22776,
+          16170
+        ]
+      ],
+      "speedup": 1.4285955354129503,
+      "cv_percent_c_spl": [
+        8.730565459509736,
+        5.814843956625633
+      ]
+    },
+    "NO_UNROLL": {
+      "hash": "2cf72cf9af0d21a2c88746ac1380fe680d9f3fbb8532c31b0b0b515543e79d55",
+      "code": "8623c44b90663512914cec63645c231f29cf3ed202dcdc43d6fcf0d92b1b4d9e",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          22599,
+          22084
+        ],
+        [
+          27355,
+          29222
+        ],
+        [
+          23351,
+          24509
+        ],
+        [
+          22441,
+          21232
+        ],
+        [
+          22776,
+          21848
+        ]
+      ],
+      "speedup": 0.9968627780815006,
+      "cv_percent_c_spl": [
+        8.730565459509736,
+        13.828024955637472
+      ]
+    },
+    "NO_IVSR": {
+      "hash": "6a75265d7dc44b59294cd0a78a7a8fb48e0cd6516d85826d0b7dc67fb7da3c2c",
+      "code": "6e5cff4579ab8eae36fe801cc807c553340465771cf609e3b4b9af6a2455646a",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          22599,
+          17587
+        ],
+        [
+          27355,
+          16742
+        ],
+        [
+          23351,
+          17271
+        ],
+        [
+          22441,
+          17165
+        ],
+        [
+          22776,
+          18228
+        ]
+      ],
+      "speedup": 1.3624314600025291,
+      "cv_percent_c_spl": [
+        8.730565459509736,
+        3.1811920579668977
+      ]
+    },
+    "NO_ROTATE": {
+      "hash": "7bfa1e7010cb8d913cc0bf41efc6d14ad7d2f9538633a46b120fe807929d5d0f",
+      "code": "c210a9b426bca43d6a17bc40fc1e023f1e3dc9ef7391c7826d38cdd4b8948c2b",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          22599,
+          17132
+        ],
+        [
+          27355,
+          17873
+        ],
+        [
+          23351,
+          19036
+        ],
+        [
+          22441,
+          16232
+        ],
+        [
+          22776,
+          19090
+        ]
+      ],
+      "speedup": 1.326298356142923,
+      "cv_percent_c_spl": [
+        8.730565459509736,
+        6.895687019830662
+      ]
+    },
+    "NO_IFCONV": {
+      "hash": "de202d7769acff03ad388ed537d6d7542956676273d7ab485b87233a47b2a1b0",
+      "code": "67568958cc5f318badd9a35739e82e4b937f8fad1c4d14bf7c463b9cb17e9c3e",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          22599,
+          18772
+        ],
+        [
+          27355,
+          18820
+        ],
+        [
+          23351,
+          20982
+        ],
+        [
+          22441,
+          19183
+        ],
+        [
+          22776,
+          19467
+        ]
+      ],
+      "speedup": 1.2190611371677775,
+      "cv_percent_c_spl": [
+        8.730565459509736,
+        4.653455274769203
+      ]
+    },
+    "NO_VEC": {
+      "hash": "6f004e1ac1f92563b09b28a35e6a67fafece21b9b514b4e080576a50ca676ea1",
+      "code": "45bbd78f271b9937337a2a311b749817fafa0c8060e73f344682f588b4123164",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          22599,
+          18771
+        ],
+        [
+          27355,
+          18210
+        ],
+        [
+          23351,
+          18275
+        ],
+        [
+          22441,
+          16536
+        ],
+        [
+          22776,
+          15866
+        ]
+      ],
+      "speedup": 1.3520956444363323,
+      "cv_percent_c_spl": [
+        8.730565459509736,
+        7.166636260217284
+      ]
+    },
+    "NO_DIV": {
+      "hash": "5b057b6979285eb57c6827fa81dd1539ebf6d99f183cec67a1e08d973b9b474d",
+      "code": "262d84a8a7c9fda9c77263fc66ddede4d714b956098a671f6bc722192173748b",
+      "same": null,
+      "log": "[P6-OPT] lvl=2 skip=none",
+      "cpu_us_c_spl": [
+        [
+          22599,
+          15882
+        ],
+        [
+          27355,
+          15892
+        ],
+        [
+          23351,
+          16430
+        ],
+        [
+          22441,
+          16130
+        ],
+        [
+          22776,
+          15155
+        ]
+      ],
+      "speedup": 1.4910490759727764,
+      "cv_percent_c_spl": [
+        8.730565459509736,
+        2.9657187788675623
+      ]
+    },
+    "NO_VUNROLL": {
+      "hash": "5b55e64e672811c307cf72b54efbb90bd318bd3bc86f299d0b7d6b2aac4b7387",
+      "code": "c4c1e94c78fb6e1e23984a9dfe7c4286fc4459f692d3ad3fdb71530384c6cea5",
+      "same": "full",
+      "log": "[P6-OPT] lvl=2 skip=none"
+    }
+  }
+}

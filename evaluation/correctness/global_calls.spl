@@ -1,0 +1,32 @@
+int history;
+
+int advance(int token) {
+    int i = 0;
+    int acc = token;
+    while (i < 5) {
+        acc = (acc * 17 + history + i) % 100003;
+        if (acc % 3 == 0) {
+            history = (history * 29 + acc + 3) % 100003;
+        } else {
+            if (acc % 5 == 2) {
+                history = (history * 23 + token + 7) % 100003;
+            } else {
+                history = (history * 13 + acc + 11) % 100003;
+            }
+        }
+        i = i + 1;
+    }
+    return history + acc;
+}
+
+int main0() {
+    int n = read();
+    int sum = 0;
+    int i = 0;
+    while (i < n) {
+        sum = sum + advance(i);
+        i = i + 1;
+    }
+    write(sum);
+    return 0;
+}

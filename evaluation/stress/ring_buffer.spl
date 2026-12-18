@@ -1,0 +1,24 @@
+int main0() {
+    int n = read();
+    int seed = read();
+    int data[1024];
+    int i = 0;
+    while (i < 1024) {
+        data[i] = seed + i;
+        i = i + 1;
+    }
+    int sum = 0;
+    i = 0;
+    while (i < n) {
+        int slot = i % 1024;
+        int back = (i + 991) % 1024;
+        int near = (i + 1023) % 1024;
+        int value = (data[near] * 13 + data[back] + i % 64) % 65536;
+        data[slot] = value;
+        sum = (sum + value) % 1048576;
+        i = i + 1;
+    }
+    write(sum);
+    write(data[7]);
+    return 0;
+}

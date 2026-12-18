@@ -1,0 +1,47 @@
+int parent[524288];
+int weight[524288];
+
+int root(int v) {
+    while (parent[v] != v) {
+        parent[v] = parent[parent[v]];
+        v = parent[v];
+    }
+    return v;
+}
+
+int main0() {
+    int n = read();
+    int m = read();
+    int i = 0;
+    while (i < n) {
+        parent[i] = i;
+        weight[i] = 1;
+        i = i + 1;
+    }
+    int x = 987;
+    int count = n;
+    int total = 0;
+    i = 0;
+    while (i < m) {
+        x = (x * 313 + 71) % 1000003;
+        int a = root(x % n);
+        x = (x * 337 + 29) % 1000003;
+        int b = root(x % n);
+        if (a != b) {
+            if (weight[a] < weight[b]) {
+                int tmp = a;
+                a = b;
+                b = tmp;
+            }
+            parent[b] = a;
+            weight[a] = weight[a] + weight[b];
+            count = count - 1;
+        } else {
+            total = (total + weight[a]) % 1000003;
+        }
+        i = i + 1;
+    }
+    write(count);
+    write(total);
+    return 0;
+}

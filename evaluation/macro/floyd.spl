@@ -1,0 +1,45 @@
+int dist[320][320];
+
+int main0() {
+    int n = read();
+    int seed = read();
+    int i = 0;
+    while (i < n) {
+        int j = 0;
+        while (j < n) {
+            seed = (seed * 257 + 21) % 1000003;
+            int w = 1000000;
+            if (seed % 7 < 2) { w = 1 + seed % 999; }
+            if (i == j) { w = 0; }
+            dist[i][j] = w;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    int k = 0;
+    while (k < n) {
+        i = 0;
+        while (i < n) {
+            int j = 0;
+            while (j < n) {
+                int via = dist[i][k] + dist[k][j];
+                if (via < dist[i][j]) { dist[i][j] = via; }
+                j = j + 1;
+            }
+            i = i + 1;
+        }
+        k = k + 1;
+    }
+    int digest = 0;
+    i = 0;
+    while (i < n) {
+        int j = 0;
+        while (j < n) {
+            digest = (digest * 17 + dist[i][j]) % 1000003;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    write(digest);
+    return 0;
+}

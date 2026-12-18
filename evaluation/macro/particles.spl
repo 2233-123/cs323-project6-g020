@@ -1,0 +1,47 @@
+struct Body {
+    int x;
+    int y;
+    int vx;
+    int vy;
+};
+struct Body bodies[16384];
+
+int reflect(int pos, int speed) {
+    if (pos < 0 || pos > 4096) { return (0 - speed) * 7 / 8; }
+    return speed;
+}
+
+int main0() {
+    int n = read();
+    int steps = read();
+    int i = 0;
+    while (i < n) {
+        bodies[i].x = i * 307 % 4097;
+        bodies[i].y = i * 127 % 4097;
+        bodies[i].vx = i % 61 - 30;
+        bodies[i].vy = i % 37 - 18;
+        i = i + 1;
+    }
+    int t = 0;
+    while (t < steps) {
+        i = 0;
+        while (i < n) {
+            int vx = bodies[i].vx + (2048 - bodies[i].x) / 512;
+            int vy = bodies[i].vy + (2048 - bodies[i].y) / 512;
+            bodies[i].x = bodies[i].x + vx;
+            bodies[i].y = bodies[i].y + vy;
+            bodies[i].vx = reflect(bodies[i].x, vx);
+            bodies[i].vy = reflect(bodies[i].y, vy);
+            i = i + 1;
+        }
+        t = t + 1;
+    }
+    int sum = 0;
+    i = 0;
+    while (i < n) {
+        sum = sum + bodies[i].x + 3 * bodies[i].y + bodies[i].vx - bodies[i].vy;
+        i = i + 1;
+    }
+    write(sum);
+    return 0;
+}

@@ -1,0 +1,32 @@
+int main0() {
+    int n = read();
+    int a[64];
+    int b[64];
+    int i = 0;
+    while (i < n) {
+        a[i] = i * 7 - 25;
+        b[i] = 0;
+        i = i + 1;
+    }
+    // Tail lengths (0, 1, 2, 3, 4, 5, 11, 12, 13, 17, 31...)
+    i = 0;
+    while (i < n) {
+        b[i] = a[i] / 3 + a[i] % 3 + a[i] / (-7) + a[i] % (-7);
+        i = i + 1;
+    }
+    int s = 0;
+    i = 0;
+    while (i < n) {
+        s = s + b[i];
+        i = i + 1;
+    }
+    write(s);
+
+    // Power operator edge cases: negative exp, zero exp, right-associativity
+    write(2 ^ 0);
+    write(2 ^ (-3));
+    write((-3) ^ 3);
+    write(2 ^ 3 ^ 2);
+    write((n % 5) ^ 4);
+    return 0;
+}

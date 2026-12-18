@@ -1,0 +1,36 @@
+int escapeTime(int cx, int cy, int limit) {
+    int x = 0;
+    int y = 0;
+    int t = 0;
+    while (t < limit && x * x + y * y <= 4194304) {
+        int nextX = (x * x - y * y) / 1024 + cx;
+        y = (2 * x * y) / 1024 + cy;
+        x = nextX;
+        t = t + 1;
+    }
+    return t;
+}
+
+int main0() {
+    int width = read();
+    int height = read();
+    int limit = read();
+    int row = 0;
+    int inside = 0;
+    int total = 0;
+    while (row < height) {
+        int cy = row * 2560 / height - 1280;
+        int col = 0;
+        while (col < width) {
+            int cx = col * 3072 / width - 2048;
+            int steps = escapeTime(cx, cy, limit);
+            if (steps == limit) { inside = inside + 1; }
+            total = total + steps;
+            col = col + 1;
+        }
+        row = row + 1;
+    }
+    write(inside);
+    write(total);
+    return 0;
+}

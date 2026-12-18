@@ -1,0 +1,17 @@
+int main0() {
+    int a[10];
+    int i = 0;
+    while (i < 10) {
+        a[i] = read();
+        i = i + 1;
+    }
+    i = 0;
+    while (i < 10) {
+        a[i] = a[i] * 8 + 1;
+        i = i + 1;
+    }
+    write(a[0]);
+    write(a[7]);
+    write(a[9]);
+    return 0;
+}

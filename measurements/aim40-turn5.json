@@ -1,0 +1,2644 @@
+{
+  "env": "Ubuntu 22.04 WSL2",
+  "clang": "Ubuntu clang version 19.1.7 (++20250114103320+cd708029e0b2-1~exp1~20250114103432.75)",
+  "rounds": 8,
+  "jars": {
+    "ac": "82ac3b15cf0ccc334f4bc571ed61394a5b0dcedeb1bbd912383381e83478313c",
+    "pairs": "eb436e3683457821e0551777eab09d89febaee44ff131aa53bfbaf2db14e1ab1",
+    "index": "77a8fc24ecbd9e2fea6806c796a3af20d6fb073b2c858a345d9bc2d0c30edf01",
+    "jointV": "2412cdb86bd1caedb60be831d9c7a0dc5f1da7a8c4be4fefc2faedb53c971a5f"
+  },
+  "cases": {
+    "parity_scan": {
+      "group": "pressure",
+      "source_sha256": "b969705fc56dd582044913d02a86d31da2424057735bf5885fad3b397db91fb4",
+      "inputs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          17,
+          31
+        ],
+        [
+          32,
+          6
+        ],
+        [
+          103,
+          13
+        ],
+        [
+          65534,
+          1600
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "793\n",
+        "0\n",
+        "4146\n",
+        "9500\n",
+        "49782\n",
+        "18853\n",
+        "132922\n",
+        "106111200\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "f0af8eb3fe7fd5cdfcdac26f32d4993c79ce746ca2e7e88b7cf8ed446f2d338d",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 10,
+          "length": 194,
+          "cpu_us_c_spl": [
+            [
+              58323,
+              36712
+            ],
+            [
+              56524,
+              38391
+            ],
+            [
+              58977,
+              39088
+            ],
+            [
+              56779,
+              39961
+            ],
+            [
+              55060,
+              38319
+            ],
+            [
+              53799,
+              43587
+            ],
+            [
+              54689,
+              38613
+            ],
+            [
+              55613,
+              36950
+            ]
+          ],
+          "speedup": 1.443304526973471,
+          "cv_percent_c_spl": [
+            3.178144967376685,
+            5.52108026419619
+          ]
+        },
+        "pairs": {
+          "ir_sha256": "92ca6b4892b0a55380b8f574dda7b78ca44473ff66c6a32d72e4cd7cf9ffb3a0",
+          "checked": 10,
+          "vector_lines": 34,
+          "br_i1": 10,
+          "length": 214,
+          "cpu_us_c_spl": [
+            [
+              58323,
+              10418
+            ],
+            [
+              56524,
+              10588
+            ],
+            [
+              58977,
+              9973
+            ],
+            [
+              56779,
+              11134
+            ],
+            [
+              55060,
+              10113
+            ],
+            [
+              53799,
+              10121
+            ],
+            [
+              54689,
+              10095
+            ],
+            [
+              55613,
+              10854
+            ]
+          ],
+          "speedup": 5.399587014982712,
+          "cv_percent_c_spl": [
+            3.178144967376685,
+            4.0012563897845705
+          ]
+        },
+        "index": {
+          "ir_sha256": "b3f8398d378961352b9f8be48ba2bd9b95d99f0132a3c8482a41da1c752e2ede",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 10,
+          "length": 194,
+          "cpu_us_c_spl": [
+            [
+              58323,
+              38644
+            ],
+            [
+              56524,
+              43743
+            ],
+            [
+              58977,
+              43781
+            ],
+            [
+              56779,
+              36257
+            ],
+            [
+              55060,
+              40639
+            ],
+            [
+              53799,
+              40753
+            ],
+            [
+              54689,
+              38495
+            ],
+            [
+              55613,
+              39672
+            ]
+          ],
+          "speedup": 1.3968520174915524,
+          "cv_percent_c_spl": [
+            3.178144967376685,
+            6.438801608929101
+          ]
+        },
+        "jointV": {
+          "ir_sha256": "1262894c3bb54089fb185fc7b1ea5cc5eb5e65d8c7b10b68a30741144ce6611b",
+          "checked": 10,
+          "vector_lines": 34,
+          "br_i1": 10,
+          "length": 214,
+          "cpu_us_c_spl": [
+            [
+              58323,
+              11505
+            ],
+            [
+              56524,
+              10184
+            ],
+            [
+              58977,
+              10959
+            ],
+            [
+              56779,
+              10890
+            ],
+            [
+              55060,
+              10283
+            ],
+            [
+              53799,
+              10300
+            ],
+            [
+              54689,
+              10422
+            ],
+            [
+              55613,
+              10919
+            ]
+          ],
+          "speedup": 5.2627366548875525,
+          "cv_percent_c_spl": [
+            3.178144967376685,
+            4.295843006311735
+          ]
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "pairs",
+        "index": "index",
+        "jointV": "jointV"
+      }
+    },
+    "window_product": {
+      "group": "reserve",
+      "source_sha256": "2d757c9598da173fdc739cfc106f7049327499ebcd348d41b18ed0f795fdf5cf",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          113,
+          4
+        ],
+        [
+          16381,
+          200
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-158\n",
+        "68\n",
+        "-513\n",
+        "-1834\n",
+        "-1123\n",
+        "-1150\n",
+        "2649\n",
+        "19187\n",
+        "-5943\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "51eba4a6efb305df474c10d0c8a8c253e19cd3e497b25cb5598d6d120d2fe1b1",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 7,
+          "length": 164,
+          "cpu_us_c_spl": [
+            [
+              20757,
+              15907
+            ],
+            [
+              20656,
+              17800
+            ],
+            [
+              19842,
+              17416
+            ],
+            [
+              20317,
+              17115
+            ],
+            [
+              19360,
+              16012
+            ],
+            [
+              21228,
+              16835
+            ],
+            [
+              20377,
+              16340
+            ],
+            [
+              20076,
+              16153
+            ]
+          ],
+          "speedup": 1.217363637724775,
+          "cv_percent_c_spl": [
+            2.844939548279346,
+            4.2008831018914545
+          ]
+        },
+        "index": {
+          "ir_sha256": "35f125058d7d023c0570b8395d9480ad9fb73acd2159b7abb9f96480e0c219e0",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 7,
+          "length": 164,
+          "cpu_us_c_spl": [
+            [
+              20757,
+              17271
+            ],
+            [
+              20656,
+              15557
+            ],
+            [
+              19842,
+              16914
+            ],
+            [
+              20317,
+              16681
+            ],
+            [
+              19360,
+              16111
+            ],
+            [
+              21228,
+              16142
+            ],
+            [
+              20377,
+              16701
+            ],
+            [
+              20076,
+              17035
+            ]
+          ],
+          "speedup": 1.2280835573815063,
+          "cv_percent_c_spl": [
+            2.844939548279346,
+            3.442615338452869
+          ]
+        },
+        "pairs": {
+          "ir_sha256": "51eba4a6efb305df474c10d0c8a8c253e19cd3e497b25cb5598d6d120d2fe1b1",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 7,
+          "length": 164,
+          "cpu_us_c_spl": [
+            [
+              20757,
+              15907
+            ],
+            [
+              20656,
+              17800
+            ],
+            [
+              19842,
+              17416
+            ],
+            [
+              20317,
+              17115
+            ],
+            [
+              19360,
+              16012
+            ],
+            [
+              21228,
+              16835
+            ],
+            [
+              20377,
+              16340
+            ],
+            [
+              20076,
+              16153
+            ]
+          ],
+          "speedup": 1.217363637724775,
+          "cv_percent_c_spl": [
+            2.844939548279346,
+            4.2008831018914545
+          ]
+        },
+        "jointV": {
+          "ir_sha256": "35f125058d7d023c0570b8395d9480ad9fb73acd2159b7abb9f96480e0c219e0",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 7,
+          "length": 164,
+          "cpu_us_c_spl": [
+            [
+              20757,
+              17271
+            ],
+            [
+              20656,
+              15557
+            ],
+            [
+              19842,
+              16914
+            ],
+            [
+              20317,
+              16681
+            ],
+            [
+              19360,
+              16111
+            ],
+            [
+              21228,
+              16142
+            ],
+            [
+              20377,
+              16701
+            ],
+            [
+              20076,
+              17035
+            ]
+          ],
+          "speedup": 1.2280835573815063,
+          "cv_percent_c_spl": [
+            2.844939548279346,
+            3.442615338452869
+          ]
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "index",
+        "jointV": "index"
+      }
+    },
+    "components": {
+      "group": "macro",
+      "source_sha256": "fd87939d2414d3a3548d6929b25b2fb4369bbbd3b168127a9032bb49af202ec0",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          15,
+          43
+        ],
+        [
+          16,
+          0
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          127,
+          55
+        ],
+        [
+          1000,
+          8192
+        ],
+        [
+          524287,
+          8500000
+        ]
+      ],
+      "answers": [
+        "1\n0\n",
+        "1\n0\n",
+        "2\n1\n",
+        "1\n29\n",
+        "1\n395\n",
+        "16\n0\n",
+        "4\n38\n",
+        "73\n1\n",
+        "1\n78391\n",
+        "1\n902532\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "8f9f23daa68b84fd91da28d77e0dea269033929eb037144d9dd5d5b70b8edf7b",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 9,
+          "length": 169,
+          "cpu_us_c_spl": [
+            [
+              109945,
+              79963
+            ],
+            [
+              103182,
+              76532
+            ],
+            [
+              103060,
+              81169
+            ],
+            [
+              101895,
+              80852
+            ],
+            [
+              100996,
+              84531
+            ],
+            [
+              98984,
+              81458
+            ],
+            [
+              100471,
+              82965
+            ],
+            [
+              109191,
+              76423
+            ]
+          ],
+          "speedup": 1.2854992987965392,
+          "cv_percent_c_spl": [
+            3.876809422004457,
+            3.5288211075659923
+          ]
+        },
+        "index": {
+          "ir_sha256": "a7eca45819afa36c4b1479ff39c7242de67864998e6076a6c2966547a8e5f864",
+          "checked": 10,
+          "vector_lines": 7,
+          "br_i1": 9,
+          "length": 158,
+          "cpu_us_c_spl": [
+            [
+              109945,
+              83858
+            ],
+            [
+              103182,
+              88684
+            ],
+            [
+              103060,
+              83303
+            ],
+            [
+              101895,
+              80888
+            ],
+            [
+              100996,
+              78749
+            ],
+            [
+              98984,
+              79895
+            ],
+            [
+              100471,
+              86842
+            ],
+            [
+              109191,
+              80378
+            ]
+          ],
+          "speedup": 1.249211813515606,
+          "cv_percent_c_spl": [
+            3.876809422004457,
+            4.249095888875772
+          ]
+        },
+        "pairs": {
+          "ir_sha256": "8f9f23daa68b84fd91da28d77e0dea269033929eb037144d9dd5d5b70b8edf7b",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 9,
+          "length": 169,
+          "cpu_us_c_spl": [
+            [
+              109945,
+              79963
+            ],
+            [
+              103182,
+              76532
+            ],
+            [
+              103060,
+              81169
+            ],
+            [
+              101895,
+              80852
+            ],
+            [
+              100996,
+              84531
+            ],
+            [
+              98984,
+              81458
+            ],
+            [
+              100471,
+              82965
+            ],
+            [
+              109191,
+              76423
+            ]
+          ],
+          "speedup": 1.2854992987965392,
+          "cv_percent_c_spl": [
+            3.876809422004457,
+            3.5288211075659923
+          ]
+        },
+        "jointV": {
+          "ir_sha256": "a7eca45819afa36c4b1479ff39c7242de67864998e6076a6c2966547a8e5f864",
+          "checked": 10,
+          "vector_lines": 7,
+          "br_i1": 9,
+          "length": 158,
+          "cpu_us_c_spl": [
+            [
+              109945,
+              83858
+            ],
+            [
+              103182,
+              88684
+            ],
+            [
+              103060,
+              83303
+            ],
+            [
+              101895,
+              80888
+            ],
+            [
+              100996,
+              78749
+            ],
+            [
+              98984,
+              79895
+            ],
+            [
+              100471,
+              86842
+            ],
+            [
+              109191,
+              80378
+            ]
+          ],
+          "speedup": 1.249211813515606,
+          "cv_percent_c_spl": [
+            3.876809422004457,
+            4.249095888875772
+          ]
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "index",
+        "jointV": "index"
+      }
+    },
+    "component_fill": {
+      "group": "irregular",
+      "source_sha256": "63d840fe14d5781a181ee56735204d0eeaa85728d759ef80680cad8b34830472",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          113,
+          4
+        ],
+        [
+          65535,
+          100
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "2\n",
+        "2\n",
+        "20\n",
+        "35\n",
+        "30\n",
+        "91\n",
+        "442\n",
+        "6548450\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "e70a20372b1a2948fd76d077e571da7217916dcf335f48267f052002de1c4a46",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 12,
+          "length": 146
+        },
+        "pairs": {
+          "ir_sha256": "e70a20372b1a2948fd76d077e571da7217916dcf335f48267f052002de1c4a46",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 12,
+          "length": 146
+        },
+        "index": {
+          "ir_sha256": "e70a20372b1a2948fd76d077e571da7217916dcf335f48267f052002de1c4a46",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 12,
+          "length": 146
+        },
+        "jointV": {
+          "ir_sha256": "e70a20372b1a2948fd76d077e571da7217916dcf335f48267f052002de1c4a46",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 12,
+          "length": 146
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "edge_relax": {
+      "group": "irregular",
+      "source_sha256": "f09d6341b6f2aedaba5d656c529dc28339da9bdfdf0943eb7427d514cc59b361",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          113,
+          4
+        ],
+        [
+          32768,
+          270
+        ]
+      ],
+      "answers": [
+        "0\n100000\n",
+        "0\n0\n",
+        "1\n0\n",
+        "1\n100000\n",
+        "8\n3\n",
+        "11\n0\n",
+        "15\n5\n",
+        "24\n3\n",
+        "211\n6\n",
+        "36116\n100000\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "5f1085b9f019e2792e6fd27ef4294165ac7126010c88110313bf7943da43b10b",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 6,
+          "length": 158
+        },
+        "pairs": {
+          "ir_sha256": "5f1085b9f019e2792e6fd27ef4294165ac7126010c88110313bf7943da43b10b",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 6,
+          "length": 158
+        },
+        "index": {
+          "ir_sha256": "5f1085b9f019e2792e6fd27ef4294165ac7126010c88110313bf7943da43b10b",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 6,
+          "length": 158
+        },
+        "jointV": {
+          "ir_sha256": "5f1085b9f019e2792e6fd27ef4294165ac7126010c88110313bf7943da43b10b",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 6,
+          "length": 158
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "short_windows": {
+      "group": "challenge",
+      "source_sha256": "53924edc8a5362dbfcdad1fadecfc7a17148dae83bcab5092b69ac08b597c103",
+      "inputs": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          5
+        ],
+        [
+          2,
+          2,
+          4
+        ],
+        [
+          7,
+          3,
+          3
+        ],
+        [
+          8,
+          4,
+          2
+        ],
+        [
+          11,
+          5,
+          1
+        ],
+        [
+          12,
+          8,
+          99
+        ],
+        [
+          13,
+          9,
+          13
+        ],
+        [
+          2048,
+          250,
+          47
+        ],
+        [
+          65536,
+          110,
+          37
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "83\n",
+        "555\n",
+        "5283\n",
+        "3186\n",
+        "5321\n",
+        "12289\n",
+        "16564\n",
+        "714648\n",
+        "202604\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "ee01f4a5a94f4b19c5f438abbdea0900234496251f80d9ac4332802074db02da",
+          "checked": 10,
+          "vector_lines": 20,
+          "br_i1": 13,
+          "length": 266
+        },
+        "pairs": {
+          "ir_sha256": "ee01f4a5a94f4b19c5f438abbdea0900234496251f80d9ac4332802074db02da",
+          "checked": 10,
+          "vector_lines": 20,
+          "br_i1": 13,
+          "length": 266
+        },
+        "index": {
+          "ir_sha256": "ee01f4a5a94f4b19c5f438abbdea0900234496251f80d9ac4332802074db02da",
+          "checked": 10,
+          "vector_lines": 20,
+          "br_i1": 13,
+          "length": 266
+        },
+        "jointV": {
+          "ir_sha256": "ee01f4a5a94f4b19c5f438abbdea0900234496251f80d9ac4332802074db02da",
+          "checked": 10,
+          "vector_lines": 20,
+          "br_i1": 13,
+          "length": 266
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "matmul_ijk": {
+      "group": "macro",
+      "source_sha256": "14d35ed3f77f0d99eb01c2d61da57fcb500844d60c85a5cea618a5bb50d7c6c4",
+      "inputs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          19
+        ],
+        [
+          4,
+          3,
+          50
+        ],
+        [
+          7,
+          7,
+          41
+        ],
+        [
+          16,
+          5,
+          31
+        ],
+        [
+          31,
+          2,
+          13
+        ],
+        [
+          64,
+          1,
+          42
+        ],
+        [
+          127,
+          35,
+          23
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-161\n",
+        "206016\n",
+        "861028\n",
+        "154233\n",
+        "510623\n",
+        "547764\n",
+        "422954\n",
+        "249886\n",
+        "252516\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "41e90f39f230eb3734af6ee188c11502cebb7ec7f305138038414a04b1cc836b",
+          "checked": 10,
+          "vector_lines": 35,
+          "br_i1": 22,
+          "length": 465
+        },
+        "pairs": {
+          "ir_sha256": "41e90f39f230eb3734af6ee188c11502cebb7ec7f305138038414a04b1cc836b",
+          "checked": 10,
+          "vector_lines": 35,
+          "br_i1": 22,
+          "length": 465
+        },
+        "index": {
+          "ir_sha256": "41e90f39f230eb3734af6ee188c11502cebb7ec7f305138038414a04b1cc836b",
+          "checked": 10,
+          "vector_lines": 35,
+          "br_i1": 22,
+          "length": 465
+        },
+        "jointV": {
+          "ir_sha256": "41e90f39f230eb3734af6ee188c11502cebb7ec7f305138038414a04b1cc836b",
+          "checked": 10,
+          "vector_lines": 35,
+          "br_i1": 22,
+          "length": 465
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "correlation": {
+      "group": "original",
+      "source_sha256": "fc2fdb566680519299e0eed7664c07f89320106d2c6f4249d5982077b9cad1a3",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          3,
+          37
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          16,
+          65
+        ],
+        [
+          65,
+          3
+        ],
+        [
+          1023,
+          1
+        ],
+        [
+          8191,
+          73
+        ]
+      ],
+      "answers": [
+        "-1\n-2147483647\n",
+        "0\n-8470\n",
+        "1\n9471\n",
+        "0\n6337\n",
+        "1\n12156\n",
+        "2\n20094\n",
+        "1\n13807\n",
+        "0\n78835\n",
+        "201\n455263\n",
+        "360\n1395253\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "1fda0635b12f31896403da9dd6290436a70543ff974cf9b0baac3bac86e61110",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 10,
+          "length": 256
+        },
+        "pairs": {
+          "ir_sha256": "1fda0635b12f31896403da9dd6290436a70543ff974cf9b0baac3bac86e61110",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 10,
+          "length": 256
+        },
+        "index": {
+          "ir_sha256": "1fda0635b12f31896403da9dd6290436a70543ff974cf9b0baac3bac86e61110",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 10,
+          "length": 256
+        },
+        "jointV": {
+          "ir_sha256": "1fda0635b12f31896403da9dd6290436a70543ff974cf9b0baac3bac86e61110",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 10,
+          "length": 256
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "bfs": {
+      "group": "macro",
+      "source_sha256": "08018a1333dc9a3e5f5c0e3e88dc5567ffdab78bec85d47873d7403d88faf806",
+      "inputs": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          127,
+          3
+        ],
+        [
+          1013,
+          15
+        ],
+        [
+          65521,
+          90
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "3\n",
+        "11\n",
+        "52\n",
+        "238\n",
+        "110\n",
+        "508\n",
+        "1624\n",
+        "92068\n",
+        "124457\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "833297e43bb0efb63a9d8c821f2f29ba79f9cfb5c3571bf29b2e05a0bacf31de",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 10,
+          "length": 207
+        },
+        "pairs": {
+          "ir_sha256": "833297e43bb0efb63a9d8c821f2f29ba79f9cfb5c3571bf29b2e05a0bacf31de",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 10,
+          "length": 207
+        },
+        "index": {
+          "ir_sha256": "833297e43bb0efb63a9d8c821f2f29ba79f9cfb5c3571bf29b2e05a0bacf31de",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 10,
+          "length": 207
+        },
+        "jointV": {
+          "ir_sha256": "833297e43bb0efb63a9d8c821f2f29ba79f9cfb5c3571bf29b2e05a0bacf31de",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 10,
+          "length": 207
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "m0_control": {
+      "group": "micro",
+      "source_sha256": "2d7e3d5f2327a52087e3ce32d722eb1ab4d66cacd36be284ccd4f791269fc083",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-472\n",
+        "490\n",
+        "895\n",
+        "1706\n",
+        "1951\n",
+        "1801\n",
+        "530\n",
+        "4009\n",
+        "-117777\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "15d1e2cb53aa209a9683644b81507f23c4719e8cca866e8ae10dede0456c3841",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 14,
+          "length": 303
+        },
+        "pairs": {
+          "ir_sha256": "15d1e2cb53aa209a9683644b81507f23c4719e8cca866e8ae10dede0456c3841",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 14,
+          "length": 303
+        },
+        "index": {
+          "ir_sha256": "15d1e2cb53aa209a9683644b81507f23c4719e8cca866e8ae10dede0456c3841",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 14,
+          "length": 303
+        },
+        "jointV": {
+          "ir_sha256": "15d1e2cb53aa209a9683644b81507f23c4719e8cca866e8ae10dede0456c3841",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 14,
+          "length": 303
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "m1_clamp": {
+      "group": "micro",
+      "source_sha256": "7efe2fd973c1caa3f6ae1e4682a1e3eae124bc1cb97af2c49ef33dfa7db3b271",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "473\n",
+        "1433\n",
+        "1837\n",
+        "4103\n",
+        "5152\n",
+        "5303\n",
+        "7051\n",
+        "128880\n",
+        "982257\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "332a805c46c6a0cc9cfa10b10ba1ef9353c03f27d1610c9f22f6660a8c75ffc1",
+          "checked": 10,
+          "vector_lines": 30,
+          "br_i1": 15,
+          "length": 319
+        },
+        "pairs": {
+          "ir_sha256": "332a805c46c6a0cc9cfa10b10ba1ef9353c03f27d1610c9f22f6660a8c75ffc1",
+          "checked": 10,
+          "vector_lines": 30,
+          "br_i1": 15,
+          "length": 319
+        },
+        "index": {
+          "ir_sha256": "332a805c46c6a0cc9cfa10b10ba1ef9353c03f27d1610c9f22f6660a8c75ffc1",
+          "checked": 10,
+          "vector_lines": 30,
+          "br_i1": 15,
+          "length": 319
+        },
+        "jointV": {
+          "ir_sha256": "332a805c46c6a0cc9cfa10b10ba1ef9353c03f27d1610c9f22f6660a8c75ffc1",
+          "checked": 10,
+          "vector_lines": 30,
+          "br_i1": 15,
+          "length": 319
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "m2_maxred": {
+      "group": "micro",
+      "source_sha256": "86037036c26e631220fa00906b3378325658a4dbda9d5e19547fc27dd2b0afae",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "592896\n",
+        "592896\n",
+        "22973\n",
+        "22973\n",
+        "22973\n",
+        "22973\n",
+        "22973\n",
+        "23997\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "d98b196d9c182a4383f9ce733ec9abbfd6505c6188f75775c162b16c311b7552",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 9,
+          "length": 237
+        },
+        "pairs": {
+          "ir_sha256": "d98b196d9c182a4383f9ce733ec9abbfd6505c6188f75775c162b16c311b7552",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 9,
+          "length": 237
+        },
+        "index": {
+          "ir_sha256": "d98b196d9c182a4383f9ce733ec9abbfd6505c6188f75775c162b16c311b7552",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 9,
+          "length": 237
+        },
+        "jointV": {
+          "ir_sha256": "d98b196d9c182a4383f9ce733ec9abbfd6505c6188f75775c162b16c311b7552",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 9,
+          "length": 237
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "m4_stride": {
+      "group": "micro",
+      "source_sha256": "ab45d42b224a9d313d7849d98ec8860538ac3307c13761e7f42efae92f3ff9cf",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-473\n",
+        "-821\n",
+        "178\n",
+        "-528\n",
+        "-1998\n",
+        "-2308\n",
+        "-113\n",
+        "-3200\n",
+        "54053\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "0a855b366ea1faad7e810ca584e89e7a063304df617cdb8f41008f05335188aa",
+          "checked": 10,
+          "vector_lines": 29,
+          "br_i1": 11,
+          "length": 200
+        },
+        "pairs": {
+          "ir_sha256": "0a855b366ea1faad7e810ca584e89e7a063304df617cdb8f41008f05335188aa",
+          "checked": 10,
+          "vector_lines": 29,
+          "br_i1": 11,
+          "length": 200
+        },
+        "index": {
+          "ir_sha256": "0a855b366ea1faad7e810ca584e89e7a063304df617cdb8f41008f05335188aa",
+          "checked": 10,
+          "vector_lines": 29,
+          "br_i1": 11,
+          "length": 200
+        },
+        "jointV": {
+          "ir_sha256": "0a855b366ea1faad7e810ca584e89e7a063304df617cdb8f41008f05335188aa",
+          "checked": 10,
+          "vector_lines": 29,
+          "br_i1": 11,
+          "length": 200
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "m5_condadd": {
+      "group": "micro",
+      "source_sha256": "cb5960e0e14b697987b9a13a8678acec9a37b689c1cd516f30c4d3740655b8d6",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "983040\n",
+        "396733\n",
+        "970618\n",
+        "631095\n",
+        "631095\n",
+        "872759\n",
+        "907383\n",
+        "133006\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "31187a237368e14ca49266b96cda201935b0b1075f6cae673170f96c6dbe8fab",
+          "checked": 10,
+          "vector_lines": 5,
+          "br_i1": 9,
+          "length": 238
+        },
+        "pairs": {
+          "ir_sha256": "31187a237368e14ca49266b96cda201935b0b1075f6cae673170f96c6dbe8fab",
+          "checked": 10,
+          "vector_lines": 5,
+          "br_i1": 9,
+          "length": 238
+        },
+        "index": {
+          "ir_sha256": "31187a237368e14ca49266b96cda201935b0b1075f6cae673170f96c6dbe8fab",
+          "checked": 10,
+          "vector_lines": 5,
+          "br_i1": 9,
+          "length": 238
+        },
+        "jointV": {
+          "ir_sha256": "31187a237368e14ca49266b96cda201935b0b1075f6cae673170f96c6dbe8fab",
+          "checked": 10,
+          "vector_lines": 5,
+          "br_i1": 9,
+          "length": 238
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "small_histogram": {
+      "group": "contention",
+      "source_sha256": "629b24a49db6772651e131cefca7bb9d8e66c1b313f8a0c03420b662fd3dc46c",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          113,
+          4
+        ],
+        [
+          32767,
+          311
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "3\n",
+        "14\n",
+        "6\n",
+        "76\n",
+        "155\n",
+        "100\n",
+        "251\n",
+        "1066\n",
+        "23721179\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "dcdab6055067414be98a42505181d4acc1495bc15f114e28523f4d74010c1a3a",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 3,
+          "length": 165
+        },
+        "pairs": {
+          "ir_sha256": "dcdab6055067414be98a42505181d4acc1495bc15f114e28523f4d74010c1a3a",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 3,
+          "length": 165
+        },
+        "index": {
+          "ir_sha256": "dcdab6055067414be98a42505181d4acc1495bc15f114e28523f4d74010c1a3a",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 3,
+          "length": 165
+        },
+        "jointV": {
+          "ir_sha256": "dcdab6055067414be98a42505181d4acc1495bc15f114e28523f4d74010c1a3a",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 3,
+          "length": 165
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "octagons": {
+      "group": "reserve",
+      "source_sha256": "18f34d849b7dada282c5ee08fe2bb2438e6abb6da1847955068b8f59d23a7879",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          113,
+          4
+        ],
+        [
+          32767,
+          205
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "148\n",
+        "938\n",
+        "418\n",
+        "5250\n",
+        "12840\n",
+        "6720\n",
+        "14476\n",
+        "68668\n",
+        "101389\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "9ffe471c0aabf218c7b5ea0edaf9192c895934d782b0f959872339c7f60e2375",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 10,
+          "length": 234
+        },
+        "pairs": {
+          "ir_sha256": "9ffe471c0aabf218c7b5ea0edaf9192c895934d782b0f959872339c7f60e2375",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 10,
+          "length": 234
+        },
+        "index": {
+          "ir_sha256": "9ffe471c0aabf218c7b5ea0edaf9192c895934d782b0f959872339c7f60e2375",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 10,
+          "length": 234
+        },
+        "jointV": {
+          "ir_sha256": "9ffe471c0aabf218c7b5ea0edaf9192c895934d782b0f959872339c7f60e2375",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 10,
+          "length": 234
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "telemetry": {
+      "group": "stress",
+      "source_sha256": "c0e586b6f6d114e5a446b347e0bd1bb25faeda41fdb145e36a039f19c3051bce",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          65,
+          19
+        ],
+        [
+          32765,
+          700
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "17\n",
+        "54\n",
+        "74\n",
+        "140\n",
+        "164\n",
+        "208\n",
+        "425\n",
+        "34960\n",
+        "65254027\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "cd2c54e9b538e42d3677d2eaf701967fb44300d3a4147e53bc4c8c07fe37e435",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 13,
+          "length": 279,
+          "cpu_us_c_spl": [
+            [
+              56155,
+              4042
+            ],
+            [
+              46991,
+              3972
+            ],
+            [
+              50508,
+              5067
+            ],
+            [
+              54468,
+              4083
+            ],
+            [
+              48707,
+              4408
+            ],
+            [
+              47042,
+              4111
+            ],
+            [
+              48231,
+              4053
+            ],
+            [
+              46688,
+              4666
+            ]
+          ],
+          "speedup": 11.592058601244114,
+          "cv_percent_c_spl": [
+            7.252687196249223,
+            9.014454382852868
+          ]
+        },
+        "index": {
+          "ir_sha256": "f578e61b89aff10497d7eacaa41fe6b36724ddda0c22338895f1e8825c0684cb",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 13,
+          "length": 279,
+          "cpu_us_c_spl": [
+            [
+              56155,
+              4009
+            ],
+            [
+              46991,
+              3966
+            ],
+            [
+              50508,
+              4308
+            ],
+            [
+              54468,
+              4176
+            ],
+            [
+              48707,
+              3979
+            ],
+            [
+              47042,
+              4041
+            ],
+            [
+              48231,
+              3868
+            ],
+            [
+              46688,
+              3891
+            ]
+          ],
+          "speedup": 12.370184254606365,
+          "cv_percent_c_spl": [
+            7.252687196249223,
+            3.649803775953112
+          ]
+        },
+        "pairs": {
+          "ir_sha256": "cd2c54e9b538e42d3677d2eaf701967fb44300d3a4147e53bc4c8c07fe37e435",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 13,
+          "length": 279,
+          "cpu_us_c_spl": [
+            [
+              56155,
+              4042
+            ],
+            [
+              46991,
+              3972
+            ],
+            [
+              50508,
+              5067
+            ],
+            [
+              54468,
+              4083
+            ],
+            [
+              48707,
+              4408
+            ],
+            [
+              47042,
+              4111
+            ],
+            [
+              48231,
+              4053
+            ],
+            [
+              46688,
+              4666
+            ]
+          ],
+          "speedup": 11.592058601244114,
+          "cv_percent_c_spl": [
+            7.252687196249223,
+            9.014454382852868
+          ]
+        },
+        "jointV": {
+          "ir_sha256": "f578e61b89aff10497d7eacaa41fe6b36724ddda0c22338895f1e8825c0684cb",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 13,
+          "length": 279,
+          "cpu_us_c_spl": [
+            [
+              56155,
+              4009
+            ],
+            [
+              46991,
+              3966
+            ],
+            [
+              50508,
+              4308
+            ],
+            [
+              54468,
+              4176
+            ],
+            [
+              48707,
+              3979
+            ],
+            [
+              47042,
+              4041
+            ],
+            [
+              48231,
+              3868
+            ],
+            [
+              46688,
+              3891
+            ]
+          ],
+          "speedup": 12.370184254606365,
+          "cv_percent_c_spl": [
+            7.252687196249223,
+            3.649803775953112
+          ]
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "index",
+        "jointV": "index"
+      }
+    },
+    "mst": {
+      "group": "reserve",
+      "source_sha256": "5bc6b4c3042f1c253a07161bad63a081acb3bc86995685dc1de8b43f4e37d461",
+      "inputs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          113,
+          4
+        ],
+        [
+          1536,
+          15
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "5508\n",
+        "37835\n",
+        "296870\n",
+        "548496\n",
+        "145150\n",
+        "435715\n",
+        "333072\n",
+        "504572\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "c2549a1d74f7fb1f054cbc0e68ad1990b1b6b627fe52df90322cd266d8e8314c",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 31,
+          "length": 343
+        },
+        "pairs": {
+          "ir_sha256": "c2549a1d74f7fb1f054cbc0e68ad1990b1b6b627fe52df90322cd266d8e8314c",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 31,
+          "length": 343
+        },
+        "index": {
+          "ir_sha256": "c2549a1d74f7fb1f054cbc0e68ad1990b1b6b627fe52df90322cd266d8e8314c",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 31,
+          "length": 343
+        },
+        "jointV": {
+          "ir_sha256": "c2549a1d74f7fb1f054cbc0e68ad1990b1b6b627fe52df90322cd266d8e8314c",
+          "checked": 10,
+          "vector_lines": 2,
+          "br_i1": 31,
+          "length": 343
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "prediction": {
+      "group": "stress",
+      "source_sha256": "aed885ca1121be1e88d1e48c0452d13f5339f04c2fde73f9dd444c8b307f9571",
+      "inputs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          77
+        ],
+        [
+          3,
+          123
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          17,
+          61
+        ],
+        [
+          1023,
+          99
+        ],
+        [
+          17000000,
+          39
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "10\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "9\n0\n",
+        "0\n0\n",
+        "7\n0\n",
+        "19\n0\n",
+        "248\n119\n",
+        "4401769\n2545321\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "d2ddabdd08b6766c90eeb9052e805ad8d78145c49400e6976891f8209578201a",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 4,
+          "length": 190
+        },
+        "pairs": {
+          "ir_sha256": "d2ddabdd08b6766c90eeb9052e805ad8d78145c49400e6976891f8209578201a",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 4,
+          "length": 190
+        },
+        "index": {
+          "ir_sha256": "d2ddabdd08b6766c90eeb9052e805ad8d78145c49400e6976891f8209578201a",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 4,
+          "length": 190
+        },
+        "jointV": {
+          "ir_sha256": "d2ddabdd08b6766c90eeb9052e805ad8d78145c49400e6976891f8209578201a",
+          "checked": 10,
+          "vector_lines": 0,
+          "br_i1": 4,
+          "length": 190
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "ac",
+        "jointV": "ac"
+      }
+    },
+    "tiny_dot": {
+      "group": "stress",
+      "source_sha256": "56be395668b1d77c4fabc6aa93eae1c4055ea54d2fba48e6b2ab83865a1fc7b9",
+      "inputs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          713
+        ],
+        [
+          4,
+          16000000
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "-19267\n",
+        "-6\n",
+        "9865\n",
+        "17601\n",
+        "53307\n",
+        "37332\n",
+        "22317\n",
+        "33761\n"
+      ],
+      "builds": {
+        "ac": {
+          "ir_sha256": "06764092e55aec5101bd0fbd3feadaf0c52025d5cfab788fa4b89e88d0cc2d96",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 10,
+          "length": 172,
+          "cpu_us_c_spl": [
+            [
+              146098,
+              117566
+            ],
+            [
+              147231,
+              114430
+            ],
+            [
+              147223,
+              121106
+            ],
+            [
+              152399,
+              116428
+            ],
+            [
+              152552,
+              115351
+            ],
+            [
+              146909,
+              118161
+            ],
+            [
+              144859,
+              113031
+            ],
+            [
+              146044,
+              113156
+            ]
+          ],
+          "speedup": 1.2734374411474458,
+          "cv_percent_c_spl": [
+            1.9744994579416835,
+            2.3684437822017514
+          ]
+        },
+        "index": {
+          "ir_sha256": "e9ad1cb3de2a06d57120dcd76011b6ef2fc5da06c702231589fcfb887e644908",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 10,
+          "length": 156,
+          "cpu_us_c_spl": [
+            [
+              146098,
+              111855
+            ],
+            [
+              147231,
+              115114
+            ],
+            [
+              147223,
+              116935
+            ],
+            [
+              152399,
+              115304
+            ],
+            [
+              152552,
+              116493
+            ],
+            [
+              146909,
+              115154
+            ],
+            [
+              144859,
+              116059
+            ],
+            [
+              146044,
+              115933
+            ]
+          ],
+          "speedup": 1.2822439689352623,
+          "cv_percent_c_spl": [
+            1.9744994579416835,
+            1.3498347355697042
+          ]
+        },
+        "pairs": {
+          "ir_sha256": "06764092e55aec5101bd0fbd3feadaf0c52025d5cfab788fa4b89e88d0cc2d96",
+          "checked": 10,
+          "vector_lines": 16,
+          "br_i1": 10,
+          "length": 172,
+          "cpu_us_c_spl": [
+            [
+              146098,
+              117566
+            ],
+            [
+              147231,
+              114430
+            ],
+            [
+              147223,
+              121106
+            ],
+            [
+              152399,
+              116428
+            ],
+            [
+              152552,
+              115351
+            ],
+            [
+              146909,
+              118161
+            ],
+            [
+              144859,
+              113031
+            ],
+            [
+              146044,
+              113156
+            ]
+          ],
+          "speedup": 1.2734374411474458,
+          "cv_percent_c_spl": [
+            1.9744994579416835,
+            2.3684437822017514
+          ]
+        },
+        "jointV": {
+          "ir_sha256": "e9ad1cb3de2a06d57120dcd76011b6ef2fc5da06c702231589fcfb887e644908",
+          "checked": 10,
+          "vector_lines": 26,
+          "br_i1": 10,
+          "length": 156,
+          "cpu_us_c_spl": [
+            [
+              146098,
+              111855
+            ],
+            [
+              147231,
+              115114
+            ],
+            [
+              147223,
+              116935
+            ],
+            [
+              152399,
+              115304
+            ],
+            [
+              152552,
+              116493
+            ],
+            [
+              146909,
+              115154
+            ],
+            [
+              144859,
+              116059
+            ],
+            [
+              146044,
+              115933
+            ]
+          ],
+          "speedup": 1.2822439689352623,
+          "cv_percent_c_spl": [
+            1.9744994579416835,
+            1.3498347355697042
+          ]
+        }
+      },
+      "identical_to": {
+        "ac": "ac",
+        "pairs": "ac",
+        "index": "index",
+        "jointV": "index"
+      }
+    }
+  },
+  "core": 3
+}

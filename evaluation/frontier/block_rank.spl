@@ -1,0 +1,45 @@
+int values[65536][5];
+
+int main0() {
+    int n = read();
+    int rounds = read();
+    int i = 0;
+    int seed = 41;
+    while (i < n) {
+        int j = 0;
+        while (j < 5) {
+            seed = (seed * 337 + 37) % 1000003;
+            values[i][j] = seed % 8192;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    int t = 0;
+    int sum = 0;
+    while (t < rounds) {
+        i = 0;
+        while (i < n) {
+            int best = -1;
+            int second = -1;
+            int index = -1;
+            int j = 0;
+            while (j < 5) {
+                int v = values[i][j];
+                if (v > best) {
+                    second = best;
+                    best = v;
+                    index = j;
+                } else {
+                    if (v > second) { second = v; }
+                }
+                j = j + 1;
+            }
+            values[i][index] = (best * 13 + t) % 8192;
+            sum = (sum + best - second) % 1000003;
+            i = i + 1;
+        }
+        t = t + 1;
+    }
+    write(sum);
+    return 0;
+}

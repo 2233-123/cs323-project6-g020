@@ -1,0 +1,15 @@
+int main0() {
+    int n = read();
+    int s = read();
+    int i = 0;
+    int t = 0;
+    while (i < n) {
+        int delta = (i * 5 + 19) % 31 - 12;
+        s = (s + delta) % 13;
+        t = (t - delta) % 17;
+        i = i + 1;
+    }
+    write(s);
+    write(t);
+    return 0;
+}

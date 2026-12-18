@@ -1,0 +1,32 @@
+int min2(int x, int y) {
+    if (x < y) { return x; }
+    return y;
+}
+
+int main0() {
+    int n = read();
+    int seed = read();
+    int a = 0;
+    int b = 40;
+    int c = 80;
+    int d = 120;
+    int i = 0;
+    while (i < n) {
+        seed = (seed * 13 + 127) % 65521;
+        int s = seed % 23;
+        int na = min2(a + s, b + 23 - s);
+        int nb = min2(b + s, c + 23 - s);
+        int nc = min2(c + s, d + 23 - s);
+        int nd = min2(d + s, a + 23 - s);
+        a = na;
+        b = nb;
+        c = nc;
+        d = nd;
+        i = i + 1;
+    }
+    write(a);
+    write(b);
+    write(c);
+    write(d);
+    return 0;
+}

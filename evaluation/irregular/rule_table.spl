@@ -1,0 +1,46 @@
+int row[16384][4];
+int rule[256];
+int main0() {
+    int n = read();
+    int rounds = read();
+    int i = 0;
+    while (i < 256) {
+        rule[i] = i * 87 % 17;
+        i = i + 1;
+    }
+    i = 0;
+    while (i < n) {
+        int j = 0;
+        while (j < 4) {
+            row[i][j] = (i * 67 + j * 91) % 277 - 10;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    int state = 0;
+    int score = 0;
+    int rejects = 0;
+    int t = 0;
+    while (t < rounds) {
+        i = 0;
+        while (i < n) {
+            int k = 0;
+            while (k < 4) {
+                int c = row[i][k];
+                if (c >= 0 && c < 256 && rule[c] < state) {
+                    score = score + rule[c];
+                    state = 0;
+                } else {
+                    rejects = rejects + 1;
+                    state = state + 1;
+                }
+                k = k + 1;
+            }
+            i = i + 1;
+        }
+        t = t + 1;
+    }
+    write(score);
+    write(rejects);
+    return 0;
+}

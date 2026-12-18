@@ -1,0 +1,4784 @@
+{
+  "jars": {
+    "release": "81b8c96fdd872db96efbc6cc4a56a1b855fdcaddde2cf31901b28aa32583d38d",
+    "shape": "d68850c484ea02c005fb0b1c7b94b0c5d2855922103962c8d8c1af31200d6122"
+  },
+  "core": 3,
+  "rounds": 10,
+  "cases": {
+    "cross_zero": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "85408233003e8c234e261edbb4045f0b4f781c7fef34115670dfad3cd7285ac9",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "9276090cc0cad355620d708bef453ffc8afd568a3691fd52468fb35f71e26264",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "global_calls": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "f11ae70bfe149ce9926f5619f319d37249386ad07569cb0f380bf1486b693c98",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "1bf136dee07bddd7dfbf59431cf64c6a2e9d78bd6125d4e42c25a2224d4c7f18",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "inline_phi": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "15bf5db77042d23c37e1d53e83c77d7961568f8eaad8fbdc49991c2cf5f88711",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "9478555947fadb01f7a76e648a9f23e93036cbc0f0e8c3ffa064c0560983bbe5",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "alias": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "babeeaa5ec83ae5235bbaa8299c1ab8668093506ee27781857b892252bf13fa2",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "27a620b6b67c659bc17401e19615b3a58ec54d980f90ba86c985c37e9f20068d",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "struct_value": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "59e48f4079a3479ee86ccfdc8a921e6cdff23f61602a990761d08696c788a77c",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "717021941c0b20d76c54e849e200438d9be61bc61852189707f3a94e458da0d8",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "scaled_offset": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "42ba24e5b1e992deac1a426ac5eada52895425f4b146e9553633c4724ced4bdb",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "b65821fff7d0aed664d690371e52f6bcef564b6d1208e048906bbbcb3d99f49c",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "paired_index": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "d0e5d440cd22a15e54cbaa0de3fe5fc4398fff9cf153d3b60ae1dec5e3131598",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "be26e90aab00a14eb620f8d979b601fee45afff8634e532fbd34872b7d982c60",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "pow_sign": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "9c023a039f35c26409159d79ccd963fc1b3cb41589944f471d0b9dc3a9d4e029",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "e58af2149e38feb60152b2a36c60f8b8dbd503ee37038e7bca998aff198d91e2",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "guarded_reads": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "9aa2cd4aa79a92c4c4467981c7324ac55d3437389c98695637862964a9b24456",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "a6efbde01b62f59b64e724ba9a15d3485258c72cf805ca8b0a205d2d07ade790",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "div_tail": {
+      "group": "correctness",
+      "n": 10,
+      "source_sha256": "16f44751773693e86e562c87fbc45e482e14b1e2344cb708903a21d30fedaea3",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "c6b9722a05d4f3bd5067d5e4693adf347a859b6ca3eadcde09d64bb9baa89c19",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "correlation": {
+      "group": "original",
+      "n": 10,
+      "source_sha256": "fc2fdb566680519299e0eed7664c07f89320106d2c6f4249d5982077b9cad1a3",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "3273ff4739d121d0957ee38f0f32ed0cce6cde8d29fd06173f8039d92ff55822",
+          "errors": [],
+          "vector_lines": 16
+        }
+      }
+    },
+    "edit_distance": {
+      "group": "original",
+      "n": 10,
+      "source_sha256": "a60cf82e032c7fd3e2c5a5dbfd231c554f8c5c15188e72eac78d4895ad9cd343",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "bcd1ea567542d5f89672762f8687774146244a069e03c32db07c19cd15760bec",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "walk": {
+      "group": "original",
+      "n": 10,
+      "source_sha256": "52b81ca77537df113018a37067418a2673abed3d13abd2bf1a1d3fab87198008",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "742cbd284505228eed813522d0bac931628dce95764e1a0a9065a3714b2a0eee",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              148028,
+              147133
+            ],
+            [
+              131577,
+              135073
+            ],
+            [
+              187574,
+              131007
+            ],
+            [
+              192460,
+              110948
+            ],
+            [
+              168995,
+              118166
+            ],
+            [
+              134761,
+              118742
+            ],
+            [
+              130071,
+              96452
+            ],
+            [
+              133017,
+              92780
+            ],
+            [
+              131270,
+              103538
+            ],
+            [
+              130376,
+              92804
+            ]
+          ],
+          "speedup": 1.2978137048758855,
+          "cv_percent_c_spl": [
+            16.699868182010192,
+            16.42615577797739
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "2a21627a2a6df6505cfd4fa5147ba7448c2c9264fef423c711c6c52605db5649",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              148028,
+              119634
+            ],
+            [
+              131577,
+              173751
+            ],
+            [
+              187574,
+              113572
+            ],
+            [
+              192460,
+              137871
+            ],
+            [
+              168995,
+              125284
+            ],
+            [
+              134761,
+              100343
+            ],
+            [
+              130071,
+              116483
+            ],
+            [
+              133017,
+              95397
+            ],
+            [
+              131270,
+              93934
+            ],
+            [
+              130376,
+              95362
+            ]
+          ],
+          "speedup": 1.2701345389461356,
+          "cv_percent_c_spl": [
+            16.699868182010192,
+            21.076286166737553
+          ]
+        }
+      }
+    },
+    "merge_sort": {
+      "group": "original",
+      "n": 10,
+      "source_sha256": "ed8988d0002b64cdf2c3be357f90e91eeeb8676c27b114d39f9725608503dc0e",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "65837baae54d7984c1613d234da1504ec45531399e9772459db05e0482e44a44",
+          "errors": [],
+          "vector_lines": 2
+        }
+      }
+    },
+    "escape": {
+      "group": "original",
+      "n": 10,
+      "source_sha256": "809202407ce51662168b88682914cb517611b623ffb9737a47cb1521e88c5017",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "a4903489288e303ae412091277b3b92568679c270e4a9f1eb2d637267cf75692",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "fold_map": {
+      "group": "challenge",
+      "n": 10,
+      "source_sha256": "f27b977756ba5b3d3d4100af1aeaa0739204ae01c0768ef85bb953867c530f0c",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "138effcc9ac4857293da3ba25d4f98810749f872abadcc141ec74d608e51f4af",
+          "errors": [],
+          "vector_lines": 7,
+          "cpu_us_c_spl": [
+            [
+              146352,
+              2414
+            ],
+            [
+              149837,
+              2140
+            ],
+            [
+              154510,
+              2194
+            ],
+            [
+              149702,
+              2440
+            ],
+            [
+              148620,
+              2435
+            ],
+            [
+              153995,
+              2360
+            ],
+            [
+              151474,
+              2288
+            ],
+            [
+              153842,
+              3791
+            ],
+            [
+              156728,
+              2744
+            ],
+            [
+              158829,
+              3248
+            ]
+          ],
+          "speedup": 58.48963690796039,
+          "cv_percent_c_spl": [
+            2.5387837381314484,
+            20.138290297712825
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "d160ef54b77cc58a2995e412eddbb65e0e22d9b6fba4925ca0bab577654bbdf5",
+          "errors": [],
+          "vector_lines": 7,
+          "cpu_us_c_spl": [
+            [
+              146352,
+              2354
+            ],
+            [
+              149837,
+              2163
+            ],
+            [
+              154510,
+              2382
+            ],
+            [
+              149702,
+              2210
+            ],
+            [
+              148620,
+              2630
+            ],
+            [
+              153995,
+              2297
+            ],
+            [
+              151474,
+              2404
+            ],
+            [
+              153842,
+              2223
+            ],
+            [
+              156728,
+              2807
+            ],
+            [
+              158829,
+              2462
+            ]
+          ],
+          "speedup": 63.67578973758984,
+          "cv_percent_c_spl": [
+            2.5387837381314484,
+            8.340671529128405
+          ]
+        }
+      }
+    },
+    "differences": {
+      "group": "challenge",
+      "n": 10,
+      "source_sha256": "b7d2f969e77055f4040ec504b78597a2c1484faf52a3a37a5954b523a8ad4acb",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "b81df7136d369fad6349be60ea7686a4a392192d71c00c9338b7d707c9553915",
+          "errors": [],
+          "vector_lines": 9
+        }
+      }
+    },
+    "short_windows": {
+      "group": "challenge",
+      "n": 10,
+      "source_sha256": "53924edc8a5362dbfcdad1fadecfc7a17148dae83bcab5092b69ac08b597c103",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "dfe404b749cbbd81932b6f96216a794bed522459252f7e1884d489538aadfc99",
+          "errors": [],
+          "vector_lines": 17
+        }
+      }
+    },
+    "heap_sort": {
+      "group": "challenge",
+      "n": 10,
+      "source_sha256": "5b573506aaf586472ffc24d735cfb7cfa4d4a1404012d099f15a5f79f1490bbe",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "10186cdb097bafa0ed3ee30d3e7467007b727c2bfd44ecccd91f95294cde8aa6",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "coin_change": {
+      "group": "challenge",
+      "n": 10,
+      "source_sha256": "aee6d200455e8b95f71a5e95c4aed918020d47993c4cca6d10485a3eb94bfede",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "df195a606bb1105b12e97279047a4dca749a38e6482ebc0eaca286c4379bb8b0",
+          "errors": [],
+          "vector_lines": 1
+        }
+      }
+    },
+    "matmul_ijk": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "14d35ed3f77f0d99eb01c2d61da57fcb500844d60c85a5cea618a5bb50d7c6c4",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "ba8b637688eff10c2a2e02acc5b64e8352253c875057abcda073ab190d158f43",
+          "errors": [],
+          "vector_lines": 33
+        }
+      }
+    },
+    "matmul_ikj": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "9ed3071c6a81985f1c7484a6f1ad4b33997d756ce4bc4ec73ee39765766420ea",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "aba9af44eb87ab631c47aa8dce1241d1e3cf70fced5bdaae87ab0a165ab44fef",
+          "errors": [],
+          "vector_lines": 8
+        }
+      }
+    },
+    "blur": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "bb1a855f242e31b55574a7b332270bc12f95aba6d8bc74a5f2dd3ed9d6d832ad",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "ca7ffcbcfc4c95cc4913833c890fa0a3dbaaf070edf846de747de8b5ef334233",
+          "errors": [],
+          "vector_lines": 40
+        }
+      }
+    },
+    "quicksort": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "4c0ae21a1e383073def3eee66e59c968c6e9f9d8a64c6713b6029b02a03ef17a",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "5587bb48208c3f982bae4c4c3130b99674706afdca95bbd799aabdd987b737dd",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "knapsack": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "6456af0c6d926275d010d497a5f5032f446f45826029573cf478fb14fd65157d",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "918a92e6c2b2f9cfc2aa9be499679c540d4ef0fa8d1470d79832d7e9747e55df",
+          "errors": [],
+          "vector_lines": 9
+        }
+      }
+    },
+    "sieve": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "59fce1c479023e89367c2cff813dfaa5c7ec721dbfad97c83da3bf138cce5108",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "777314d11100b79c9a0a3982c8b84e4a01f72973a49badf625391b5315761071",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "floyd": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "6270eec0bc7899a7b959d9795286418d18b3e6947c0aa1dc8cd05811a266be6b",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "e6b5f2a98e5bbdfef5c227b284cf045c938eebee2433040a7ff15a8f93032128",
+          "errors": [],
+          "vector_lines": 8,
+          "cpu_us_c_spl": [
+            [
+              50177,
+              9127
+            ],
+            [
+              52734,
+              10062
+            ],
+            [
+              51474,
+              7926
+            ],
+            [
+              55022,
+              10913
+            ],
+            [
+              51286,
+              7695
+            ],
+            [
+              52776,
+              8408
+            ],
+            [
+              51570,
+              6801
+            ],
+            [
+              51041,
+              6907
+            ],
+            [
+              50192,
+              8757
+            ],
+            [
+              52676,
+              8459
+            ]
+          ],
+          "speedup": 6.101322673564165,
+          "cv_percent_c_spl": [
+            2.8074066369361357,
+            15.245583812001621
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "555085a505cfd703e0a44790d5740282450a20a8131524b90f37625145c34984",
+          "errors": [],
+          "vector_lines": 8,
+          "cpu_us_c_spl": [
+            [
+              50177,
+              8965
+            ],
+            [
+              52734,
+              6869
+            ],
+            [
+              51474,
+              7620
+            ],
+            [
+              55022,
+              6889
+            ],
+            [
+              51286,
+              8091
+            ],
+            [
+              52776,
+              7674
+            ],
+            [
+              51570,
+              7879
+            ],
+            [
+              51041,
+              6723
+            ],
+            [
+              50192,
+              7169
+            ],
+            [
+              52676,
+              7038
+            ]
+          ],
+          "speedup": 6.926972516251318,
+          "cv_percent_c_spl": [
+            2.8074066369361357,
+            9.313273267572345
+          ]
+        }
+      }
+    },
+    "particles": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "7ff5c65c71fdeae5b7c1dbe9397b95a94301efc6a72591084e12a369528d311c",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "10a948f060332f67aff466a477a7c32fbf11794a86df8bcec061a7bfef1beab5",
+          "errors": [],
+          "vector_lines": 40
+        }
+      }
+    },
+    "fir": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "16a65b76597e39d52981f92f8e49640a61aad27c836f487c54c30491d5b7663a",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "9656f068b582562193a682397c770de682b5daab9b81e29aef3dd80c5f261743",
+          "errors": [],
+          "vector_lines": 20
+        }
+      }
+    },
+    "lcg_mix": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "08b2dce82fec9c693efddd663a6ccaa24d80b4855e0b2c222be821caf732e9a2",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "a7b9c4647db115821af9a1ff21d126c793efeae7178597a14e90b71d78a174de",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "fsm": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "6d808745ea367a40301491c9ad1786e743ed937d3113fac79c7f9fdcebb80bd6",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "6826026b2ed36ad99efaa87a9fa3c09793c11521c3e638f1cecedeb400a6e9e3",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "bfs": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "08018a1333dc9a3e5f5c0e3e88dc5567ffdab78bec85d47873d7403d88faf806",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "75a1af00bd86a758fb06770dc66eda856faa8baa515fd940a2762eadb4d74d40",
+          "errors": [],
+          "vector_lines": 2
+        }
+      }
+    },
+    "matrix_chain": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "a61c86853a976788afeac276aa3c6d00247737a1bac301b92b624f397965005b",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "72917e2513106dcd391058b39c4b377c9469db4b943486741445db04cc59ef17",
+          "errors": [],
+          "vector_lines": 32
+        }
+      }
+    },
+    "components": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "fd87939d2414d3a3548d6929b25b2fb4369bbbd3b168127a9032bb49af202ec0",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "82c09d2d4907747d4830af37b1381f075c5b458eb1ed65b1d4bd2bca2c261606",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "kmp": {
+      "group": "macro",
+      "n": 10,
+      "source_sha256": "1ec0d078d2da8323cb4677fea456b3e18c5a113780134f5d8e1f23645f14d127",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "b94f851cf7478d875af32c2ed427762ed4a73ae446cda7303ca6f3fb8c044180",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "m0_control": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "2d7e3d5f2327a52087e3ce32d722eb1ab4d66cacd36be284ccd4f791269fc083",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "b77064f24ed1103a7c68ab19a66e187dd53efa6690c973c70eaeffeb6cc3c8ed",
+          "errors": [],
+          "vector_lines": 25
+        }
+      }
+    },
+    "m1_clamp": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "7efe2fd973c1caa3f6ae1e4682a1e3eae124bc1cb97af2c49ef33dfa7db3b271",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "ce9743d86d899a1ede02ab5be8891b114324bb6665f0db4c36231e82ee89e863",
+          "errors": [],
+          "vector_lines": 28
+        }
+      }
+    },
+    "m2_maxred": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "86037036c26e631220fa00906b3378325658a4dbda9d5e19547fc27dd2b0afae",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "c4dafa060c181fc7f88435c25edf291d55b78cd6ea5a358a662c8e0cc4fee03f",
+          "errors": [],
+          "vector_lines": 26
+        }
+      }
+    },
+    "m3_shift": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "570698459ea9b278f571750c05e12f9dcedf9030389ef6d1497ea1614a7c81cd",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "45ec591e743c7c2fa9e185c565ae62226934c0e20bc546a3539dd0febb152100",
+          "errors": [],
+          "vector_lines": 26
+        }
+      }
+    },
+    "m4_stride": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "ab45d42b224a9d313d7849d98ec8860538ac3307c13761e7f42efae92f3ff9cf",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "c8ef9cb76f60add42f177f84fe334ca8c6f64136bf6642c6d3603892d0839245",
+          "errors": [],
+          "vector_lines": 26
+        }
+      }
+    },
+    "m5_condadd": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "cb5960e0e14b697987b9a13a8678acec9a37b689c1cd516f30c4d3740655b8d6",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "13a039619cf6948a1962194c618051789d053ba930fde29aadcfdf47812b49f9",
+          "errors": [],
+          "vector_lines": 4
+        }
+      }
+    },
+    "n4_hash": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "079be1e804abc0b9058ce5f2379869d3890a06eab8de0522e20b1d750ef4bc7e",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "b35b4851862593ce32cbf81da7f6750bc9c82c21566dce7d88851eddf7dccfae",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              41919,
+              29714
+            ],
+            [
+              40828,
+              29073
+            ],
+            [
+              42221,
+              29417
+            ],
+            [
+              46895,
+              28925
+            ],
+            [
+              43691,
+              29584
+            ],
+            [
+              41362,
+              29004
+            ],
+            [
+              41942,
+              30918
+            ],
+            [
+              42018,
+              28921
+            ],
+            [
+              41122,
+              29275
+            ],
+            [
+              42074,
+              29145
+            ]
+          ],
+          "speedup": 1.4425395270362207,
+          "cv_percent_c_spl": [
+            4.142793377137836,
+            2.039870298404983
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "853180bb3d756912a98fb67b4ddffe795a9cb1a6ffa08aeeb72b554f72857565",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              41919,
+              28564
+            ],
+            [
+              40828,
+              28951
+            ],
+            [
+              42221,
+              30030
+            ],
+            [
+              46895,
+              31145
+            ],
+            [
+              43691,
+              29381
+            ],
+            [
+              41362,
+              29543
+            ],
+            [
+              41942,
+              29258
+            ],
+            [
+              42018,
+              29884
+            ],
+            [
+              41122,
+              29508
+            ],
+            [
+              42074,
+              29047
+            ]
+          ],
+          "speedup": 1.4360182993522084,
+          "cv_percent_c_spl": [
+            4.142793377137836,
+            2.4161793620465852
+          ]
+        }
+      }
+    },
+    "n5_select": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "24ae0173fcf31e6b03a5a3d40c40d8cdf8cdf6d63f966da85b10c4c1e2f97abe",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "18d08085a2a901a1fa25e8c5dde6c3cd187e75078de183e54f871c6dd6a6f4cf",
+          "errors": [],
+          "vector_lines": 26
+        }
+      }
+    },
+    "r1_short": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "77cb1210d554bb1771ba9c5e4ed9ddfbb48f753cacc5021c5a854f33ef29e5ad",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "692954528b2660b0182304a669766116318b9d5f29f0046e72bb6ddaa9492a0a",
+          "errors": [],
+          "vector_lines": 27
+        }
+      }
+    },
+    "signed_dot": {
+      "group": "micro",
+      "n": 10,
+      "source_sha256": "16e8e285ca9fb195392b8589a236b9e41228fb2dffe24d0c5ceb58d32b207f11",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "f23d5bf6e83b6030fcb648dbd74db85b7a6217da29c47e3405511f473c412a26",
+          "errors": [],
+          "vector_lines": 24
+        }
+      }
+    },
+    "prediction": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "aed885ca1121be1e88d1e48c0452d13f5339f04c2fde73f9dd444c8b307f9571",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "14186ef38b28571bb57398c554e48c0db8f4d2081895837bef42979e163ac804",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              74690,
+              51950
+            ],
+            [
+              77890,
+              53238
+            ],
+            [
+              75969,
+              56018
+            ],
+            [
+              79033,
+              54604
+            ],
+            [
+              74969,
+              53304
+            ],
+            [
+              74789,
+              55010
+            ],
+            [
+              73896,
+              65578
+            ],
+            [
+              76261,
+              53657
+            ],
+            [
+              77156,
+              53449
+            ],
+            [
+              76449,
+              54990
+            ]
+          ],
+          "speedup": 1.3793127195096755,
+          "cv_percent_c_spl": [
+            2.097152476206256,
+            6.947169269950726
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "7a810aaaab35a844b476897a3a1ef9cf4f8c9e1e1d78a354415db4e64c619c91",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              74690,
+              52298
+            ],
+            [
+              77890,
+              52325
+            ],
+            [
+              75969,
+              53787
+            ],
+            [
+              79033,
+              53167
+            ],
+            [
+              74969,
+              52740
+            ],
+            [
+              74789,
+              52686
+            ],
+            [
+              73896,
+              58126
+            ],
+            [
+              76261,
+              54168
+            ],
+            [
+              77156,
+              54665
+            ],
+            [
+              76449,
+              54478
+            ]
+          ],
+          "speedup": 1.4135316841245078,
+          "cv_percent_c_spl": [
+            2.097152476206256,
+            3.2307828329669457
+          ]
+        }
+      }
+    },
+    "audio_feedback": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "e6873137e7a2f320ade6115e7d9df4ded7ef00672e578a532391d72ffd8dff23",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "9fb595ceeb5a71216b35330a0cd82a26748cfa1e96cb6d034ad5c2a83ee781c7",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "rolling_register": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "7144bd46ebc6637175031373da001532393db76746cfd6536d2027540698d43e",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "b6c77f0f6a990d2eda10118a3c8a1a0084a441c77a2a075fad2d80b59404fe5c",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "striped_dp": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "284a16077c73eb6e8e843eb42ba16cf9c0cafb623b9c78d596470f6e7224566a",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "85f3e1a5bd1f684a12d92eeafc047013048298f29b93574743a01dce0c2bd69c",
+          "errors": [],
+          "vector_lines": 8,
+          "cpu_us_c_spl": [
+            [
+              51425,
+              6377
+            ],
+            [
+              50763,
+              5215
+            ],
+            [
+              52689,
+              5251
+            ],
+            [
+              49279,
+              5402
+            ],
+            [
+              48889,
+              5236
+            ],
+            [
+              51522,
+              5056
+            ],
+            [
+              50143,
+              5203
+            ],
+            [
+              49036,
+              5286
+            ],
+            [
+              51174,
+              5270
+            ],
+            [
+              49182,
+              5424
+            ]
+          ],
+          "speedup": 9.383879374534624,
+          "cv_percent_c_spl": [
+            2.5804250541327662,
+            6.84700693611381
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "652b41e858d9cfd13b01ca2d18eef6192b9e047978200448066e720b7aad50ca",
+          "errors": [],
+          "vector_lines": 8,
+          "cpu_us_c_spl": [
+            [
+              51425,
+              5530
+            ],
+            [
+              50763,
+              5462
+            ],
+            [
+              52689,
+              5006
+            ],
+            [
+              49279,
+              4991
+            ],
+            [
+              48889,
+              5093
+            ],
+            [
+              51522,
+              6072
+            ],
+            [
+              50143,
+              5647
+            ],
+            [
+              49036,
+              4923
+            ],
+            [
+              51174,
+              5179
+            ],
+            [
+              49182,
+              5095
+            ]
+          ],
+          "speedup": 9.511717423298991,
+          "cv_percent_c_spl": [
+            2.5804250541327662,
+            6.944460349863
+          ]
+        }
+      }
+    },
+    "relaxation": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "997ed18dc87d65b36ef6db7115b271a9fb1930027925549459f30a0068b8e9d7",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "5dbd059a25fa717050a932c80c435d8045014339570a03a7897836112cf5e929",
+          "errors": [],
+          "vector_lines": 31
+        }
+      }
+    },
+    "viterbi": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "c094f1c4a2389b7e61b6037f18002dd17a981a9f9005de7c8ada48a6e0a2553b",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "0a9d312e44758a7b621a687880ff9191c9d4adaa8b2f9e17b60a583753442e8d",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "ring_buffer": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "5ef58809d85c4a70dfcde8bad29fbe0519724743a938f346b3512b5a50fd39b2",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "f697239a65e6ddca34fbb55357a90e64094e61ca9faff1cf8e46b01efad708ad",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "tiny_dot": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "56be395668b1d77c4fabc6aa93eae1c4055ea54d2fba48e6b2ab83865a1fc7b9",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "d497f77e09ddb2568af6309288700e08f7741a5d535e1218483e24a2986726e1",
+          "errors": [],
+          "vector_lines": 16
+        }
+      }
+    },
+    "telemetry": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "c0e586b6f6d114e5a446b347e0bd1bb25faeda41fdb145e36a039f19c3051bce",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "5051a88476953c5bd68d24d23b2d1a7af102d0927fe984584b37d7ec67f7c430",
+          "errors": [],
+          "vector_lines": 24
+        }
+      }
+    },
+    "sparse_events": {
+      "group": "stress",
+      "n": 10,
+      "source_sha256": "a95fb42c2c6758c989a69b0adef9e6c84b18e91e2bcfd1782d2915644c20468c",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "158263dbf38166941024b0691d06cbe71a74098ae2ce0c79705cc38e9f18c055",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "bottleneck": {
+      "group": "pressure",
+      "n": 10,
+      "source_sha256": "9f07b4b41b85dd08aa28115e9699009f73279eb8d794581fc9c6d2609ff7c924",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "902682c9cf1baf085c0bb6cdcbdd16f91c87c64e45c637e23bb077cf5cf53ea6",
+          "errors": [],
+          "vector_lines": 9,
+          "cpu_us_c_spl": [
+            [
+              65334,
+              7476
+            ],
+            [
+              66421,
+              7211
+            ],
+            [
+              65534,
+              7166
+            ],
+            [
+              64700,
+              7782
+            ],
+            [
+              65892,
+              7486
+            ],
+            [
+              66071,
+              7321
+            ],
+            [
+              66614,
+              7490
+            ],
+            [
+              63602,
+              6899
+            ],
+            [
+              68910,
+              7632
+            ],
+            [
+              66435,
+              7872
+            ]
+          ],
+          "speedup": 8.872173269657631,
+          "cv_percent_c_spl": [
+            2.1025655520077957,
+            3.9611048849797985
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "b72f864b8d6185a62f300255d2babb9b05a83bdf3f1b5516abcb83c424c28ec9",
+          "errors": [],
+          "vector_lines": 9,
+          "cpu_us_c_spl": [
+            [
+              65334,
+              7838
+            ],
+            [
+              66421,
+              6960
+            ],
+            [
+              65534,
+              7134
+            ],
+            [
+              64700,
+              8474
+            ],
+            [
+              65892,
+              7048
+            ],
+            [
+              66071,
+              6959
+            ],
+            [
+              66614,
+              7045
+            ],
+            [
+              63602,
+              7187
+            ],
+            [
+              68910,
+              7662
+            ],
+            [
+              66435,
+              7313
+            ]
+          ],
+          "speedup": 8.958340124966043,
+          "cv_percent_c_spl": [
+            2.1025655520077957,
+            6.656305172474019
+          ]
+        }
+      }
+    },
+    "stair_cost": {
+      "group": "pressure",
+      "n": 10,
+      "source_sha256": "a5a80d2a7e2ed29ba9e6bd571e082b0e56385087b2a5d6eb4fc2167d9c8fcccd",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "73265fc4feb68eb86f20e873feb54730de2e2dafca61721939843e87e540dd82",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "motion_sad": {
+      "group": "pressure",
+      "n": 10,
+      "source_sha256": "f6df50d7ce9e55a01f5fb21a6110371857aded71b26d4c5cdab6abb21e2665c1",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "803d2c1f834043d52e95104f8d7eec58a10082d01599a79b69b4f6391dc50259",
+          "errors": [],
+          "vector_lines": 19
+        }
+      }
+    },
+    "parity_scan": {
+      "group": "pressure",
+      "n": 10,
+      "source_sha256": "b969705fc56dd582044913d02a86d31da2424057735bf5885fad3b397db91fb4",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "e2a8377d5e305b03f383358793f352914052b50c78cfa8c1ea6c24460845cb8d",
+          "errors": [],
+          "vector_lines": 28
+        }
+      }
+    },
+    "triangle": {
+      "group": "pressure",
+      "n": 10,
+      "source_sha256": "06c2a5a798500465c98da6e83cc59bfd597b3fae608c2d47f011906382c45f8f",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "fc5ff86daa5d826bb13e980e2827af69e5f9cd704f551e16f548c6b2652fd8eb",
+          "errors": [],
+          "vector_lines": 8
+        }
+      }
+    },
+    "grid_flood": {
+      "group": "frontier",
+      "n": 10,
+      "source_sha256": "1bdcea00611e38bbaf67000f2e3a8a2a48fea45518bb8eb9b206ed64469dc9fe",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "58b4d5e488679c6838e55f09c6f59b8d189a923b18f5e9bc7d2b77498722ece6",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "topological": {
+      "group": "frontier",
+      "n": 10,
+      "source_sha256": "73d2f7f0f6e7b201b1107e8607a15045062570bba4ca6b50b2087e92ea04eace",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "4a9f634ac5adafa56526a6250d1cdfab5fbd1fe7ef7bb6d7d2a526d6606bcb52",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "block_rank": {
+      "group": "frontier",
+      "n": 10,
+      "source_sha256": "ca86c059ff4b613f2b26cd675788c7fe5e9c04ab85be8779ee2e47dd0780fdd6",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "446f387ed144372f338efe3dfad11d261bdaa8317f72fd69611f97b1043e054d",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "sparse_vote": {
+      "group": "frontier",
+      "n": 10,
+      "source_sha256": "bca60a80656bbddd9c088f957bf2e19de751cc00bec39cc85c74038f37c0a207",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "d803a32e5c4edbcd0ae8c686f9780cfc62bea44a80501865128417d795b6998b",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "adaptive_rgb": {
+      "group": "frontier",
+      "n": 10,
+      "source_sha256": "9535b390c3674a127f5cd0340f2eec633fca99499112d5024de1b090fb8faf39",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "afc1584fe7c8e4a68c6746f1d22079e21ba3845a20be096eaa5d03be2d96bc4f",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "scatter_bins": {
+      "group": "frontier",
+      "n": 10,
+      "source_sha256": "33985c18095e429ce71e6ebcce0d2035fde6c741086f7ba17cd2a9f8c48c6074",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "ba4327b38995585359a506bc23518d1dd4f8636a6d3ed501a4af79fd10cc4990",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "component_fill": {
+      "group": "irregular",
+      "n": 10,
+      "source_sha256": "63d840fe14d5781a181ee56735204d0eeaa85728d759ef80680cad8b34830472",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "9d7f99f26460a7a3c63853fda181d4eb9727dc942bd3bf5467d614b4249a761d",
+          "errors": [],
+          "vector_lines": 2
+        }
+      }
+    },
+    "candidate_join": {
+      "group": "irregular",
+      "n": 10,
+      "source_sha256": "2083839fd497f74f3cb15b66d1144515c9f73b82178a8eed51d6342ee5101638",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "9d418fb61910e52faa70725060ec40e9c4111e408378af0fb9354d5ef58ae398",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "rle_runs": {
+      "group": "irregular",
+      "n": 10,
+      "source_sha256": "da08cd6bfd643f9c52e1901e7c59ae10667632366d492f4d95f578428d32bca5",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "e3a28e8d043b2142c246f806d422604cb04c28f641885e0c0e15e4ae9e9297c1",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "small_sort": {
+      "group": "irregular",
+      "n": 10,
+      "source_sha256": "caadcf5eb33fdfadcc888a10d586e299fb5a56efa6635fbff2641d290a090d63",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "027bb17710124380d340a6aabea4c063e82fe99ba6c6e1be4157e05b581d8e19",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "rule_table": {
+      "group": "irregular",
+      "n": 10,
+      "source_sha256": "c18538af8d894356d920fef7f4e339349ef2d41144e7dfef768477e1e17bff95",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "f03d944799a352d765548e5ae8a1ced0b26c22feb58ad7f0409793b0bb356701",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "edge_relax": {
+      "group": "irregular",
+      "n": 10,
+      "source_sha256": "f09d6341b6f2aedaba5d656c529dc28339da9bdfdf0943eb7427d514cc59b361",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "5f1085b9f019e2792e6fd27ef4294165ac7126010c88110313bf7943da43b10b",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "open_table": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "3aadae079842d7bda87cd201dab95b532ce20603a9c60d94796619c4388ec1f5",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "4519703f3e26b980435c6ca7ae2e230402211ee1365a3e08e6f6f5e63ce605df",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "interval_union": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "f2c406466bd22f5c3b523b864d7b68ad9c0f99f1cfbbb26494618d1eda16924e",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "222ab16676c91bb3590aece672e25334c546e7be9893d530f66318a884e9cdc1",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "patch_match": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "d25864ae0123e540bd76291f4394a5ce51d2abe3b679f8be3f0e0404f6173d44",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "0deb1b5fb52bde8d7c4a871b99508c368dd967eb591b99c87ce04338a8826e64",
+          "errors": [],
+          "vector_lines": 3
+        }
+      }
+    },
+    "union_grid": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "efbb678653c3085c31d40cf36ab6fc0fa6da313ac43e3288d91912bb42983cdd",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "c45e086b6a1dd4876d08fa3174cfdf0e884f74b3fbca0d0241d29d0476e526a3",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "tokenizer": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "79f377c13380ed15b4479b9e3613a7ffdc727e0a0e35215852603553ab2856a3",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "7efbbbe135d935363aa656847e4906dd910a7243718c302f1f76559d5adf7df0",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "cluster_access": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "f029995e7818efbdb17b17ae63c0f01248b2bd2eda003d033137a77e37bf7858",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "a8f3598fa7fde59e2926e26b9847e190994a240b18ee92d8dd7dc9849c5b6c08",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "utf_scan": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "e2779d621b4c76fcc429d10b6c7e93a5d0e60e0ef7c55ec537663d9f148668c2",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "fa96de0a155fedb832399eed63351c6d44f35d184cc2cff81768d105a9a97d0b",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "small_histogram": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "629b24a49db6772651e131cefca7bb9d8e66c1b313f8a0c03420b662fd3dc46c",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "dcdab6055067414be98a42505181d4acc1495bc15f114e28523f4d74010c1a3a",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "fold_back": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "c567f9e871f610d00c0119f54d61ea7ded941111a133795db50ddf6b08c3555b",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "f65ffffb00ada901a44fdbf96f29499faca7007f11b91cfb4fc394ea1bcf7ce2",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "shift_match": {
+      "group": "contention",
+      "n": 10,
+      "source_sha256": "837552783a75d2ad617ccd9de485a0a8dde3d2566536eb8ed38ce1348213a95f",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "e8f88c734ffeb251176aba80562646e027d01ee2b3bab9f661c125b12ed39697",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "shell_sort": {
+      "group": "holdout",
+      "n": 10,
+      "source_sha256": "3ba48da89f0e93a72820b14b8f7be2fd2f941cf3d2ae0b420f5f554eb7c3d282",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "2ca82db9de0206b8d6886368032114aca91eb03ebd647be3afbecbebb315b147",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "sparse": {
+      "group": "holdout",
+      "n": 10,
+      "source_sha256": "ab673f83f49d82d2f80be5560f0a0761b63511dfacdd6937317f9e8b4ead5272",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "9286b4fd5ad08d60adadff0a07bb0b6e91230ceea6ff3bc2b681672996c1d894",
+          "errors": [],
+          "vector_lines": 16
+        }
+      }
+    },
+    "rectangle": {
+      "group": "holdout",
+      "n": 10,
+      "source_sha256": "ed1d90d9858cdaa30b3c758ac2b37304fdb696583828f4f9ee459192f26cdc26",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "796aed229ee1eadb887c879ca8e78a994faa93c31b97236a23da261344a2859d",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "grid_path": {
+      "group": "holdout",
+      "n": 10,
+      "source_sha256": "f6a6a7e45d3d02612330ba424e93e8f28e12809d59e300f2eb5a3469a604316e",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "71ffc607d084063f49d6118f9d638634e3692cd98952c22bfe2ca93461fcbbfd",
+          "errors": [],
+          "vector_lines": 1
+        }
+      }
+    },
+    "segments": {
+      "group": "holdout",
+      "n": 10,
+      "source_sha256": "9c9432ed306aa9d7c97a92bac4146bd38835ac1b924ed3f2e30b80faa477d253",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "3188302f62429ff1c6d8c0e3295cc2d69519ab358392f8b1a74b656ffd2635d3",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "radix": {
+      "group": "transfer",
+      "n": 10,
+      "source_sha256": "c0e721fc3d67823e87ef6d37ae04881f118707d20f11341e88fe2bd62168abe1",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "785fa0003c28bb185f10abf2d015b7f36d3d55948eba2db9666052f3e0ca2d79",
+          "errors": [],
+          "vector_lines": 3
+        }
+      }
+    },
+    "life": {
+      "group": "transfer",
+      "n": 10,
+      "source_sha256": "879baf651ad4d1a4a02edd3d13c1ab52765bf75f4a823e402ea8c977df975048",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "68af736dc773f66b27db097f302a30a2634963555f7589742f9de85405a9404c",
+          "errors": [],
+          "vector_lines": 15,
+          "cpu_us_c_spl": [
+            [
+              121562,
+              66738
+            ],
+            [
+              116317,
+              66390
+            ],
+            [
+              118026,
+              66994
+            ],
+            [
+              117756,
+              71031
+            ],
+            [
+              117931,
+              66065
+            ],
+            [
+              120317,
+              67414
+            ],
+            [
+              120322,
+              66757
+            ],
+            [
+              119546,
+              69647
+            ],
+            [
+              123300,
+              66353
+            ],
+            [
+              115708,
+              73166
+            ]
+          ],
+          "speedup": 1.7497263263072051,
+          "cv_percent_c_spl": [
+            1.9882183614612126,
+            3.5353110948252606
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "704fa260879c318e6f3fc1a146d445692aab49b0290105eaba74f70ccdb718de",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              121562,
+              73415
+            ],
+            [
+              116317,
+              79470
+            ],
+            [
+              118026,
+              75266
+            ],
+            [
+              117756,
+              73817
+            ],
+            [
+              117931,
+              76784
+            ],
+            [
+              120317,
+              76641
+            ],
+            [
+              120322,
+              78502
+            ],
+            [
+              119546,
+              76985
+            ],
+            [
+              123300,
+              76706
+            ],
+            [
+              115708,
+              77244
+            ]
+          ],
+          "speedup": 1.5569276832760222,
+          "cv_percent_c_spl": [
+            1.9882183614612126,
+            2.465262413383332
+          ]
+        }
+      }
+    },
+    "intervals": {
+      "group": "transfer",
+      "n": 10,
+      "source_sha256": "f4de6892da3b57caebacb8e234aaaa8b1072a5fe0cced43c996a0270e2e8a2a9",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "d898e7af738d37f5ccf1f8a659bc2072106cf0422726f825ba3d226d7cd0d662",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "distance_field": {
+      "group": "transfer",
+      "n": 10,
+      "source_sha256": "42726e523e0e8305d931d8ac0f40302a68be745567a513017ea56a2bbdcbe4d2",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "6288c3f6554721fa536e6c5ea1927274d3bf749436add0445107390369486514",
+          "errors": [],
+          "vector_lines": 1
+        }
+      }
+    },
+    "delta_decode": {
+      "group": "transfer",
+      "n": 10,
+      "source_sha256": "28ef4dce95006d104ebb81de5b9adc0d9a6007abe2eed60912cc1de283ed25d5",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "a2aae6cceb69b7ab82b8d413147a9905fcdf032775413c661316d6b6b44074d1",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "prefix_queue": {
+      "group": "reserve",
+      "n": 10,
+      "source_sha256": "bd30cafb1ff508093206cbb26b48816b1cd35024d7106c5d897e0c374fbf8b6f",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "53cc6e6cfe3a976afa380491e29b3e43a105581fb66720e21ba2c8707dd9f72e",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "merge_streams": {
+      "group": "reserve",
+      "n": 10,
+      "source_sha256": "0fc6921a8ed3413778032bd73fecac81aad56b403eb486a474574c728d6e4f91",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "8187844854c6dafd42087bb0f8558e3f461ba76a6ccea6c249a74efc614bde85",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "prefix_tree": {
+      "group": "reserve",
+      "n": 10,
+      "source_sha256": "e0d7445cb1e1f6fea819423d6ac7ed6f71ad61558c78f17997e1ecf1408c265c",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "5bed5fe067a8bc36a11b3d21a18f98758ba18ec0a87bd4e9cf6432e0a724a90c",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "octagons": {
+      "group": "reserve",
+      "n": 10,
+      "source_sha256": "18f34d849b7dada282c5ee08fe2bb2438e6abb6da1847955068b8f59d23a7879",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "9ffe471c0aabf218c7b5ea0edaf9192c895934d782b0f959872339c7f60e2375",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "segment_filter": {
+      "group": "reserve",
+      "n": 10,
+      "source_sha256": "1f5ea7f099c762a27b860b81200b888df7e3a39e87918635a543aa96ede3d0eb",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "667b198ac40d97353a3f976314bcf2f0affea30d64f4925c1e2ea35867757f03",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "tracking": {
+      "group": "reserve",
+      "n": 10,
+      "source_sha256": "6961d86763f2b8a4df044a55d630ae3876da50607155e5c28cdee3ed392b692e",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "6f9d2c7c05ee163a50fc871a4aa9fa30b5cf8f92088a9cf9f2748a4bea508cab",
+          "errors": [],
+          "vector_lines": 17,
+          "cpu_us_c_spl": [
+            [
+              76137,
+              4670
+            ],
+            [
+              76786,
+              4209
+            ],
+            [
+              78022,
+              4188
+            ],
+            [
+              75822,
+              4206
+            ],
+            [
+              76103,
+              4290
+            ],
+            [
+              75414,
+              5029
+            ],
+            [
+              76282,
+              5116
+            ],
+            [
+              77144,
+              4245
+            ],
+            [
+              75303,
+              4258
+            ],
+            [
+              75990,
+              4226
+            ]
+          ],
+          "speedup": 17.170443549294507,
+          "cv_percent_c_spl": [
+            1.077494831042979,
+            8.105960954354638
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "48210f25a73bb50257fb6c2c3c8fbfb43a04f21b0065a25814367c07d3422411",
+          "errors": [],
+          "vector_lines": 17,
+          "cpu_us_c_spl": [
+            [
+              76137,
+              4496
+            ],
+            [
+              76786,
+              4341
+            ],
+            [
+              78022,
+              4396
+            ],
+            [
+              75822,
+              4309
+            ],
+            [
+              76103,
+              4492
+            ],
+            [
+              75414,
+              4826
+            ],
+            [
+              76282,
+              4416
+            ],
+            [
+              77144,
+              4473
+            ],
+            [
+              75303,
+              4111
+            ],
+            [
+              75990,
+              4270
+            ]
+          ],
+          "speedup": 17.28989349648765,
+          "cv_percent_c_spl": [
+            1.077494831042979,
+            4.241039969372247
+          ]
+        }
+      }
+    },
+    "window_product": {
+      "group": "reserve",
+      "n": 10,
+      "source_sha256": "2d757c9598da173fdc739cfc106f7049327499ebcd348d41b18ed0f795fdf5cf",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "0a22867cb81f15e8e08fc786a0b38efe040b9e10b2bb6b2054cde2d01122d33a",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "mst": {
+      "group": "reserve",
+      "n": 10,
+      "source_sha256": "5bc6b4c3042f1c253a07161bad63a081acb3bc86995685dc1de8b43f4e37d461",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "46f5f92b1a0e4d9ec1836d5e59d562cd476045f82947a2f1cd17ca65e52122a2",
+          "errors": [],
+          "vector_lines": 2
+        }
+      }
+    },
+    "c01_signed_mod_hoist": {
+      "group": "team_correctness",
+      "n": 4,
+      "source_sha256": "94b83b367a8c77330287b9889d409c53a5b68821b08688523a5a12ee40c26522",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "66bc564f59f5f4fed24e1fcba622fefecdaca4d2324896302d27e2f6ca67db07",
+          "errors": [],
+          "vector_lines": 44
+        }
+      }
+    },
+    "c02_global_in_loop_call": {
+      "group": "team_correctness",
+      "n": 3,
+      "source_sha256": "d789e743084e659804e898e0b21788ad4222bcc31eccfbe687e91bbcbe052f2b",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "56bc5ec2bb21efc6dc9829d315607cfedcbbb0bcf7187ba3ff80e93e5162d0eb",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "c03_alias_overlap": {
+      "group": "team_correctness",
+      "n": 4,
+      "source_sha256": "02a164bee337052123cef1e491cb16c2aee91f4a3edcfd2f7429fd08855a4d74",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "9cd71651e84551ecd542fc0d5bf4e8a47b0cd6f810ea2d61c736fadf2be002ac",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "c04_short_circuit_side_effect": {
+      "group": "team_correctness",
+      "n": 4,
+      "source_sha256": "019d4ecb298a8943a4e76f298c55484f2fdcf985e4ff7d6e98a70fc221b9841d",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "8f8c80b68d34ef4548b43d4fd2e3ac0766d57f4ffefd67e7d2b060218ac03cf7",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "c05_int32_edge": {
+      "group": "team_correctness",
+      "n": 9,
+      "source_sha256": "2370a4276384407832a136033c06dda738d992bdd99e03fade8703886a715123",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "fc0c868db01cb3eee1a137ca0e8362758d2106b0fb02ec1a176cc42f7575a06a",
+          "errors": [],
+          "vector_lines": 14
+        }
+      }
+    },
+    "c06_struct_value_copy": {
+      "group": "team_correctness",
+      "n": 3,
+      "source_sha256": "b088f9ee9275fe995add40186bef07c3a8c8bcf72c28ffd0d7cfbddd999df435",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "8c89aedc55572da1d1a9d2d9df968076c2409ceecc3f413a736b9c7fc37c8783",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "b01_matmul_ijk": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "a42a697e45c42c9b7ec8cd443689201bb1133f08392cf74a3b490dfbec72596d",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "572b53c5f2d2844d570d94da2e3c4c60b6b4b2f8891326d6065273468e96f521",
+          "errors": [],
+          "vector_lines": 58
+        }
+      }
+    },
+    "b02_matmul_ikj": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "76da57bb25c4e61688dbd044117562552e6a3b8dc3e2a3943d08670c6b9ba7d0",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "94d76c611a2e19de7a948c56238626e8ed684ae0cc089b7f2179a9280ca445a9",
+          "errors": [],
+          "vector_lines": 30
+        }
+      }
+    },
+    "b03_conv2d": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "396d901830636628658f4596a3540cd8f08c5012003642e2753484ab02051d0a",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "f1d7449086e030d7eb613f3c8a62767ced461b647d4fa78d1bf1e16a2a5c4b31",
+          "errors": [],
+          "vector_lines": 29
+        }
+      }
+    },
+    "b04_quicksort": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "65cb24ef1a4148f292e907a6341a34b895e566aaa599989e0734697fe71ef145",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "d621ac14a4d5461783a1677b8de51587f0b8f593021acd184704405b34a65de9",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "b05_dp_knapsack": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "149421d4b89bfa8f31647688354d8e4ab663999e46b1757944fbe0876b352d9f",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "405cdcbb27e77c5ead4a51c859d4cd7aa9c7882e338b465735c59b39f9337214",
+          "errors": [],
+          "vector_lines": 9
+        }
+      }
+    },
+    "b06_sieve_nt": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "c83968a4a523bf11f8e7e64ca21865883636a0d4dbc863aa22d6462f8167aaca",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "a4a067d1280f7daa5b18cc8271422ade01bca30e45827e4953fc08c2f929154a",
+          "errors": [],
+          "vector_lines": 1
+        }
+      }
+    },
+    "b07_floyd_graph": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "52679a30d9483f0d28dbcbd58cefda89a8b512e6764ef75b5dc48a67df16dfa4",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "a1ded0caaf40fe8046db451452b429b2b131f206990774c4bfbc9003cd5d2028",
+          "errors": [],
+          "vector_lines": 30
+        }
+      }
+    },
+    "b08_struct_physics": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "92fae0bdef37fafc8ee01f81f395333e25c87d07ec3a7985d730603266862a6f",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "5ddbbade4218001c2493e1329a83119456f462abe5c8f24885e8f4b9de3c85a3",
+          "errors": [],
+          "vector_lines": 35
+        }
+      }
+    },
+    "b09_param_array_dsp": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "2c8112016c4fb99a0ae881482d32a74fb57dda43bf58e5f37aff04e3ce0aaa95",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "26e56336f14214695f8d3ebc084a8a62b744cf47e55d914912298c4eeb3e7541",
+          "errors": [],
+          "vector_lines": 24
+        }
+      }
+    },
+    "b10_lcg_hash_mix": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "8b989829c20f882d0ef1f8e03a53bcf42419d0af8568ee37e4f2c0efd0e88f06",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "0185ad339bee8e6e16c5126b9a66135c3ff607b630be165efdfe38c4ba637315",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "b11_mergesort_rec": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "d5660efdd3b85d8169e96843a87a3c1856bb5ed6f7f11a0d506e4880db043a32",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "6fc1dec06fe8d73d80250dc9254c11ae6d356546e82c114e46382127c40860de",
+          "errors": [],
+          "vector_lines": 2
+        }
+      }
+    },
+    "b12_branch_fsm": {
+      "group": "team_macro",
+      "n": 4,
+      "source_sha256": "73117ec19eb953db6eaebe6b54f0fa37c22e659396fc43d85c9579dc7471f2ca",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "ee8385032289aa20e60a6c8e71bb2b8bc413e1f612c35c0bdf0d8e55ccbce602",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "channel_mix": {
+      "group": "patterns",
+      "n": 10,
+      "source_sha256": "2b29c4eff5711e9f30b184b5aae666bb42ffada9ffe8facf11c6be93010fc95f",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "f7d8b8e29ce1d85a9dba532aecdad944c3f71e411b3ecdbc818fc0092da341f7",
+          "errors": [],
+          "vector_lines": 36,
+          "cpu_us_c_spl": [
+            [
+              31319,
+              6029
+            ],
+            [
+              33566,
+              6472
+            ],
+            [
+              31925,
+              6679
+            ],
+            [
+              31040,
+              6833
+            ],
+            [
+              31266,
+              5984
+            ],
+            [
+              31900,
+              6232
+            ],
+            [
+              31417,
+              6037
+            ],
+            [
+              31009,
+              6302
+            ],
+            [
+              31016,
+              6657
+            ],
+            [
+              31330,
+              5425
+            ]
+          ],
+          "speedup": 5.040510774142059,
+          "cv_percent_c_spl": [
+            2.443144752766024,
+            6.698909107744765
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "20875825da9ba2a72924348e35a80d7eaac3bfbb0a05681e64f67a80e06b744e",
+          "errors": [],
+          "vector_lines": 36,
+          "cpu_us_c_spl": [
+            [
+              31319,
+              6508
+            ],
+            [
+              33566,
+              6329
+            ],
+            [
+              31925,
+              5980
+            ],
+            [
+              31040,
+              6358
+            ],
+            [
+              31266,
+              6124
+            ],
+            [
+              31900,
+              6713
+            ],
+            [
+              31417,
+              6475
+            ],
+            [
+              31009,
+              5806
+            ],
+            [
+              31016,
+              5696
+            ],
+            [
+              31330,
+              6644
+            ]
+          ],
+          "speedup": 5.041878881739658,
+          "cv_percent_c_spl": [
+            2.443144752766024,
+            5.570996377521212
+          ]
+        }
+      }
+    },
+    "overlap_windows": {
+      "group": "patterns",
+      "n": 10,
+      "source_sha256": "371d021b5a7e8a10d6383459d3439f8e9ac9343a55d27b1a43ed3638684e05ef",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "36d4fd8c99eec0f3d2417f91ae588edbc25a201b05039bbaff44ef414ed79076",
+          "errors": [],
+          "vector_lines": 10,
+          "cpu_us_c_spl": [
+            [
+              40762,
+              4004
+            ],
+            [
+              43435,
+              3965
+            ],
+            [
+              43527,
+              4110
+            ],
+            [
+              42691,
+              4112
+            ],
+            [
+              43313,
+              4031
+            ],
+            [
+              47085,
+              4154
+            ],
+            [
+              45171,
+              4252
+            ],
+            [
+              45564,
+              3987
+            ],
+            [
+              45840,
+              3994
+            ],
+            [
+              43431,
+              4390
+            ]
+          ],
+          "speedup": 10.751945169394377,
+          "cv_percent_c_spl": [
+            4.154791560771337,
+            3.3182190124677855
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "173359537314a25370c0dcdcd733aa2d68dd6b894a515803cab9581924c1d2be",
+          "errors": [],
+          "vector_lines": 10,
+          "cpu_us_c_spl": [
+            [
+              40762,
+              4486
+            ],
+            [
+              43435,
+              4112
+            ],
+            [
+              43527,
+              4334
+            ],
+            [
+              42691,
+              4188
+            ],
+            [
+              43313,
+              4134
+            ],
+            [
+              47085,
+              5557
+            ],
+            [
+              45171,
+              4534
+            ],
+            [
+              45564,
+              4369
+            ],
+            [
+              45840,
+              4629
+            ],
+            [
+              43431,
+              4197
+            ]
+          ],
+          "speedup": 9.897148630444544,
+          "cv_percent_c_spl": [
+            4.154791560771337,
+            9.562000074303718
+          ]
+        }
+      }
+    },
+    "balance_run": {
+      "group": "general40",
+      "n": 10,
+      "source_sha256": "138728053293d08ac55530e8f9677fa447255925be7f94bb62b618f227ac7b81",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "75bf58c4ef75c7dd234c2f644eb86b67d3be9f0214726292466f6681de08de34",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "pair_energy": {
+      "group": "general40",
+      "n": 10,
+      "source_sha256": "077fcac91f4e3a557a29a9739f2b0335adb3be0fc14d6138ecca2e418433433d",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "710e9c360ef0aaf0686305b5cf936b8a12d23a9fe594fdaa3a26a1eefd1f4348",
+          "errors": [],
+          "vector_lines": 21
+        }
+      }
+    },
+    "bin_router": {
+      "group": "general40",
+      "n": 10,
+      "source_sha256": "16296b6057d01dbd1f09191b03ff9550f467ad08c071e0730db311faf7aa2a90",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "5488b4a4835df7477ec410ad1d9ebe2264f2dd363fe5aa48b06ba9b5a2f1cb9a",
+          "errors": [],
+          "vector_lines": 1,
+          "cpu_us_c_spl": [
+            [
+              63811,
+              56786
+            ],
+            [
+              66305,
+              52551
+            ],
+            [
+              65207,
+              56997
+            ],
+            [
+              67105,
+              55512
+            ],
+            [
+              66594,
+              58324
+            ],
+            [
+              65231,
+              59608
+            ],
+            [
+              70912,
+              55415
+            ],
+            [
+              65223,
+              54683
+            ],
+            [
+              65509,
+              57584
+            ],
+            [
+              70535,
+              55373
+            ]
+          ],
+          "speedup": 1.1840670323168683,
+          "cv_percent_c_spl": [
+            3.5041084653604804,
+            3.5702172335798865
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "fc00522f763a65074fb23587c0d3bef88e8da1cccb8f94f1f559b8e0854762a0",
+          "errors": [],
+          "vector_lines": 1,
+          "cpu_us_c_spl": [
+            [
+              63811,
+              64595
+            ],
+            [
+              66305,
+              54332
+            ],
+            [
+              65207,
+              56640
+            ],
+            [
+              67105,
+              60819
+            ],
+            [
+              66594,
+              52922
+            ],
+            [
+              65231,
+              56197
+            ],
+            [
+              70912,
+              58875
+            ],
+            [
+              65223,
+              54461
+            ],
+            [
+              65509,
+              53757
+            ],
+            [
+              70535,
+              56191
+            ]
+          ],
+          "speedup": 1.1716682284643338,
+          "cv_percent_c_spl": [
+            3.5041084653604804,
+            6.360051253728428
+          ]
+        }
+      }
+    },
+    "chunk_peak": {
+      "group": "general40",
+      "n": 10,
+      "source_sha256": "38feaf20d7b00e36de6c34ea881db55d2f861f890f8137ce5ecf9534c56900a7",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "19bef4cc1847c478004deef128c12895dea16d6e476748ae29444b7119f74291",
+          "errors": [],
+          "vector_lines": 15
+        }
+      }
+    },
+    "walk_sum": {
+      "group": "general40",
+      "n": 10,
+      "source_sha256": "beeb0f1ad29be20f15a323ace3f4a7e7aebeee36b3ecd9ae3c56e2247f4ae196",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "85ca145bd6ba5b6e4e06c24c3201e1fe12496e6bead5999a16458bdb73af2ebb",
+          "errors": [],
+          "vector_lines": 0
+        }
+      }
+    },
+    "sum_a": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "cb5960e0e14b697987b9a13a8678acec9a37b689c1cd516f30c4d3740655b8d6",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "13a039619cf6948a1962194c618051789d053ba930fde29aadcfdf47812b49f9",
+          "errors": [],
+          "vector_lines": 4,
+          "cpu_us_c_spl": [
+            [
+              172585,
+              4921
+            ],
+            [
+              174116,
+              5294
+            ],
+            [
+              173553,
+              4850
+            ],
+            [
+              172712,
+              5063
+            ],
+            [
+              171613,
+              5058
+            ],
+            [
+              172821,
+              4774
+            ],
+            [
+              170257,
+              5325
+            ],
+            [
+              169073,
+              5140
+            ],
+            [
+              169982,
+              4828
+            ],
+            [
+              175114,
+              4770
+            ]
+          ],
+          "speedup": 34.42068648421726,
+          "cv_percent_c_spl": [
+            1.1222298955390975,
+            4.11442772654762
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "13a039619cf6948a1962194c618051789d053ba930fde29aadcfdf47812b49f9",
+          "errors": [],
+          "vector_lines": 4,
+          "cpu_us_c_spl": [
+            [
+              172585,
+              5201
+            ],
+            [
+              174116,
+              4931
+            ],
+            [
+              173553,
+              5280
+            ],
+            [
+              172712,
+              4855
+            ],
+            [
+              171613,
+              4842
+            ],
+            [
+              172821,
+              4657
+            ],
+            [
+              170257,
+              5098
+            ],
+            [
+              169073,
+              5070
+            ],
+            [
+              169982,
+              5239
+            ],
+            [
+              175114,
+              5144
+            ]
+          ],
+          "speedup": 34.21956793926506,
+          "cv_percent_c_spl": [
+            1.1222298955390975,
+            4.026969476198236
+          ]
+        }
+      }
+    },
+    "sum_b": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "c10585312af16ab15aa4f0339129bd75444c5071738d4b16d3b26517deef8487",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "94fe2245c71ee1568b6eff309224734660fae3ae6f766af3827ebd8328d33500",
+          "errors": [],
+          "vector_lines": 4,
+          "cpu_us_c_spl": [
+            [
+              174254,
+              5186
+            ],
+            [
+              181664,
+              4930
+            ],
+            [
+              178912,
+              5304
+            ],
+            [
+              177786,
+              5121
+            ],
+            [
+              175268,
+              4946
+            ],
+            [
+              173873,
+              5023
+            ],
+            [
+              176986,
+              5248
+            ],
+            [
+              173709,
+              5025
+            ],
+            [
+              173872,
+              5337
+            ],
+            [
+              180949,
+              6894
+            ]
+          ],
+          "speedup": 33.33596785754706,
+          "cv_percent_c_spl": [
+            1.7060087577628011,
+            10.898711886084133
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "a2217c669e30a11584df773b606acd754218ac380058fb06055b15beb1407088",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              174254,
+              98329
+            ],
+            [
+              181664,
+              97246
+            ],
+            [
+              178912,
+              96533
+            ],
+            [
+              177786,
+              98822
+            ],
+            [
+              175268,
+              98023
+            ],
+            [
+              173873,
+              97080
+            ],
+            [
+              176986,
+              97940
+            ],
+            [
+              173709,
+              98565
+            ],
+            [
+              173872,
+              98865
+            ],
+            [
+              180949,
+              103340
+            ]
+          ],
+          "speedup": 1.79465403663697,
+          "cv_percent_c_spl": [
+            1.7060087577628011,
+            1.905490167209601
+          ]
+        }
+      }
+    },
+    "temp_a": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "cb5960e0e14b697987b9a13a8678acec9a37b689c1cd516f30c4d3740655b8d6",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "13a039619cf6948a1962194c618051789d053ba930fde29aadcfdf47812b49f9",
+          "errors": [],
+          "vector_lines": 4,
+          "cpu_us_c_spl": [
+            [
+              180035,
+              4795
+            ],
+            [
+              178287,
+              5399
+            ],
+            [
+              176340,
+              5274
+            ],
+            [
+              177852,
+              5375
+            ],
+            [
+              189307,
+              6030
+            ],
+            [
+              181394,
+              5935
+            ],
+            [
+              179586,
+              4919
+            ],
+            [
+              179069,
+              5440
+            ],
+            [
+              171510,
+              4900
+            ],
+            [
+              172628,
+              4806
+            ]
+          ],
+          "speedup": 33.77920677850698,
+          "cv_percent_c_spl": [
+            2.7518245316299272,
+            8.397982680119012
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "13a039619cf6948a1962194c618051789d053ba930fde29aadcfdf47812b49f9",
+          "errors": [],
+          "vector_lines": 4,
+          "cpu_us_c_spl": [
+            [
+              180035,
+              5512
+            ],
+            [
+              178287,
+              5347
+            ],
+            [
+              176340,
+              6526
+            ],
+            [
+              177852,
+              5395
+            ],
+            [
+              189307,
+              5197
+            ],
+            [
+              181394,
+              5342
+            ],
+            [
+              179586,
+              5217
+            ],
+            [
+              179069,
+              4795
+            ],
+            [
+              171510,
+              5382
+            ],
+            [
+              172628,
+              4917
+            ]
+          ],
+          "speedup": 33.30240537012866,
+          "cv_percent_c_spl": [
+            2.7518245316299272,
+            8.673279976123764
+          ]
+        }
+      }
+    },
+    "temp_b": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "3642ecab0927cc7e8a867b7bb90289bf0d494ac3c45b5915237325e90ebffb21",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "760aae2e0056d3d8c004b963e59623ea59f166f88c5a69af6dff0fc357d2a893",
+          "errors": [],
+          "vector_lines": 4,
+          "cpu_us_c_spl": [
+            [
+              182284,
+              5520
+            ],
+            [
+              176511,
+              5241
+            ],
+            [
+              181211,
+              5392
+            ],
+            [
+              182589,
+              4931
+            ],
+            [
+              179959,
+              5109
+            ],
+            [
+              173971,
+              4993
+            ],
+            [
+              182209,
+              5285
+            ],
+            [
+              181167,
+              4734
+            ],
+            [
+              181188,
+              4896
+            ],
+            [
+              186060,
+              4918
+            ]
+          ],
+          "speedup": 35.421098022305415,
+          "cv_percent_c_spl": [
+            1.8553349404183392,
+            4.908929736964399
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "a4eb284d708294eb41e3194cda3d6d5c4b8f41cb792c611aa85da0781e737d77",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              182284,
+              98403
+            ],
+            [
+              176511,
+              98040
+            ],
+            [
+              181211,
+              99148
+            ],
+            [
+              182589,
+              103114
+            ],
+            [
+              179959,
+              99603
+            ],
+            [
+              173971,
+              98975
+            ],
+            [
+              182209,
+              97926
+            ],
+            [
+              181167,
+              103650
+            ],
+            [
+              181188,
+              98569
+            ],
+            [
+              186060,
+              99861
+            ]
+          ],
+          "speedup": 1.8120614987230381,
+          "cv_percent_c_spl": [
+            1.8553349404183392,
+            2.032529039946553
+          ]
+        }
+      }
+    },
+    "join_a": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "ccae386dc515ad7727bf45aeaccf7e4c49543e36cf6749f896ebd15ef00999f4",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "fe61fd083d19ec68e765449ca682552db171b2651e547d639408be70826f5308",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              170391,
+              85699
+            ],
+            [
+              170573,
+              85234
+            ],
+            [
+              172920,
+              91153
+            ],
+            [
+              178118,
+              86876
+            ],
+            [
+              174877,
+              91516
+            ],
+            [
+              174250,
+              85127
+            ],
+            [
+              179174,
+              83450
+            ],
+            [
+              170896,
+              83161
+            ],
+            [
+              168924,
+              86098
+            ],
+            [
+              171683,
+              83810
+            ]
+          ],
+          "speedup": 2.008766720332574,
+          "cv_percent_c_spl": [
+            1.968077807313528,
+            3.4169946443046806
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "fe61fd083d19ec68e765449ca682552db171b2651e547d639408be70826f5308",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              170391,
+              86996
+            ],
+            [
+              170573,
+              81051
+            ],
+            [
+              172920,
+              83319
+            ],
+            [
+              178118,
+              87835
+            ],
+            [
+              174877,
+              87247
+            ],
+            [
+              174250,
+              84894
+            ],
+            [
+              179174,
+              86271
+            ],
+            [
+              170896,
+              83638
+            ],
+            [
+              168924,
+              83008
+            ],
+            [
+              171683,
+              85456
+            ]
+          ],
+          "speedup": 2.038102187203945,
+          "cv_percent_c_spl": [
+            1.968077807313528,
+            2.5765975548111784
+          ]
+        }
+      }
+    },
+    "join_b": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "88fd14edc2e0d226fce6b67b42b27df9e4be89655b17a7d0d5f83cd8a4be1241",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "b4bb82f438924d2d9408b8c190465128f83c91cda38c586d5e029790164a8c8f",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              177989,
+              139737
+            ],
+            [
+              163825,
+              140085
+            ],
+            [
+              168278,
+              137948
+            ],
+            [
+              171762,
+              131979
+            ],
+            [
+              175414,
+              135392
+            ],
+            [
+              174825,
+              135116
+            ],
+            [
+              166737,
+              140883
+            ],
+            [
+              167335,
+              138206
+            ],
+            [
+              170372,
+              137311
+            ],
+            [
+              169860,
+              135674
+            ]
+          ],
+          "speedup": 1.2434296099118944,
+          "cv_percent_c_spl": [
+            2.5799520660894983,
+            1.9896173596610016
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "b4bb82f438924d2d9408b8c190465128f83c91cda38c586d5e029790164a8c8f",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              177989,
+              135131
+            ],
+            [
+              163825,
+              137178
+            ],
+            [
+              168278,
+              137013
+            ],
+            [
+              171762,
+              136575
+            ],
+            [
+              175414,
+              137529
+            ],
+            [
+              174825,
+              136268
+            ],
+            [
+              166737,
+              147593
+            ],
+            [
+              167335,
+              148556
+            ],
+            [
+              170372,
+              136181
+            ],
+            [
+              169860,
+              134150
+            ]
+          ],
+          "speedup": 1.2310121240190626,
+          "cv_percent_c_spl": [
+            2.5799520660894983,
+            3.6698875267068125
+          ]
+        }
+      }
+    },
+    "search_a": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "725bf0a47040fa5e19c12754572747c89dbf2f6eff376b28192eb9cdca828725",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "df5197bc5a2490a66ef1ab85fabc613973a85c2857f89822697b648fda42bf54",
+          "errors": [],
+          "vector_lines": 3,
+          "cpu_us_c_spl": [
+            [
+              18955,
+              10756
+            ],
+            [
+              18475,
+              11119
+            ],
+            [
+              19088,
+              10288
+            ],
+            [
+              20444,
+              10307
+            ],
+            [
+              19623,
+              10378
+            ],
+            [
+              20249,
+              11165
+            ],
+            [
+              18878,
+              10721
+            ],
+            [
+              19148,
+              10236
+            ],
+            [
+              19083,
+              10501
+            ],
+            [
+              19976,
+              10434
+            ]
+          ],
+          "speedup": 1.8310655776403382,
+          "cv_percent_c_spl": [
+            3.341566419043236,
+            3.192772420674909
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "df5197bc5a2490a66ef1ab85fabc613973a85c2857f89822697b648fda42bf54",
+          "errors": [],
+          "vector_lines": 3,
+          "cpu_us_c_spl": [
+            [
+              18955,
+              10270
+            ],
+            [
+              18475,
+              10397
+            ],
+            [
+              19088,
+              10617
+            ],
+            [
+              20444,
+              11076
+            ],
+            [
+              19623,
+              10638
+            ],
+            [
+              20249,
+              13220
+            ],
+            [
+              18878,
+              10617
+            ],
+            [
+              19148,
+              10609
+            ],
+            [
+              19083,
+              10299
+            ],
+            [
+              19976,
+              10243
+            ]
+          ],
+          "speedup": 1.7957790824736541,
+          "cv_percent_c_spl": [
+            3.341566419043236,
+            8.205844000834173
+          ]
+        }
+      }
+    },
+    "search_b": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "2221a795b8f0ba0ee3d674911e485307a04cffb19046daf7985a99056b62016f",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "1fd0ed4e9a5c3fe898dc5a43dab7134c56de0f2314432aeae35fb04cc0e13036",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              19071,
+              18813
+            ],
+            [
+              19165,
+              18294
+            ],
+            [
+              19243,
+              18934
+            ],
+            [
+              20193,
+              18798
+            ],
+            [
+              21787,
+              19108
+            ],
+            [
+              20083,
+              19601
+            ],
+            [
+              21889,
+              19876
+            ],
+            [
+              19047,
+              19662
+            ],
+            [
+              20645,
+              18969
+            ],
+            [
+              20628,
+              18380
+            ]
+          ],
+          "speedup": 1.059421849975057,
+          "cv_percent_c_spl": [
+            5.315664701387237,
+            2.7805623631099756
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "1fd0ed4e9a5c3fe898dc5a43dab7134c56de0f2314432aeae35fb04cc0e13036",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              19071,
+              18999
+            ],
+            [
+              19165,
+              18484
+            ],
+            [
+              19243,
+              18865
+            ],
+            [
+              20193,
+              18632
+            ],
+            [
+              21787,
+              22820
+            ],
+            [
+              20083,
+              20280
+            ],
+            [
+              21889,
+              19557
+            ],
+            [
+              19047,
+              21740
+            ],
+            [
+              20645,
+              19524
+            ],
+            [
+              20628,
+              18632
+            ]
+          ],
+          "speedup": 1.0213533941164261,
+          "cv_percent_c_spl": [
+            5.315664701387237,
+            7.394934385485101
+          ]
+        }
+      }
+    },
+    "nearest_a": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "5cc677f9b5e5cd8e8795296b00d93530558c13de592868d971794aeb6092bd0a",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "a06fdfc5608ab4ff6ce76c449389d74f7c6cfbf92521cb346901803a1ebdcf36",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              113069,
+              51814
+            ],
+            [
+              113817,
+              51505
+            ],
+            [
+              114867,
+              51350
+            ],
+            [
+              112322,
+              50721
+            ],
+            [
+              114172,
+              50330
+            ],
+            [
+              117146,
+              52945
+            ],
+            [
+              117571,
+              51370
+            ],
+            [
+              125585,
+              52975
+            ],
+            [
+              116296,
+              53155
+            ],
+            [
+              116291,
+              52420
+            ]
+          ],
+          "speedup": 2.239046636520532,
+          "cv_percent_c_spl": [
+            3.2377962478209517,
+            1.8934723648531646
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "a06fdfc5608ab4ff6ce76c449389d74f7c6cfbf92521cb346901803a1ebdcf36",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              113069,
+              49419
+            ],
+            [
+              113817,
+              50830
+            ],
+            [
+              114867,
+              52609
+            ],
+            [
+              112322,
+              51606
+            ],
+            [
+              114172,
+              51100
+            ],
+            [
+              117146,
+              51437
+            ],
+            [
+              117571,
+              53636
+            ],
+            [
+              125585,
+              52619
+            ],
+            [
+              116296,
+              52269
+            ],
+            [
+              116291,
+              51656
+            ]
+          ],
+          "speedup": 2.2451250142599983,
+          "cv_percent_c_spl": [
+            3.2377962478209517,
+            2.2455961885477196
+          ]
+        }
+      }
+    },
+    "nearest_b": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "4d9a8636f20913b8a32d508ea9c3bd3eba0b911631be4f0370233c9ed1d87ac6",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "195b1ec5163b455d2b1afabfd2deea07a909c604128c5decdd8e053af9a9bc7f",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              123613,
+              78478
+            ],
+            [
+              120532,
+              76052
+            ],
+            [
+              123980,
+              74763
+            ],
+            [
+              119356,
+              74135
+            ],
+            [
+              118506,
+              79155
+            ],
+            [
+              122470,
+              76666
+            ],
+            [
+              118631,
+              75858
+            ],
+            [
+              115525,
+              77954
+            ],
+            [
+              118592,
+              75656
+            ],
+            [
+              116143,
+              75905
+            ]
+          ],
+          "speedup": 1.5659345402041793,
+          "cv_percent_c_spl": [
+            2.4266588270622345,
+            2.107853493831217
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "195b1ec5163b455d2b1afabfd2deea07a909c604128c5decdd8e053af9a9bc7f",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              123613,
+              79234
+            ],
+            [
+              120532,
+              78492
+            ],
+            [
+              123980,
+              73094
+            ],
+            [
+              119356,
+              75408
+            ],
+            [
+              118506,
+              76192
+            ],
+            [
+              122470,
+              75554
+            ],
+            [
+              118631,
+              73413
+            ],
+            [
+              115525,
+              73704
+            ],
+            [
+              118592,
+              73577
+            ],
+            [
+              116143,
+              75044
+            ]
+          ],
+          "speedup": 1.5886014817330758,
+          "cv_percent_c_spl": [
+            2.4266588270622345,
+            2.81432543202605
+          ]
+        }
+      }
+    },
+    "residue_a": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "aee6d200455e8b95f71a5e95c4aed918020d47993c4cca6d10485a3eb94bfede",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "df195a606bb1105b12e97279047a4dca749a38e6482ebc0eaca286c4379bb8b0",
+          "errors": [],
+          "vector_lines": 1,
+          "cpu_us_c_spl": [
+            [
+              51784,
+              32653
+            ],
+            [
+              53321,
+              34641
+            ],
+            [
+              50726,
+              33061
+            ],
+            [
+              52027,
+              33003
+            ],
+            [
+              53980,
+              33570
+            ],
+            [
+              54738,
+              33546
+            ],
+            [
+              52141,
+              33150
+            ],
+            [
+              54472,
+              32487
+            ],
+            [
+              52371,
+              33335
+            ],
+            [
+              53250,
+              34084
+            ]
+          ],
+          "speedup": 1.5854945582106557,
+          "cv_percent_c_spl": [
+            2.4333109252652205,
+            1.9397048727569894
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "df195a606bb1105b12e97279047a4dca749a38e6482ebc0eaca286c4379bb8b0",
+          "errors": [],
+          "vector_lines": 1,
+          "cpu_us_c_spl": [
+            [
+              51784,
+              32742
+            ],
+            [
+              53321,
+              32251
+            ],
+            [
+              50726,
+              33780
+            ],
+            [
+              52027,
+              31370
+            ],
+            [
+              53980,
+              33262
+            ],
+            [
+              54738,
+              33177
+            ],
+            [
+              52141,
+              32788
+            ],
+            [
+              54472,
+              32471
+            ],
+            [
+              52371,
+              32167
+            ],
+            [
+              53250,
+              34449
+            ]
+          ],
+          "speedup": 1.6099824330125405,
+          "cv_percent_c_spl": [
+            2.4333109252652205,
+            2.6605675089711474
+          ]
+        }
+      }
+    },
+    "residue_b": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "9ce6fa39026556dd29ccc81b7ee83ce42f870c244421d10e1400c1b9dbfe6cf8",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "998fd1a8d5be34a7a55a15e3f388c5ddf765adebf9c8b4a7a790dbb66be8456a",
+          "errors": [],
+          "vector_lines": 8,
+          "cpu_us_c_spl": [
+            [
+              210122,
+              29024
+            ],
+            [
+              212103,
+              28168
+            ],
+            [
+              208884,
+              28894
+            ],
+            [
+              207759,
+              28378
+            ],
+            [
+              214786,
+              29569
+            ],
+            [
+              207157,
+              28815
+            ],
+            [
+              209236,
+              28155
+            ],
+            [
+              209867,
+              27848
+            ],
+            [
+              207853,
+              29745
+            ],
+            [
+              207769,
+              27716
+            ]
+          ],
+          "speedup": 7.319064517030372,
+          "cv_percent_c_spl": [
+            1.1235346108526072,
+            2.4236097105448184
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "998fd1a8d5be34a7a55a15e3f388c5ddf765adebf9c8b4a7a790dbb66be8456a",
+          "errors": [],
+          "vector_lines": 8,
+          "cpu_us_c_spl": [
+            [
+              210122,
+              29218
+            ],
+            [
+              212103,
+              28185
+            ],
+            [
+              208884,
+              29226
+            ],
+            [
+              207759,
+              28813
+            ],
+            [
+              214786,
+              29191
+            ],
+            [
+              207157,
+              30335
+            ],
+            [
+              209236,
+              27917
+            ],
+            [
+              209867,
+              27850
+            ],
+            [
+              207853,
+              27933
+            ],
+            [
+              207769,
+              28261
+            ]
+          ],
+          "speedup": 7.3033259098940855,
+          "cv_percent_c_spl": [
+            1.1235346108526072,
+            2.810659352314267
+          ]
+        }
+      }
+    },
+    "even_a": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "ab45d42b224a9d313d7849d98ec8860538ac3307c13761e7f42efae92f3ff9cf",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "c8ef9cb76f60add42f177f84fe334ca8c6f64136bf6642c6d3603892d0839245",
+          "errors": [],
+          "vector_lines": 26,
+          "cpu_us_c_spl": [
+            [
+              23212,
+              4782
+            ],
+            [
+              22134,
+              5136
+            ],
+            [
+              22209,
+              4890
+            ],
+            [
+              21781,
+              4952
+            ],
+            [
+              22306,
+              5039
+            ],
+            [
+              24918,
+              4905
+            ],
+            [
+              24486,
+              5699
+            ],
+            [
+              25471,
+              6155
+            ],
+            [
+              23560,
+              5202
+            ],
+            [
+              23028,
+              5683
+            ]
+          ],
+          "speedup": 4.4449211524893695,
+          "cv_percent_c_spl": [
+            5.4884096760213765,
+            8.584426088382674
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "c8ef9cb76f60add42f177f84fe334ca8c6f64136bf6642c6d3603892d0839245",
+          "errors": [],
+          "vector_lines": 26,
+          "cpu_us_c_spl": [
+            [
+              23212,
+              5918
+            ],
+            [
+              22134,
+              4763
+            ],
+            [
+              22209,
+              5087
+            ],
+            [
+              21781,
+              4991
+            ],
+            [
+              22306,
+              5045
+            ],
+            [
+              24918,
+              4964
+            ],
+            [
+              24486,
+              6324
+            ],
+            [
+              25471,
+              6675
+            ],
+            [
+              23560,
+              5257
+            ],
+            [
+              23028,
+              5238
+            ]
+          ],
+          "speedup": 4.295916110722052,
+          "cv_percent_c_spl": [
+            5.4884096760213765,
+            11.935037849867742
+          ]
+        }
+      }
+    },
+    "even_b": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "2a8884f448355ee8a894e137d5c21e7ffe56d5ffe833b989f3935ca6315c8313",
+      "same_ir": false,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "8b6966fedebe87449703d3e379550cb45f4cf7774e3669921286499873299e3e",
+          "errors": [],
+          "vector_lines": 26,
+          "cpu_us_c_spl": [
+            [
+              24447,
+              6567
+            ],
+            [
+              25319,
+              6034
+            ],
+            [
+              25416,
+              5255
+            ],
+            [
+              23542,
+              6057
+            ],
+            [
+              23954,
+              5190
+            ],
+            [
+              23810,
+              4972
+            ],
+            [
+              23717,
+              5423
+            ],
+            [
+              24177,
+              5176
+            ],
+            [
+              23425,
+              5158
+            ],
+            [
+              25111,
+              4903
+            ]
+          ],
+          "speedup": 4.438074358271672,
+          "cv_percent_c_spl": [
+            3.0737081960998136,
+            10.091797217379414
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "b17ffe38e1d695d9a7f91d86a43850d539f920dcd3cb5e53ac4d4be2d54cb679",
+          "errors": [],
+          "vector_lines": 22,
+          "cpu_us_c_spl": [
+            [
+              24447,
+              17267
+            ],
+            [
+              25319,
+              16178
+            ],
+            [
+              25416,
+              15809
+            ],
+            [
+              23542,
+              15200
+            ],
+            [
+              23954,
+              15124
+            ],
+            [
+              23810,
+              14785
+            ],
+            [
+              23717,
+              15050
+            ],
+            [
+              24177,
+              15009
+            ],
+            [
+              23425,
+              14941
+            ],
+            [
+              25111,
+              14794
+            ]
+          ],
+          "speedup": 1.5757831301854601,
+          "cv_percent_c_spl": [
+            3.0737081960998136,
+            5.118523743435835
+          ]
+        }
+      }
+    },
+    "density_a": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "79130b9b5f7262fbd6b15ec4b3fd0a1a0a5e4a174b14cf3deeb5da7ea52f3f02",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "b19d2bb60de86dd33a1601266a0feff771fdaf07da1c493f9acf2ac1b8f5aa81",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              60558,
+              33953
+            ],
+            [
+              58164,
+              31083
+            ],
+            [
+              57281,
+              32566
+            ],
+            [
+              54866,
+              33868
+            ],
+            [
+              57172,
+              31930
+            ],
+            [
+              54684,
+              31191
+            ],
+            [
+              55245,
+              33271
+            ],
+            [
+              58146,
+              34118
+            ],
+            [
+              62512,
+              36782
+            ],
+            [
+              54050,
+              39736
+            ]
+          ],
+          "speedup": 1.6918209265638202,
+          "cv_percent_c_spl": [
+            4.757306548220008,
+            7.860764034640627
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "b19d2bb60de86dd33a1601266a0feff771fdaf07da1c493f9acf2ac1b8f5aa81",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              60558,
+              35605
+            ],
+            [
+              58164,
+              30563
+            ],
+            [
+              57281,
+              32255
+            ],
+            [
+              54866,
+              31639
+            ],
+            [
+              57172,
+              30451
+            ],
+            [
+              54684,
+              33163
+            ],
+            [
+              55245,
+              34555
+            ],
+            [
+              58146,
+              31478
+            ],
+            [
+              62512,
+              37746
+            ],
+            [
+              54050,
+              31414
+            ]
+          ],
+          "speedup": 1.7413559806488297,
+          "cv_percent_c_spl": [
+            4.757306548220008,
+            7.259829227243993
+          ]
+        }
+      }
+    },
+    "density_b": {
+      "group": "probe",
+      "n": 10,
+      "source_sha256": "79130b9b5f7262fbd6b15ec4b3fd0a1a0a5e4a174b14cf3deeb5da7ea52f3f02",
+      "same_ir": true,
+      "builds": {
+        "shape": {
+          "compiler": "",
+          "ir_sha256": "b19d2bb60de86dd33a1601266a0feff771fdaf07da1c493f9acf2ac1b8f5aa81",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              16969,
+              20423
+            ],
+            [
+              16529,
+              20819
+            ],
+            [
+              16810,
+              22821
+            ],
+            [
+              16488,
+              27397
+            ],
+            [
+              16221,
+              23081
+            ],
+            [
+              16305,
+              21955
+            ],
+            [
+              16537,
+              21160
+            ],
+            [
+              16501,
+              22254
+            ],
+            [
+              16720,
+              24039
+            ],
+            [
+              18426,
+              23250
+            ]
+          ],
+          "speedup": 0.7372655689505675,
+          "cv_percent_c_spl": [
+            3.7568740208598306,
+            8.822579199038257
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "b19d2bb60de86dd33a1601266a0feff771fdaf07da1c493f9acf2ac1b8f5aa81",
+          "errors": [],
+          "vector_lines": 0,
+          "cpu_us_c_spl": [
+            [
+              16969,
+              21206
+            ],
+            [
+              16529,
+              20441
+            ],
+            [
+              16810,
+              20607
+            ],
+            [
+              16488,
+              22672
+            ],
+            [
+              16221,
+              23939
+            ],
+            [
+              16305,
+              21453
+            ],
+            [
+              16537,
+              20580
+            ],
+            [
+              16501,
+              21958
+            ],
+            [
+              16720,
+              22511
+            ],
+            [
+              18426,
+              22334
+            ]
+          ],
+          "speedup": 0.7694314679307858,
+          "cv_percent_c_spl": [
+            3.7568740208598306,
+            5.163906699492796
+          ]
+        }
+      }
+    }
+  }
+}

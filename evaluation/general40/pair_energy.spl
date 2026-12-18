@@ -1,0 +1,26 @@
+int main0() {
+    int x[65537];
+    int n = read();
+    int rounds = read();
+    int i = 0;
+    while (i < n) {
+        x[i] = i * 37 % 127 - 63;
+        i = i + 1;
+    }
+    int t = 0;
+    int digest = 0;
+    while (t < rounds) {
+        int energy = 0;
+        i = 0;
+        while (i + 1 < n) {
+            int diff = x[i] - x[i+1];
+            energy = energy + diff * diff;
+            i = i + 2;
+        }
+        digest = (digest + energy) % 1000003;
+        if (n > 0) { x[t % n] = digest % 127 - 63; }
+        t = t + 1;
+    }
+    write(digest);
+    return 0;
+}

@@ -1,0 +1,39 @@
+int img[64][64];
+int ref[64][64];
+int main0() {
+    int n = read();
+    int rounds = read();
+    int seed = 19;
+    int i = 0;
+    while (i < n) {
+        int j = 0;
+        while (j < n) {
+            seed = (seed * 131 + 29) % 65521;
+            img[i][j] = seed % 256;
+            ref[i][j] = seed / 256;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    int t = 0;
+    int digest = 0;
+    while (t < rounds) {
+        int sum = 0;
+        i = 0;
+        while (i < n) {
+            int j = n - 1;
+            while (j >= 0) {
+                int d = img[i][j] - ref[i][j];
+                if (d < 0) { d = 0 - d; }
+                sum = sum + d;
+                j = j - 1;
+            }
+            i = i + 1;
+        }
+        digest = (digest * 31 + sum) % 1000003;
+        ref[t % n][(t / n) % n] = digest % 256;
+        t = t + 1;
+    }
+    write(digest);
+    return 0;
+}

@@ -1,0 +1,37 @@
+int main0() {
+    int x[32768];
+    int n = read();
+    int times = read();
+    int seed = 17;
+    int i = 0;
+    while (i < n) {
+        seed = (seed * 173 + 7) % 65521;
+        x[i] = seed % 1024;
+        i = i + 1;
+    }
+    int level = 512;
+    int up = 0;
+    int down = 0;
+    int t = 0;
+    while (t < times) {
+        i = 0;
+        while (i < n) {
+            int v = x[i];
+            if (v > level) {
+                level = (v + level) / 2;
+                up = up + (v - level);
+            } else {
+                level = (3 * level + v) / 4;
+                down = down + (level - v);
+            }
+            i = i + 1;
+        }
+        up = up % 1000003;
+        down = down % 1000003;
+        t = t + 1;
+    }
+    write(up);
+    write(down);
+    write(level);
+    return 0;
+}

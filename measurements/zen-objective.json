@@ -1,0 +1,333 @@
+{
+  "url": "https://oj.sqlab.fun/board/",
+  "data_url": "https://oj.sqlab.fun/board/leaderboard.json",
+  "snapshot": "oj-20261218-175625.json",
+  "snapshot_sha256": "e63318d8ff6fc42f4770f2a89024b530995c1cc7e9b6ea8f0d3161df63343406",
+  "updated_cst": "2026-12-18T17:56:24.295000+08:00",
+  "group": "G020",
+  "count": 65,
+  "version": "p6-v3-clang-o0-v1",
+  "user_confirmed_file": "balanced/submission.zip",
+  "local_zip_sha256": "54362476d8d7b38cf2991994bbd676de5337a2143b64904bca7543d57ec65e0b",
+  "run_cst": "2026-12-18T15:13:41.251+08:00",
+  "screenshot": {
+    "daily": 1,
+    "counted": 8,
+    "remaining": 2,
+    "pending_errors": 1,
+    "correct": 50
+  },
+  "formula": "provisional: percentile=adjusted rank/count(S>1); cutoffs 10,25,40,60,80 percent inclusive. Keep all other entries fixed for scenarios.",
+  "benchmarks": {
+    "B01": {
+      "previous": {
+        "speedup": 1.2997,
+        "raw": 55,
+        "adjusted": 55,
+        "eligible": 56,
+        "median": 2.1793,
+        "base": 4,
+        "est": 5
+      },
+      "now": {
+        "speedup": 1.6488833452588678,
+        "raw": 49,
+        "adjusted": 49,
+        "eligible": 60,
+        "percentile": 81.66666666666667,
+        "median": 2.4978597877770405,
+        "best": 10.777413791356482,
+        "min": 0.9157911836549948,
+        "base": 4,
+        "rank_points": 1,
+        "est": 5
+      },
+      "speedup_change_pct": 26.86645727928505,
+      "score_change": 0,
+      "old_speed_on_current_board": {
+        "raw": 57,
+        "adjusted": 57,
+        "est": 5
+      },
+      "floor_4dp": 1.1001,
+      "next_4dp": 1.6758,
+      "to_next_pct": 1.6324171639265472,
+      "targets_4dp": {
+        "6": 1.6758,
+        "7": 2.3435,
+        "8": 2.6741,
+        "9": 2.8889,
+        "10": 4.4077
+      }
+    },
+    "B02": {
+      "previous": {
+        "speedup": 1.1156,
+        "raw": 58,
+        "adjusted": 58,
+        "eligible": 60,
+        "median": 1.8654,
+        "base": 4,
+        "est": 5
+      },
+      "now": {
+        "speedup": 1.6091395946560936,
+        "raw": 49,
+        "adjusted": 47,
+        "eligible": 62,
+        "percentile": 75.80645161290323,
+        "median": 1.8682809054952776,
+        "best": 6.60226342763322,
+        "min": 0.9789058846519174,
+        "base": 4,
+        "rank_points": 2,
+        "est": 6
+      },
+      "speedup_change_pct": 44.239834587315684,
+      "score_change": 1,
+      "old_speed_on_current_board": {
+        "raw": 62,
+        "adjusted": 62,
+        "est": 5
+      },
+      "floor_4dp": 1.5969,
+      "next_4dp": 1.8039,
+      "to_next_pct": 12.103387797472642,
+      "targets_4dp": {
+        "7": 1.8039,
+        "8": 2.2724,
+        "9": 2.5602,
+        "10": 3.8431
+      }
+    },
+    "B03": {
+      "previous": {
+        "speedup": 1.7944,
+        "raw": 15,
+        "adjusted": 14,
+        "eligible": 64,
+        "median": 1.5367,
+        "base": 4,
+        "est": 9
+      },
+      "now": {
+        "speedup": 1.413487153243613,
+        "raw": 47,
+        "adjusted": 44,
+        "eligible": 65,
+        "percentile": 67.6923076923077,
+        "median": 1.533385647200089,
+        "best": 2.0519998761620126,
+        "min": 1.1614166173320106,
+        "base": 4,
+        "rank_points": 2,
+        "est": 6
+      },
+      "speedup_change_pct": -21.227867072915007,
+      "score_change": -3,
+      "old_speed_on_current_board": {
+        "raw": 16,
+        "adjusted": 15,
+        "est": 9
+      },
+      "floor_4dp": 1.3733,
+      "next_4dp": 1.463,
+      "to_next_pct": 3.5028862231090585,
+      "targets_4dp": {
+        "7": 1.463,
+        "8": 1.6289,
+        "9": 1.7777,
+        "10": 1.8598
+      }
+    },
+    "B04": {
+      "previous": {
+        "speedup": 1.0021,
+        "raw": 51,
+        "adjusted": 51,
+        "eligible": 55,
+        "median": 1.4666,
+        "base": 2,
+        "est": 3
+      },
+      "now": {
+        "speedup": 1.1066510366868232,
+        "raw": 55,
+        "adjusted": 54,
+        "eligible": 58,
+        "percentile": 93.10344827586206,
+        "median": 1.476192263952174,
+        "best": 2.3140321594222293,
+        "min": 0.9418201076930218,
+        "base": 4,
+        "rank_points": 1,
+        "est": 5
+      },
+      "speedup_change_pct": 10.433193961363463,
+      "score_change": 2,
+      "old_speed_on_current_board": {
+        "raw": 56,
+        "adjusted": 56,
+        "est": 3
+      },
+      "floor_4dp": 1.1001,
+      "next_4dp": 1.1832,
+      "to_next_pct": 6.917172692699491,
+      "targets_4dp": {
+        "6": 1.1832,
+        "7": 1.4715,
+        "8": 1.6264,
+        "9": 1.7349,
+        "10": 1.859
+      }
+    },
+    "B05": {
+      "previous": {
+        "speedup": 0.858,
+        "raw": 64,
+        "adjusted": 64,
+        "eligible": 63,
+        "median": 1.6506,
+        "base": 0,
+        "est": 0
+      },
+      "now": {
+        "speedup": 2.5603913964817693,
+        "raw": 21,
+        "adjusted": 21,
+        "eligible": 65,
+        "percentile": 32.30769230769231,
+        "median": 1.8174070341383572,
+        "best": 6.494139324077274,
+        "min": 1.0437239818534838,
+        "base": 4,
+        "rank_points": 4,
+        "est": 8
+      },
+      "speedup_change_pct": 198.4139156738659,
+      "score_change": 8,
+      "old_speed_on_current_board": {
+        "raw": 65,
+        "adjusted": 65,
+        "est": 0
+      },
+      "floor_4dp": 1.9407,
+      "next_4dp": 2.8395,
+      "to_next_pct": 10.901013177194452,
+      "targets_4dp": {
+        "9": 2.8395,
+        "10": 3.1342
+      }
+    }
+  },
+  "current": {
+    "provisional_total": 30,
+    "base": 20,
+    "rank_points": 10,
+    "estimated_place": 48,
+    "equal_count": 2,
+    "median_est": 35,
+    "geomean": 1.6042738872168818,
+    "median": 1.6091395946560936
+  },
+  "prior": {
+    "provisional_total": 22,
+    "base": 14,
+    "geomean": 1.174718604799223
+  },
+  "score_if_s_change_percent": {
+    "-1": 27,
+    "0": 30,
+    "1": 30,
+    "3": 31,
+    "5": 32,
+    "10": 33,
+    "15": 35,
+    "20": 36
+  },
+  "route_40": {
+    "B01": {
+      "points": 6,
+      "S": 1.6758,
+      "increase_pct": 1.6324171639265472
+    },
+    "B02": {
+      "points": 7,
+      "S": 1.8039,
+      "increase_pct": 12.103387797472642
+    },
+    "B03": {
+      "points": 10,
+      "S": 1.8598,
+      "increase_pct": 31.575302664209314
+    },
+    "B04": {
+      "points": 7,
+      "S": 1.4715,
+      "increase_pct": 32.968745450733024
+    },
+    "B05": {
+      "points": 10,
+      "S": 3.1342,
+      "increase_pct": 22.410972178187304
+    }
+  },
+  "min_geomean_multiplier_40": 1.1756960670554764,
+  "route_41": {
+    "B01": {
+      "points": 6,
+      "S": 1.6758,
+      "increase_pct": 1.6324171639265472
+    },
+    "B02": {
+      "points": 8,
+      "S": 2.2724,
+      "increase_pct": 41.21832608846214
+    },
+    "B03": {
+      "points": 10,
+      "S": 1.8598,
+      "increase_pct": 31.575302664209314
+    },
+    "B04": {
+      "points": 7,
+      "S": 1.4715,
+      "increase_pct": 32.968745450733024
+    },
+    "B05": {
+      "points": 10,
+      "S": 3.1342,
+      "increase_pct": 22.410972178187304
+    }
+  },
+  "min_geomean_multiplier_41": 1.2002788905080455,
+  "route_42": {
+    "B01": {
+      "points": 7,
+      "S": 2.3435,
+      "increase_pct": 42.126488616578285
+    },
+    "B02": {
+      "points": 8,
+      "S": 2.2724,
+      "increase_pct": 41.21832608846214
+    },
+    "B03": {
+      "points": 10,
+      "S": 1.8598,
+      "increase_pct": 31.575302664209314
+    },
+    "B04": {
+      "points": 7,
+      "S": 1.4715,
+      "increase_pct": 32.968745450733024
+    },
+    "B05": {
+      "points": 10,
+      "S": 3.1342,
+      "increase_pct": 22.410972178187304
+    }
+  },
+  "min_geomean_multiplier_42": 1.2242190544141442,
+  "comment": "Snapshot-only estimates with other scores fixed. No mapping from local tasks to OJ."
+}

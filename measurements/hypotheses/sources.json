@@ -1,0 +1,20 @@
+{
+  "029e6c8": {
+    "commit": "029e6c80c770f66dc7ab2eaed18a8f55fa23dbb5",
+    "timestamp": "2026-12-15T12:16:10+08:00",
+    "source_zip_sha256": "e90d48a336bea52a4c3ae21712c0e6bd99ca4c4a9ccf19219b521329c54c6557",
+    "tracked_jar_blob": "2aff71e580e2b3f7ec3e8aa740d2406777855268"
+  },
+  "63b976d": {
+    "commit": "63b976d93efb0575cf46231a5d07a9ecfbf7a9f3",
+    "timestamp": "2026-12-15T12:21:48+08:00",
+    "source_zip_sha256": "0de4060f063b99906e095f9499c3aec7634ea365eaf1691c9516c9c92b4c9c00",
+    "tracked_jar_blob": "2aff71e580e2b3f7ec3e8aa740d2406777855268"
+  },
+  "ddc9249": {
+    "commit": "ddc924925574847d4d508a884383cd280f8a2f63",
+    "timestamp": "2026-12-15T12:23:42+08:00",
+    "source_zip_sha256": "c409d96dad2344135b872ada05f396be8356a5e47fa7e21ad290a0e4789060f5",
+    "tracked_jar_blob": "2aff71e580e2b3f7ec3e8aa740d2406777855268"
+  }
+}

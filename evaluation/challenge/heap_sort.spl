@@ -1,0 +1,53 @@
+int heap[524288];
+
+int sift(int i, int n) {
+    int value = heap[i];
+    int child = 2 * i + 1;
+    while (child < n) {
+        if (child + 1 < n && heap[child + 1] > heap[child]) {
+            child = child + 1;
+        }
+        if (heap[child] <= value) {
+            heap[i] = value;
+            return 0;
+        }
+        heap[i] = heap[child];
+        i = child;
+        child = 2 * i + 1;
+    }
+    heap[i] = value;
+    return 0;
+}
+
+int main0() {
+    int n = read();
+    int seed = read();
+    int keys = read();
+    int i = 0;
+    while (i < n) {
+        seed = (seed * 997 + 331) % 1000003;
+        heap[i] = seed % keys;
+        i = i + 1;
+    }
+    i = n / 2;
+    while (i > 0) {
+        i = i - 1;
+        sift(i, n);
+    }
+    int last = 1000003;
+    int digest = 0;
+    while (n > 0) {
+        int top = heap[0];
+        if (top > last) {
+            write(-1);
+            return 0;
+        }
+        last = top;
+        digest = (digest * 43 + top) % 1000003;
+        n = n - 1;
+        heap[0] = heap[n];
+        if (n > 0) { sift(0, n); }
+    }
+    write(digest);
+    return 0;
+}

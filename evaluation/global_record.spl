@@ -1,0 +1,23 @@
+struct Event {
+    int delta;
+};
+int count;
+
+int accumulate(struct Event e) {
+    count = (count * 17 + e.delta) % 10007;
+    return count;
+}
+
+int main0() {
+    struct Event e;
+    e.delta = 1;
+    int n = read();
+    int i = 0;
+    int s = 0;
+    while (i < n) {
+        s = s + accumulate(e);
+        i = i + 1;
+    }
+    write(s);
+    return 0;
+}

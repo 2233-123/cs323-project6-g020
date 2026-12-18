@@ -1,0 +1,22 @@
+int main0() {
+    int jump[131072];
+    int n = read();
+    int steps = read();
+    int i = 0;
+    while (i < n) {
+        jump[i] = (i * 29 + 53) % n;
+        i = i + 1;
+    }
+    int x = 0;
+    int acc = 0;
+    i = 0;
+    while (i < steps) {
+        x = jump[x];
+        acc = (acc + x) % 1000003;
+        if (x % 8 == 0) { jump[x] = jump[jump[x]]; }
+        i = i + 1;
+    }
+    write(x);
+    write(acc);
+    return 0;
+}

@@ -1,0 +1,36 @@
+int keys[65536];
+int slots[65536];
+int main0() {
+    int n = read();
+    int passes = read();
+    int seed = 179;
+    int i = 0;
+    while (i < n) {
+        seed = (seed * 131 + 173) % 1000003;
+        keys[i] = seed + 1;
+        i = i + 1;
+    }
+    int miss = 0;
+    int t = 0;
+    while (t < passes) {
+        i = 0;
+        while (i < n) {
+            int key = keys[i] + t;
+            int start = key % 65532;
+            int probe = 0;
+            while (probe < 4 && slots[start + probe] != 0 && slots[start + probe] != key) {
+                probe = probe + 1;
+            }
+            if (probe == 4) {
+                miss = miss + 1;
+                probe = t % 4;
+            }
+            slots[start + probe] = key;
+            i = i + 1;
+        }
+        t = t + 1;
+    }
+    write(miss);
+    write(slots[0]);
+    return 0;
+}

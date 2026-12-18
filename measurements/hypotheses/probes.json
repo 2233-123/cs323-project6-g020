@@ -1,0 +1,3315 @@
+{
+  "core": 3,
+  "rounds": 8,
+  "jars": {
+    "peer": "8903d576cfce994adaf7fc4c00a351aeda746294eefa5ebd424959ab6b7e7cdc",
+    "pair1456c": "f7736617e47ab9f6aa5bff89f96e4b00a02cdee50fb92e917fe1f89c0af5335d",
+    "release": "81b8c96fdd872db96efbc6cc4a56a1b855fdcaddde2cf31901b28aa32583d38d"
+  },
+  "cases": {
+    "sum_a": {
+      "source": "int main0() {\n    int n = read();\n    int a[40000];\n    int i = 0;\n    int k = 0;\n    int x = 12345;\n    int s = 0;\n    while (i < n) {\n        x = (x * 1103 + 12345) % 1000003;\n        a[i] = x % 2001 - 1000;\n        i = i + 1;\n    }\n    while (k < 1024) {\n        i = 0;\n        while (i < n) {\n            if (a[i] > 0) {\n                s = (s + a[i]) % 1000003;\n            }\n            i = i + 1;\n        }\n        k = k + 1;\n    }\n    write(s);\n    return 0;\n}\n",
+      "base": "m5_condadd",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "983040\n",
+        "396733\n",
+        "970618\n",
+        "631095\n",
+        "631095\n",
+        "872759\n",
+        "907383\n",
+        "133006\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "606598dda9535b53afbd2f847d44adc599ab73612ec697c1873f80fe5407deb2",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              175003,
+              17118
+            ],
+            [
+              173669,
+              17191
+            ],
+            [
+              176948,
+              17781
+            ],
+            [
+              172404,
+              17504
+            ],
+            [
+              173442,
+              17066
+            ],
+            [
+              176092,
+              17702
+            ],
+            [
+              178685,
+              17641
+            ],
+            [
+              181155,
+              19344
+            ]
+          ],
+          "speedup": 9.957041889817258,
+          "cv_percent_c_spl": [
+            1.671749921779983,
+            4.138679933697891
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "31187a237368e14ca49266b96cda201935b0b1075f6cae673170f96c6dbe8fab",
+          "errors": [],
+          "vector_lines": 4,
+          "br_i1": 9,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              175003,
+              8937
+            ],
+            [
+              173669,
+              8571
+            ],
+            [
+              176948,
+              9131
+            ],
+            [
+              172404,
+              9062
+            ],
+            [
+              173442,
+              8662
+            ],
+            [
+              176092,
+              9196
+            ],
+            [
+              178685,
+              9128
+            ],
+            [
+              181155,
+              9046
+            ]
+          ],
+          "speedup": 19.61995176557512,
+          "cv_percent_c_spl": [
+            1.671749921779983,
+            2.568403892466631
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "13a039619cf6948a1962194c618051789d053ba930fde29aadcfdf47812b49f9",
+          "errors": [],
+          "vector_lines": 4,
+          "br_i1": 12,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              175003,
+              4993
+            ],
+            [
+              173669,
+              4898
+            ],
+            [
+              176948,
+              5414
+            ],
+            [
+              172404,
+              5197
+            ],
+            [
+              173442,
+              5496
+            ],
+            [
+              176092,
+              5055
+            ],
+            [
+              178685,
+              5060
+            ],
+            [
+              181155,
+              5400
+            ]
+          ],
+          "speedup": 33.90258473249344,
+          "cv_percent_c_spl": [
+            1.671749921779983,
+            4.291580177648877
+          ]
+        }
+      }
+    },
+    "sum_b": {
+      "source": "int main0() {\n    int n = read();\n    int a[40000];\n    int i = 0;\n    int k = 0;\n    int x = 12345;\n    int s = 0;\n    while (i < n) {\n        x = (x * 1103 + 12345) % 1000003;\n        a[i] = x % 2001 - 1000;\n        i = i + 1;\n    }\n    while (k < 1024) {\n        i = 0;\n        while (i < n) {\n            if (a[i] > 0) {\n                s = (a[i] + s) % 1000003;\n            }\n            i = i + 1;\n        }\n        k = k + 1;\n    }\n    write(s);\n    return 0;\n}\n",
+      "base": "m5_condadd",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "983040\n",
+        "396733\n",
+        "970618\n",
+        "631095\n",
+        "631095\n",
+        "872759\n",
+        "907383\n",
+        "133006\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "606598dda9535b53afbd2f847d44adc599ab73612ec697c1873f80fe5407deb2",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              177763,
+              18047
+            ],
+            [
+              176082,
+              19795
+            ],
+            [
+              173543,
+              17281
+            ],
+            [
+              174105,
+              18611
+            ],
+            [
+              177137,
+              17280
+            ],
+            [
+              173315,
+              18061
+            ],
+            [
+              173523,
+              17071
+            ],
+            [
+              173701,
+              17234
+            ]
+          ],
+          "speedup": 9.75846701074069,
+          "cv_percent_c_spl": [
+            1.0345540594623188,
+            5.182183113431921
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "7fbb27c1f1abec28b035da8a427290c795367d9ececcd31b30389105700493a9",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              177763,
+              98918
+            ],
+            [
+              176082,
+              99649
+            ],
+            [
+              173543,
+              99194
+            ],
+            [
+              174105,
+              99874
+            ],
+            [
+              177137,
+              102762
+            ],
+            [
+              173315,
+              98397
+            ],
+            [
+              173523,
+              101027
+            ],
+            [
+              173701,
+              98311
+            ]
+          ],
+          "speedup": 1.753054632567044,
+          "cv_percent_c_spl": [
+            1.0345540594623188,
+            1.4977223511818292
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "a2217c669e30a11584df773b606acd754218ac380058fb06055b15beb1407088",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              177763,
+              99169
+            ],
+            [
+              176082,
+              98018
+            ],
+            [
+              173543,
+              102084
+            ],
+            [
+              174105,
+              97903
+            ],
+            [
+              177137,
+              98225
+            ],
+            [
+              173315,
+              97824
+            ],
+            [
+              173523,
+              102252
+            ],
+            [
+              173701,
+              99644
+            ]
+          ],
+          "speedup": 1.759697605012583,
+          "cv_percent_c_spl": [
+            1.0345540594623188,
+            1.8421317850616004
+          ]
+        }
+      }
+    },
+    "temp_a": {
+      "source": "int main0() {\n    int n = read();\n    int a[40000];\n    int i = 0;\n    int k = 0;\n    int x = 12345;\n    int s = 0;\n    while (i < n) {\n        x = (x * 1103 + 12345) % 1000003;\n        a[i] = x % 2001 - 1000;\n        i = i + 1;\n    }\n    while (k < 1024) {\n        i = 0;\n        while (i < n) {\n            if (a[i] > 0) {\n                s = (s + a[i]) % 1000003;\n            }\n            i = i + 1;\n        }\n        k = k + 1;\n    }\n    write(s);\n    return 0;\n}\n",
+      "base": "m5_condadd",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "983040\n",
+        "396733\n",
+        "970618\n",
+        "631095\n",
+        "631095\n",
+        "872759\n",
+        "907383\n",
+        "133006\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "606598dda9535b53afbd2f847d44adc599ab73612ec697c1873f80fe5407deb2",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              172507,
+              16847
+            ],
+            [
+              175119,
+              17839
+            ],
+            [
+              177624,
+              17455
+            ],
+            [
+              176611,
+              18245
+            ],
+            [
+              176393,
+              16879
+            ],
+            [
+              174471,
+              16793
+            ],
+            [
+              173864,
+              17969
+            ],
+            [
+              173000,
+              17454
+            ]
+          ],
+          "speedup": 10.03426273112467,
+          "cv_percent_c_spl": [
+            1.0405920123057302,
+            3.1950930025476585
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "31187a237368e14ca49266b96cda201935b0b1075f6cae673170f96c6dbe8fab",
+          "errors": [],
+          "vector_lines": 4,
+          "br_i1": 9,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              172507,
+              9141
+            ],
+            [
+              175119,
+              8688
+            ],
+            [
+              177624,
+              8803
+            ],
+            [
+              176611,
+              9191
+            ],
+            [
+              176393,
+              8691
+            ],
+            [
+              174471,
+              8742
+            ],
+            [
+              173864,
+              9693
+            ],
+            [
+              173000,
+              9810
+            ]
+          ],
+          "speedup": 19.235957063730947,
+          "cv_percent_c_spl": [
+            1.0405920123057302,
+            4.950282317198107
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "13a039619cf6948a1962194c618051789d053ba930fde29aadcfdf47812b49f9",
+          "errors": [],
+          "vector_lines": 4,
+          "br_i1": 12,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              172507,
+              4927
+            ],
+            [
+              175119,
+              4952
+            ],
+            [
+              177624,
+              5396
+            ],
+            [
+              176611,
+              5058
+            ],
+            [
+              176393,
+              4754
+            ],
+            [
+              174471,
+              4866
+            ],
+            [
+              173864,
+              5204
+            ],
+            [
+              173000,
+              5337
+            ]
+          ],
+          "speedup": 34.56287351212525,
+          "cv_percent_c_spl": [
+            1.0405920123057302,
+            4.547964325429734
+          ]
+        }
+      }
+    },
+    "temp_b": {
+      "source": "int main0() {\n    int n = read();\n    int a[40000];\n    int i = 0;\n    int k = 0;\n    int x = 12345;\n    int s = 0;\n    while (i < n) {\n        x = (x * 1103 + 12345) % 1000003;\n        a[i] = x % 2001 - 1000;\n        i = i + 1;\n    }\n    while (k < 1024) {\n        i = 0;\n        while (i < n) {\n            int term = a[i]; if (term > 0) {\n                s = (s + term) % 1000003;\n            }\n            i = i + 1;\n        }\n        k = k + 1;\n    }\n    write(s);\n    return 0;\n}\n",
+      "base": "m5_condadd",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "983040\n",
+        "396733\n",
+        "970618\n",
+        "631095\n",
+        "631095\n",
+        "872759\n",
+        "907383\n",
+        "133006\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "109f5b25b7ebafaaf63151d5ee07308250a61890aaa4b58098f76a59dad34eca",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              176626,
+              16879
+            ],
+            [
+              181003,
+              17654
+            ],
+            [
+              177477,
+              17180
+            ],
+            [
+              186749,
+              18064
+            ],
+            [
+              187857,
+              16779
+            ],
+            [
+              180953,
+              17269
+            ],
+            [
+              179055,
+              17071
+            ],
+            [
+              181799,
+              17026
+            ]
+          ],
+          "speedup": 10.524202085236583,
+          "cv_percent_c_spl": [
+            2.2289448564521015,
+            2.472594732027533
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "25f0bba98e5a2157f652bd3b6556fcc96fc7943a6a46759d9a06fa14ea4b2542",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              176626,
+              98067
+            ],
+            [
+              181003,
+              100778
+            ],
+            [
+              177477,
+              99697
+            ],
+            [
+              186749,
+              110865
+            ],
+            [
+              187857,
+              96114
+            ],
+            [
+              180953,
+              100225
+            ],
+            [
+              179055,
+              102670
+            ],
+            [
+              181799,
+              101902
+            ]
+          ],
+          "speedup": 1.7912955160813409,
+          "cv_percent_c_spl": [
+            2.2289448564521015,
+            4.336792214646616
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "a4eb284d708294eb41e3194cda3d6d5c4b8f41cb792c611aa85da0781e737d77",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              176626,
+              96865
+            ],
+            [
+              181003,
+              100062
+            ],
+            [
+              177477,
+              109647
+            ],
+            [
+              186749,
+              104177
+            ],
+            [
+              187857,
+              99443
+            ],
+            [
+              180953,
+              98956
+            ],
+            [
+              179055,
+              100651
+            ],
+            [
+              181799,
+              97856
+            ]
+          ],
+          "speedup": 1.7971973251021163,
+          "cv_percent_c_spl": [
+            2.2289448564521015,
+            4.091491677900096
+          ]
+        }
+      }
+    },
+    "join_a": {
+      "source": "int a[32768][3];\nint b[8192];\nint main0() {\n    int limit = read(); int n = read();\n    int rounds = read();\n    int i = 0;\n    int x = 37;\n    while (i < n) {\n        int j = 0;\n        while (j < 3) {\n            x = (x * 37 + 41) % 65521;\n            a[i][j] = (x % 12288) - 2048;\n            j = j + 1;\n        }\n        i = i + 1;\n    }\n    int accepted = 0;\n    int unique = 0;\n    int t = 1;\n    while (t <= rounds) {\n        i = 0;\n        while (i < n) {\n            int j = 0;\n            while (j < 3) {\n                int v = a[i][j];\n                if (v >= 0 && v < 8192 && b[v] != t) {\n                    b[v] = t;\n                    unique = unique + 1;\n                } else {\n                    if (v >= 0 && v < 8192) { accepted = accepted + 1; }\n                }\n                j = j + 1;\n            }\n            i = i + 1;\n        }\n        t = t + 1;\n    }\n    write(accepted);\n    write(unique);\n    return 0;\n}\n",
+      "base": "candidate_join",
+      "inputs": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          7,
+          5
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          17,
+          7
+        ],
+        [
+          3,
+          113,
+          4
+        ],
+        [
+          3,
+          32760,
+          410
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n2\n",
+        "0\n9\n",
+        "0\n5\n",
+        "0\n55\n",
+        "0\n108\n",
+        "0\n70\n",
+        "0\n210\n",
+        "16\n864\n",
+        "24040350\n2305840\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "eaa6da4dde7f962a7fa794748be471f20df78996e55d6cfe6f9b9110d63d293f",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 17,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              172239,
+              199637
+            ],
+            [
+              177832,
+              210097
+            ],
+            [
+              174866,
+              195350
+            ],
+            [
+              173742,
+              201265
+            ],
+            [
+              179485,
+              195905
+            ],
+            [
+              176233,
+              194906
+            ],
+            [
+              172536,
+              194108
+            ],
+            [
+              171831,
+              193897
+            ]
+          ],
+          "speedup": 0.8824090867512214,
+          "cv_percent_c_spl": [
+            1.6002793845553864,
+            2.7804800387758166
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "9d9fd3d8557f7ed25cde6b8b483fbd2ca7a4158f1d571b80e7d82087fa75cf60",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 18,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              172239,
+              117438
+            ],
+            [
+              177832,
+              122770
+            ],
+            [
+              174866,
+              117617
+            ],
+            [
+              173742,
+              122902
+            ],
+            [
+              179485,
+              118252
+            ],
+            [
+              176233,
+              126601
+            ],
+            [
+              172536,
+              120954
+            ],
+            [
+              171831,
+              115098
+            ]
+          ],
+          "speedup": 1.4545730591328077,
+          "cv_percent_c_spl": [
+            1.6002793845553864,
+            3.1376308030284736
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "fe61fd083d19ec68e765449ca682552db171b2651e547d639408be70826f5308",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              172239,
+              85541
+            ],
+            [
+              177832,
+              85502
+            ],
+            [
+              174866,
+              84586
+            ],
+            [
+              173742,
+              82419
+            ],
+            [
+              179485,
+              85124
+            ],
+            [
+              176233,
+              85417
+            ],
+            [
+              172536,
+              89103
+            ],
+            [
+              171831,
+              85095
+            ]
+          ],
+          "speedup": 2.0486095956718566,
+          "cv_percent_c_spl": [
+            1.6002793845553864,
+            2.14403072859219
+          ]
+        }
+      }
+    },
+    "join_b": {
+      "source": "int a[32768][3];\nint b[8192];\nint main0() {\n    int limit = read(); int n = read();\n    int rounds = read();\n    int i = 0;\n    int x = 37;\n    while (i < n) {\n        int j = 0;\n        while (j < 3) {\n            x = (x * 37 + 41) % 65521;\n            a[i][j] = (x % 12288) - 2048;\n            j = j + 1;\n        }\n        i = i + 1;\n    }\n    int accepted = 0;\n    int unique = 0;\n    int t = 1;\n    while (t <= rounds) {\n        i = 0;\n        while (i < n) {\n            int j = 0;\n            while (j < limit) {\n                int v = a[i][j];\n                if (v >= 0 && v < 8192 && b[v] != t) {\n                    b[v] = t;\n                    unique = unique + 1;\n                } else {\n                    if (v >= 0 && v < 8192) { accepted = accepted + 1; }\n                }\n                j = j + 1;\n            }\n            i = i + 1;\n        }\n        t = t + 1;\n    }\n    write(accepted);\n    write(unique);\n    return 0;\n}\n",
+      "base": "candidate_join",
+      "inputs": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          7,
+          5
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          3,
+          9,
+          5
+        ],
+        [
+          3,
+          17,
+          7
+        ],
+        [
+          3,
+          113,
+          4
+        ],
+        [
+          3,
+          32760,
+          410
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n2\n",
+        "0\n9\n",
+        "0\n5\n",
+        "0\n55\n",
+        "0\n108\n",
+        "0\n70\n",
+        "0\n210\n",
+        "16\n864\n",
+        "24040350\n2305840\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "2fb637985fe29ae4f5c6aee4b9bcd7f0dfb4f23aca5f238fb6978b77e368e308",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 17,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              175243,
+              204453
+            ],
+            [
+              176174,
+              193249
+            ],
+            [
+              176326,
+              192818
+            ],
+            [
+              170954,
+              194523
+            ],
+            [
+              170639,
+              200016
+            ],
+            [
+              183105,
+              196819
+            ],
+            [
+              172891,
+              208690
+            ],
+            [
+              177174,
+              202805
+            ]
+          ],
+          "speedup": 0.8802119779863221,
+          "cv_percent_c_spl": [
+            2.2883857652717823,
+            2.909075605852451
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "60b7753ab4295c613bc978407f03f99be878a21aa8a6d801836fa4fc6c8c9cdd",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 22,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              175243,
+              136418
+            ],
+            [
+              176174,
+              145424
+            ],
+            [
+              176326,
+              138985
+            ],
+            [
+              170954,
+              140016
+            ],
+            [
+              170639,
+              146739
+            ],
+            [
+              183105,
+              142236
+            ],
+            [
+              172891,
+              153545
+            ],
+            [
+              177174,
+              141693
+            ]
+          ],
+          "speedup": 1.2248361652181203,
+          "cv_percent_c_spl": [
+            2.2883857652717823,
+            3.7489403370475967
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "b4bb82f438924d2d9408b8c190465128f83c91cda38c586d5e029790164a8c8f",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 13,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              175243,
+              137422
+            ],
+            [
+              176174,
+              136867
+            ],
+            [
+              176326,
+              131852
+            ],
+            [
+              170954,
+              152358
+            ],
+            [
+              170639,
+              136110
+            ],
+            [
+              183105,
+              148332
+            ],
+            [
+              172891,
+              144158
+            ],
+            [
+              177174,
+              145935
+            ]
+          ],
+          "speedup": 1.2378322274530156,
+          "cv_percent_c_spl": [
+            2.2883857652717823,
+            5.002662395203077
+          ]
+        }
+      }
+    },
+    "search_a": {
+      "source": "int data[32768][4];\nint main0() {\n    int limit = read(); int n = read();\n    int passes = read();\n    int seed = 101;\n    int i = 0;\n    while (i < n) {\n        int j = 0;\n        while (j < 4) {\n            seed = (seed * 73 + 131) % 1000003;\n            data[i][j] = seed % 11;\n            j = j + 1;\n        }\n        i = i + 1;\n    }\n    int t = 0;\n    int best = 0;\n    int count = 0;\n    while (t < passes) {\n        int shift = 1 + t % 97;\n        i = shift;\n        while (i < n) {\n            int matched = 0;\n            while (matched < 4 && data[i][matched] == data[i-shift][matched]) {\n                matched = matched + 1;\n            }\n            if (matched > best) { best = matched; }\n            count = count + matched;\n            i = i + 1;\n        }\n        t = t + 1;\n    }\n    write(best);\n    write(count);\n    return 0;\n}\n",
+      "base": "patch_match",
+      "inputs": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          7,
+          5
+        ],
+        [
+          4,
+          8,
+          9
+        ],
+        [
+          4,
+          9,
+          5
+        ],
+        [
+          4,
+          17,
+          7
+        ],
+        [
+          4,
+          113,
+          4
+        ],
+        [
+          4,
+          32765,
+          240
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "1\n1\n",
+        "1\n1\n",
+        "1\n1\n",
+        "1\n2\n",
+        "2\n47\n",
+        "4\n784377\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "65371214edb2c4ea322e0c36a085775afca7878c860759d6a4734eee377b50f7",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 8,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              21805,
+              24492
+            ],
+            [
+              20062,
+              24309
+            ],
+            [
+              20263,
+              24239
+            ],
+            [
+              19946,
+              24703
+            ],
+            [
+              21652,
+              24025
+            ],
+            [
+              19500,
+              27052
+            ],
+            [
+              19564,
+              24550
+            ],
+            [
+              20270,
+              25127
+            ]
+          ],
+          "speedup": 0.8214834481125659,
+          "cv_percent_c_spl": [
+            4.310710186871563,
+            3.8838188058963636
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "8d4a6f53c7d3f1b5b8618d9c89e57923e0accec692763042020730d12457e5bb",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 5,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              21805,
+              18123
+            ],
+            [
+              20062,
+              19918
+            ],
+            [
+              20263,
+              19371
+            ],
+            [
+              19946,
+              18707
+            ],
+            [
+              21652,
+              18745
+            ],
+            [
+              19500,
+              19227
+            ],
+            [
+              19564,
+              18823
+            ],
+            [
+              20270,
+              19165
+            ]
+          ],
+          "speedup": 1.0722190440494743,
+          "cv_percent_c_spl": [
+            4.310710186871563,
+            2.818604806095451
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "df5197bc5a2490a66ef1ab85fabc613973a85c2857f89822697b648fda42bf54",
+          "errors": [],
+          "vector_lines": 3,
+          "br_i1": 3,
+          "packed": true,
+          "cttz": true,
+          "cpu_us_c_spl": [
+            [
+              21805,
+              11878
+            ],
+            [
+              20062,
+              13567
+            ],
+            [
+              20263,
+              10511
+            ],
+            [
+              19946,
+              11007
+            ],
+            [
+              21652,
+              10631
+            ],
+            [
+              19500,
+              10465
+            ],
+            [
+              19564,
+              10763
+            ],
+            [
+              20270,
+              11049
+            ]
+          ],
+          "speedup": 1.8144006409186502,
+          "cv_percent_c_spl": [
+            4.310710186871563,
+            9.301457751108169
+          ]
+        }
+      }
+    },
+    "search_b": {
+      "source": "int data[32768][4];\nint main0() {\n    int limit = read(); int n = read();\n    int passes = read();\n    int seed = 101;\n    int i = 0;\n    while (i < n) {\n        int j = 0;\n        while (j < 4) {\n            seed = (seed * 73 + 131) % 1000003;\n            data[i][j] = seed % 11;\n            j = j + 1;\n        }\n        i = i + 1;\n    }\n    int t = 0;\n    int best = 0;\n    int count = 0;\n    while (t < passes) {\n        int shift = 1 + t % 97;\n        i = shift;\n        while (i < n) {\n            int matched = 0;\n            while (matched < limit && data[i][matched] == data[i-shift][matched]) {\n                matched = matched + 1;\n            }\n            if (matched > best) { best = matched; }\n            count = count + matched;\n            i = i + 1;\n        }\n        t = t + 1;\n    }\n    write(best);\n    write(count);\n    return 0;\n}\n",
+      "base": "patch_match",
+      "inputs": [
+        [
+          4,
+          1,
+          0
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          1
+        ],
+        [
+          4,
+          7,
+          5
+        ],
+        [
+          4,
+          8,
+          9
+        ],
+        [
+          4,
+          9,
+          5
+        ],
+        [
+          4,
+          17,
+          7
+        ],
+        [
+          4,
+          113,
+          4
+        ],
+        [
+          4,
+          32765,
+          240
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "1\n1\n",
+        "1\n1\n",
+        "1\n1\n",
+        "1\n2\n",
+        "2\n47\n",
+        "4\n784377\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "609a5707811f3106ec113c9fdab3cf46d5d3c3acf38a79e5256b3113343ee7b0",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 8,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              19333,
+              24028
+            ],
+            [
+              20833,
+              26841
+            ],
+            [
+              21987,
+              24545
+            ],
+            [
+              19387,
+              24731
+            ],
+            [
+              19212,
+              24711
+            ],
+            [
+              19561,
+              24077
+            ],
+            [
+              19426,
+              24272
+            ],
+            [
+              19294,
+              24842
+            ]
+          ],
+          "speedup": 0.8030063570768555,
+          "cv_percent_c_spl": [
+            5.025875566198004,
+            3.621712471970256
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "d247a5a512602fce57e48a8e42cdc91f083b94945f3762b5967aa8a4521954bc",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 5,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              19333,
+              19393
+            ],
+            [
+              20833,
+              20811
+            ],
+            [
+              21987,
+              19010
+            ],
+            [
+              19387,
+              19407
+            ],
+            [
+              19212,
+              21398
+            ],
+            [
+              19561,
+              19106
+            ],
+            [
+              19426,
+              19139
+            ],
+            [
+              19294,
+              19283
+            ]
+          ],
+          "speedup": 1.009432105974725,
+          "cv_percent_c_spl": [
+            5.025875566198004,
+            4.547771818537778
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "1fd0ed4e9a5c3fe898dc5a43dab7134c56de0f2314432aeae35fb04cc0e13036",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 7,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              19333,
+              19354
+            ],
+            [
+              20833,
+              19650
+            ],
+            [
+              21987,
+              18719
+            ],
+            [
+              19387,
+              18810
+            ],
+            [
+              19212,
+              19507
+            ],
+            [
+              19561,
+              19685
+            ],
+            [
+              19426,
+              19397
+            ],
+            [
+              19294,
+              20631
+            ]
+          ],
+          "speedup": 1.0210589844176357,
+          "cv_percent_c_spl": [
+            5.025875566198004,
+            3.0363997657198643
+          ]
+        }
+      }
+    },
+    "nearest_a": {
+      "source": "int main0() {\n    int limit = read(); int n = read();\n    int rounds = read();\n    int dx[8];\n    int dy[8];\n    int i = 0;\n    while (i < 8) {\n        dx[i] = (i * 73 % 101) - 50;\n        dy[i] = (i * 97 % 137) - 68;\n        i = i + 1;\n    }\n    int t = 0;\n    int hash = 0;\n    while (t < rounds) {\n        i = 0;\n        while (i < n) {\n            int x = i % 31 - t % 23;\n            int y = t % 41 - i % 11;\n            int best = 200000;\n            int slot = 0;\n            int k = 0;\n            while (k <= 7) {\n                int a = x - dx[k];\n                int b = y - dy[k];\n                int d = a * a + b * b;\n                if (d < best) { best = d; slot = k; }\n                k = k + 1;\n            }\n            hash = (hash + best + slot) % 1000003;\n            i = i + 1;\n        }\n        t = t + 1;\n    }\n    write(hash);\n    return 0;\n}\n",
+      "base": "octagons",
+      "inputs": [
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          2,
+          3
+        ],
+        [
+          7,
+          3,
+          1
+        ],
+        [
+          7,
+          7,
+          5
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          7,
+          17,
+          7
+        ],
+        [
+          7,
+          113,
+          4
+        ],
+        [
+          7,
+          32767,
+          205
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "148\n",
+        "938\n",
+        "418\n",
+        "5250\n",
+        "12840\n",
+        "6720\n",
+        "14476\n",
+        "68668\n",
+        "101389\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b4a32856d7577d9e781bd037bf971e413b612449abf49724f9e7f559ba84e46c",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 8,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              122352,
+              54049
+            ],
+            [
+              116450,
+              52142
+            ],
+            [
+              115943,
+              52525
+            ],
+            [
+              113052,
+              52069
+            ],
+            [
+              113163,
+              53457
+            ],
+            [
+              113407,
+              53599
+            ],
+            [
+              111978,
+              50804
+            ],
+            [
+              112846,
+              52335
+            ]
+          ],
+          "speedup": 2.183455271034253,
+          "cv_percent_c_spl": [
+            2.950352036607691,
+            1.9828549903808672
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "a06fdfc5608ab4ff6ce76c449389d74f7c6cfbf92521cb346901803a1ebdcf36",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 10,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              122352,
+              51388
+            ],
+            [
+              116450,
+              49630
+            ],
+            [
+              115943,
+              48983
+            ],
+            [
+              113052,
+              50072
+            ],
+            [
+              113163,
+              51575
+            ],
+            [
+              113407,
+              49629
+            ],
+            [
+              111978,
+              49101
+            ],
+            [
+              112846,
+              48511
+            ]
+          ],
+          "speedup": 2.304377909644036,
+          "cv_percent_c_spl": [
+            2.950352036607691,
+            2.221986784286914
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "a06fdfc5608ab4ff6ce76c449389d74f7c6cfbf92521cb346901803a1ebdcf36",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 10,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              122352,
+              50146
+            ],
+            [
+              116450,
+              50432
+            ],
+            [
+              115943,
+              48377
+            ],
+            [
+              113052,
+              50319
+            ],
+            [
+              113163,
+              51160
+            ],
+            [
+              113407,
+              49897
+            ],
+            [
+              111978,
+              49811
+            ],
+            [
+              112846,
+              50621
+            ]
+          ],
+          "speedup": 2.2936024533202914,
+          "cv_percent_c_spl": [
+            2.950352036607691,
+            1.6267313354755522
+          ]
+        }
+      }
+    },
+    "nearest_b": {
+      "source": "int main0() {\n    int limit = read(); int n = read();\n    int rounds = read();\n    int dx[8];\n    int dy[8];\n    int i = 0;\n    while (i < 8) {\n        dx[i] = (i * 73 % 101) - 50;\n        dy[i] = (i * 97 % 137) - 68;\n        i = i + 1;\n    }\n    int t = 0;\n    int hash = 0;\n    while (t < rounds) {\n        i = 0;\n        while (i < n) {\n            int x = i % 31 - t % 23;\n            int y = t % 41 - i % 11;\n            int best = 200000;\n            int slot = 0;\n            int k = 0;\n            while (k <= limit) {\n                int a = x - dx[k];\n                int b = y - dy[k];\n                int d = a * a + b * b;\n                if (d < best) { best = d; slot = k; }\n                k = k + 1;\n            }\n            hash = (hash + best + slot) % 1000003;\n            i = i + 1;\n        }\n        t = t + 1;\n    }\n    write(hash);\n    return 0;\n}\n",
+      "base": "octagons",
+      "inputs": [
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          7,
+          2,
+          3
+        ],
+        [
+          7,
+          3,
+          1
+        ],
+        [
+          7,
+          7,
+          5
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          7,
+          9,
+          5
+        ],
+        [
+          7,
+          17,
+          7
+        ],
+        [
+          7,
+          113,
+          4
+        ],
+        [
+          7,
+          32767,
+          205
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "148\n",
+        "938\n",
+        "418\n",
+        "5250\n",
+        "12840\n",
+        "6720\n",
+        "14476\n",
+        "68668\n",
+        "101389\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "7069b0d8cf5ef557d853c868f4ce1db07e838b4ebc2e1bb6e4b34a0daa28c38f",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              121396,
+              55346
+            ],
+            [
+              119086,
+              55494
+            ],
+            [
+              122575,
+              56008
+            ],
+            [
+              118414,
+              58917
+            ],
+            [
+              117061,
+              54878
+            ],
+            [
+              122335,
+              57027
+            ],
+            [
+              116988,
+              55848
+            ],
+            [
+              119713,
+              54983
+            ]
+          ],
+          "speedup": 2.135040947511823,
+          "cv_percent_c_spl": [
+            1.852992585824082,
+            2.386676539717718
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "d83bffbdf28765e4d92a87dbe1114f403b4ce059151234108fa0883385cde910",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              121396,
+              76117
+            ],
+            [
+              119086,
+              78286
+            ],
+            [
+              122575,
+              76934
+            ],
+            [
+              118414,
+              77968
+            ],
+            [
+              117061,
+              74147
+            ],
+            [
+              122335,
+              77979
+            ],
+            [
+              116988,
+              78159
+            ],
+            [
+              119713,
+              77189
+            ]
+          ],
+          "speedup": 1.5525301607220738,
+          "cv_percent_c_spl": [
+            1.852992585824082,
+            1.8195916317530387
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "195b1ec5163b455d2b1afabfd2deea07a909c604128c5decdd8e053af9a9bc7f",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 9,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              121396,
+              76211
+            ],
+            [
+              119086,
+              74574
+            ],
+            [
+              122575,
+              80328
+            ],
+            [
+              118414,
+              76509
+            ],
+            [
+              117061,
+              76339
+            ],
+            [
+              122335,
+              74159
+            ],
+            [
+              116988,
+              73174
+            ],
+            [
+              119713,
+              74341
+            ]
+          ],
+          "speedup": 1.581097525737449,
+          "cv_percent_c_spl": [
+            1.852992585824082,
+            2.9372778462586218
+          ]
+        }
+      }
+    },
+    "residue_a": {
+      "source": "int main0() {\n    int target = read();\n    int types = read();\n    int seed = read();\n    int ways[65536];\n    int i = 0;\n    while (i <= target) {\n        ways[i] = 0;\n        i = i + 1;\n    }\n    ways[0] = 1;\n    int coin = 0;\n    i = 0;\n    while (i < types) {\n        seed = (seed * 173 + 37) % 1000003;\n        coin = coin + 1 + seed % 5;\n        int amount = coin;\n        while (amount <= target) {\n            ways[amount] = (ways[amount] + ways[amount - coin]) % 1000003;\n            amount = amount + 1;\n        }\n        i = i + 1;\n    }\n    write(ways[target]);\n    write(ways[target / 2]);\n    return 0;\n}\n",
+      "base": "coin_change",
+      "inputs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          13
+        ],
+        [
+          7,
+          4,
+          31
+        ],
+        [
+          13,
+          7,
+          5
+        ],
+        [
+          32,
+          17,
+          1
+        ],
+        [
+          127,
+          43,
+          2
+        ],
+        [
+          1023,
+          120,
+          11
+        ],
+        [
+          65535,
+          650,
+          41
+        ]
+      ],
+      "answers": [
+        "1\n1\n",
+        "1\n1\n",
+        "0\n1\n",
+        "1\n0\n",
+        "4\n1\n",
+        "2\n1\n",
+        "240\n24\n",
+        "31517\n337\n",
+        "299181\n151609\n",
+        "773162\n422185\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "dc001cf71664bb56cbdaf82cda8876580f2155e68715250d64a094f2ca5c6f81",
+          "errors": [],
+          "vector_lines": 41,
+          "br_i1": 13,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              50713,
+              28876
+            ],
+            [
+              51643,
+              31175
+            ],
+            [
+              52141,
+              29397
+            ],
+            [
+              52132,
+              28679
+            ],
+            [
+              51220,
+              28600
+            ],
+            [
+              53752,
+              29802
+            ],
+            [
+              51152,
+              29207
+            ],
+            [
+              52627,
+              31212
+            ]
+          ],
+          "speedup": 1.7530428617249354,
+          "cv_percent_c_spl": [
+            1.864891352735919,
+            3.5376805573392756
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "86deb0b42e8e9ab3618b21117709ff78e9995315e89bf914587ca029c61a2cd2",
+          "errors": [],
+          "vector_lines": 1,
+          "br_i1": 9,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              50713,
+              33042
+            ],
+            [
+              51643,
+              35247
+            ],
+            [
+              52141,
+              34220
+            ],
+            [
+              52132,
+              32688
+            ],
+            [
+              51220,
+              32658
+            ],
+            [
+              53752,
+              33899
+            ],
+            [
+              51152,
+              33430
+            ],
+            [
+              52627,
+              38004
+            ]
+          ],
+          "speedup": 1.5204913832232747,
+          "cv_percent_c_spl": [
+            1.864891352735919,
+            5.219031365534304
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "df195a606bb1105b12e97279047a4dca749a38e6482ebc0eaca286c4379bb8b0",
+          "errors": [],
+          "vector_lines": 1,
+          "br_i1": 11,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              50713,
+              33767
+            ],
+            [
+              51643,
+              34239
+            ],
+            [
+              52141,
+              32326
+            ],
+            [
+              52132,
+              33592
+            ],
+            [
+              51220,
+              33341
+            ],
+            [
+              53752,
+              37178
+            ],
+            [
+              51152,
+              33232
+            ],
+            [
+              52627,
+              32205
+            ]
+          ],
+          "speedup": 1.5391285015562473,
+          "cv_percent_c_spl": [
+            1.864891352735919,
+            4.601004669062155
+          ]
+        }
+      }
+    },
+    "residue_b": {
+      "source": "int main0() {\n    int target = read();\n    int types = read();\n    int seed = read();\n    int ways[65536];\n    int i = 0;\n    while (i <= target) {\n        ways[i] = 0;\n        i = i + 1;\n    }\n    ways[0] = 1;\n    int coin = 0;\n    i = 0;\n    while (i < types) {\n        seed = (seed * 173 + 37) % 1000003;\n        coin = coin + 1 + seed % 5;\n        int amount = coin;\n        while (amount <= target) {\n            int z = ways[amount] + ways[amount - coin]; if (z >= 1000003) { z = z - 1000003; } ways[amount] = z;\n            amount = amount + 1;\n        }\n        i = i + 1;\n    }\n    write(ways[target]);\n    write(ways[target / 2]);\n    return 0;\n}\n",
+      "base": "coin_change",
+      "inputs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          7
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          13
+        ],
+        [
+          7,
+          4,
+          31
+        ],
+        [
+          13,
+          7,
+          5
+        ],
+        [
+          32,
+          17,
+          1
+        ],
+        [
+          127,
+          43,
+          2
+        ],
+        [
+          1023,
+          120,
+          11
+        ],
+        [
+          65535,
+          650,
+          41
+        ]
+      ],
+      "answers": [
+        "1\n1\n",
+        "1\n1\n",
+        "0\n1\n",
+        "1\n0\n",
+        "4\n1\n",
+        "2\n1\n",
+        "240\n24\n",
+        "31517\n337\n",
+        "299181\n151609\n",
+        "773162\n422185\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f89601c3e81548618456ede728335702095150a3a05e01186c6bcc3a263b4f52",
+          "errors": [],
+          "vector_lines": 41,
+          "br_i1": 13,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              210356,
+              22172
+            ],
+            [
+              211245,
+              26457
+            ],
+            [
+              217706,
+              23664
+            ],
+            [
+              212378,
+              25794
+            ],
+            [
+              205345,
+              23770
+            ],
+            [
+              218065,
+              24101
+            ],
+            [
+              211470,
+              21985
+            ],
+            [
+              208251,
+              22134
+            ]
+          ],
+          "speedup": 8.91647069345581,
+          "cv_percent_c_spl": [
+            2.043612589526967,
+            7.087977758883381
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "75d0fcfcc0fd38f2b86cd069a5ea0f3a90532b923f8a9ef5735bf843c3f6386d",
+          "errors": [],
+          "vector_lines": 8,
+          "br_i1": 9,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              210356,
+              30706
+            ],
+            [
+              211245,
+              32399
+            ],
+            [
+              217706,
+              32408
+            ],
+            [
+              212378,
+              32343
+            ],
+            [
+              205345,
+              32299
+            ],
+            [
+              218065,
+              31235
+            ],
+            [
+              211470,
+              30418
+            ],
+            [
+              208251,
+              31175
+            ]
+          ],
+          "speedup": 6.699327622804694,
+          "cv_percent_c_spl": [
+            2.043612589526967,
+            2.6289348107465966
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "998fd1a8d5be34a7a55a15e3f388c5ddf765adebf9c8b4a7a790dbb66be8456a",
+          "errors": [],
+          "vector_lines": 8,
+          "br_i1": 11,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              210356,
+              28484
+            ],
+            [
+              211245,
+              29322
+            ],
+            [
+              217706,
+              30644
+            ],
+            [
+              212378,
+              30384
+            ],
+            [
+              205345,
+              32606
+            ],
+            [
+              218065,
+              30219
+            ],
+            [
+              211470,
+              28613
+            ],
+            [
+              208251,
+              28835
+            ]
+          ],
+          "speedup": 7.088106998122179,
+          "cv_percent_c_spl": [
+            2.043612589526967,
+            4.61888382968945
+          ]
+        }
+      }
+    },
+    "even_a": {
+      "source": "int main0() {\n    int n = read();\n    int a[80001];\n    int b[40000];\n    int i = 0;\n    int k = 0;\n    int x = 12345;\n    int s = 0;\n    while (i < 2 * n) {\n        x = (x * 1103 + 12345) % 1000003;\n        a[i] = x % 2001 - 1000;\n        i = i + 1;\n    }\n    while (k < 1024) {\n        i = 0;\n        while (i < n) {\n            b[i] = a[2 * i];\n            i = i + 1;\n        }\n        k = k + 1;\n    }\n    i = 0;\n    while (i < n) {\n        s = (s + b[i]) % 1000003;\n        i = i + 1;\n    }\n    write(s);\n    return 0;\n}\n",
+      "base": "m4_stride",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-473\n",
+        "-821\n",
+        "178\n",
+        "-528\n",
+        "-1998\n",
+        "-2308\n",
+        "-113\n",
+        "-3200\n",
+        "54053\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "773c986c928309bc1e3303ed7986d89483ce45d6f4518bfd284d88e7c28d0ab3",
+          "errors": [],
+          "vector_lines": 20,
+          "br_i1": 15,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              23119,
+              9182
+            ],
+            [
+              22762,
+              8578
+            ],
+            [
+              22577,
+              8753
+            ],
+            [
+              21875,
+              9981
+            ],
+            [
+              24307,
+              8856
+            ],
+            [
+              23588,
+              9648
+            ],
+            [
+              23015,
+              9462
+            ],
+            [
+              24631,
+              10027
+            ]
+          ],
+          "speedup": 2.495388457046196,
+          "cv_percent_c_spl": [
+            3.914622258053164,
+            5.980188223861462
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "0a855b366ea1faad7e810ca584e89e7a063304df617cdb8f41008f05335188aa",
+          "errors": [],
+          "vector_lines": 26,
+          "br_i1": 11,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              23119,
+              8629
+            ],
+            [
+              22762,
+              12616
+            ],
+            [
+              22577,
+              7856
+            ],
+            [
+              21875,
+              8836
+            ],
+            [
+              24307,
+              12869
+            ],
+            [
+              23588,
+              8030
+            ],
+            [
+              23015,
+              9228
+            ],
+            [
+              24631,
+              8976
+            ]
+          ],
+          "speedup": 2.4126947040498443,
+          "cv_percent_c_spl": [
+            3.914622258053164,
+            20.520756512094597
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "c8ef9cb76f60add42f177f84fe334ca8c6f64136bf6642c6d3603892d0839245",
+          "errors": [],
+          "vector_lines": 26,
+          "br_i1": 17,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              23119,
+              6203
+            ],
+            [
+              22762,
+              6981
+            ],
+            [
+              22577,
+              5045
+            ],
+            [
+              21875,
+              4985
+            ],
+            [
+              24307,
+              5439
+            ],
+            [
+              23588,
+              5797
+            ],
+            [
+              23015,
+              6204
+            ],
+            [
+              24631,
+              5363
+            ]
+          ],
+          "speedup": 4.0392463654736295,
+          "cv_percent_c_spl": [
+            3.914622258053164,
+            11.859638956620735
+          ]
+        }
+      }
+    },
+    "even_b": {
+      "source": "int main0() {\n    int n = read();\n    int a[80001];\n    int b[40000];\n    int i = 0;\n    int k = 0;\n    int x = 12345;\n    int s = 0;\n    while (i < 2 * n) {\n        x = (x * 1103 + 12345) % 1000003;\n        a[i] = x % 2001 - 1000;\n        i = i + 1;\n    }\n    while (k < 1024) {\n        i = 0;\n        while (i < n) {\n            b[i] = a[i + i];\n            i = i + 1;\n        }\n        k = k + 1;\n    }\n    i = 0;\n    while (i < n) {\n        s = (s + b[i]) % 1000003;\n        i = i + 1;\n    }\n    write(s);\n    return 0;\n}\n",
+      "base": "m4_stride",
+      "inputs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          17
+        ],
+        [
+          257
+        ],
+        [
+          39999
+        ]
+      ],
+      "answers": [
+        "0\n",
+        "-473\n",
+        "-821\n",
+        "178\n",
+        "-528\n",
+        "-1998\n",
+        "-2308\n",
+        "-113\n",
+        "-3200\n",
+        "54053\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "83e86a92f07f0faff7f145534b963679eadb9a4962ef3282b3219a3617ca90ca",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 15,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              24356,
+              11708
+            ],
+            [
+              23355,
+              11764
+            ],
+            [
+              24350,
+              12790
+            ],
+            [
+              27473,
+              12628
+            ],
+            [
+              26038,
+              11615
+            ],
+            [
+              23823,
+              12541
+            ],
+            [
+              24297,
+              12147
+            ],
+            [
+              26096,
+              11314
+            ]
+          ],
+          "speedup": 2.0701917995585815,
+          "cv_percent_c_spl": [
+            5.624618773179547,
+            4.497388844862708
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "823faff0711baaa5ec7b1f9dd5984f1652468058eb42827578aa77329f206a10",
+          "errors": [],
+          "vector_lines": 22,
+          "br_i1": 11,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              24356,
+              16072
+            ],
+            [
+              23355,
+              14956
+            ],
+            [
+              24350,
+              16618
+            ],
+            [
+              27473,
+              15543
+            ],
+            [
+              26038,
+              15760
+            ],
+            [
+              23823,
+              15823
+            ],
+            [
+              24297,
+              15135
+            ],
+            [
+              26096,
+              15171
+            ]
+          ],
+          "speedup": 1.5973072802571195,
+          "cv_percent_c_spl": [
+            5.624618773179547,
+            3.5389457954106556
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "b17ffe38e1d695d9a7f91d86a43850d539f920dcd3cb5e53ac4d4be2d54cb679",
+          "errors": [],
+          "vector_lines": 22,
+          "br_i1": 15,
+          "packed": true,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              24356,
+              15994
+            ],
+            [
+              23355,
+              15501
+            ],
+            [
+              24350,
+              15543
+            ],
+            [
+              27473,
+              15276
+            ],
+            [
+              26038,
+              15419
+            ],
+            [
+              23823,
+              15402
+            ],
+            [
+              24297,
+              15002
+            ],
+            [
+              26096,
+              14825
+            ]
+          ],
+          "speedup": 1.6247946520063108,
+          "cv_percent_c_spl": [
+            5.624618773179547,
+            2.3083478561809763
+          ]
+        }
+      }
+    },
+    "density_a": {
+      "source": "int tokens[65536];\nint main0() {\n    int threshold = read(); int n = read();\n    int rounds = read();\n    int seed = 713;\n    int i = 0;\n    while (i < n) {\n        seed = (seed * 137 + 17) % 65521;\n        tokens[i] = seed % 16;\n        i = i + 1;\n    }\n    int count = 0;\n    int digits = 0;\n    int t = 0;\n    while (t < rounds) {\n        i = 0;\n        while (i < n) {\n            while (i < n && tokens[i] >= threshold) { i = i + 1; }\n            if (i < n) {\n                count = count + 1;\n                while (i < n && tokens[i] < threshold) {\n                    digits = digits + tokens[i];\n                    i = i + 1;\n                }\n            }\n        }\n        tokens[t % n] = t % 16;\n        t = t + 1;\n    }\n    write(count);\n    write(digits);\n    return 0;\n}\n",
+      "base": "tokenizer",
+      "inputs": [
+        [
+          10,
+          1,
+          0
+        ],
+        [
+          10,
+          1,
+          1
+        ],
+        [
+          10,
+          2,
+          3
+        ],
+        [
+          10,
+          3,
+          1
+        ],
+        [
+          10,
+          7,
+          5
+        ],
+        [
+          10,
+          8,
+          9
+        ],
+        [
+          10,
+          9,
+          5
+        ],
+        [
+          10,
+          17,
+          7
+        ],
+        [
+          10,
+          113,
+          4
+        ],
+        [
+          10,
+          65533,
+          300
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "1\n1\n",
+        "3\n16\n",
+        "1\n8\n",
+        "8\n99\n",
+        "12\n175\n",
+        "13\n119\n",
+        "24\n301\n",
+        "107\n1167\n",
+        "4649891\n56376914\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f0ae29e0fdf5ad8b1c14d8998d684e93a22b221abeed708ce291736a246767be",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 11,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              57605,
+              67187
+            ],
+            [
+              53293,
+              61579
+            ],
+            [
+              56054,
+              63818
+            ],
+            [
+              60258,
+              63154
+            ],
+            [
+              58222,
+              62732
+            ],
+            [
+              61761,
+              62427
+            ],
+            [
+              56243,
+              65130
+            ],
+            [
+              54450,
+              58908
+            ]
+          ],
+          "speedup": 0.9068216701159555,
+          "cv_percent_c_spl": [
+            4.959713430779922,
+            3.872336077908767
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "51da065c7fb33a247c580b2b32272068abc00996f0d08092685f4d9b38952976",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 11,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              57605,
+              50092
+            ],
+            [
+              53293,
+              49220
+            ],
+            [
+              56054,
+              50214
+            ],
+            [
+              60258,
+              49188
+            ],
+            [
+              58222,
+              52478
+            ],
+            [
+              61761,
+              49912
+            ],
+            [
+              56243,
+              51611
+            ],
+            [
+              54450,
+              51304
+            ]
+          ],
+          "speedup": 1.1333278880448692,
+          "cv_percent_c_spl": [
+            4.959713430779922,
+            2.336538625090123
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "b19d2bb60de86dd33a1601266a0feff771fdaf07da1c493f9acf2ac1b8f5aa81",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 15,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              57605,
+              32177
+            ],
+            [
+              53293,
+              32363
+            ],
+            [
+              56054,
+              32217
+            ],
+            [
+              60258,
+              34375
+            ],
+            [
+              58222,
+              33043
+            ],
+            [
+              61761,
+              32416
+            ],
+            [
+              56243,
+              32318
+            ],
+            [
+              54450,
+              30567
+            ]
+          ],
+          "speedup": 1.7646564614839138,
+          "cv_percent_c_spl": [
+            4.959713430779922,
+            3.2453601326378
+          ]
+        }
+      }
+    },
+    "density_b": {
+      "source": "int tokens[65536];\nint main0() {\n    int threshold = read(); int n = read();\n    int rounds = read();\n    int seed = 713;\n    int i = 0;\n    while (i < n) {\n        seed = (seed * 137 + 17) % 65521;\n        tokens[i] = seed % 16;\n        i = i + 1;\n    }\n    int count = 0;\n    int digits = 0;\n    int t = 0;\n    while (t < rounds) {\n        i = 0;\n        while (i < n) {\n            while (i < n && tokens[i] >= threshold) { i = i + 1; }\n            if (i < n) {\n                count = count + 1;\n                while (i < n && tokens[i] < threshold) {\n                    digits = digits + tokens[i];\n                    i = i + 1;\n                }\n            }\n        }\n        tokens[t % n] = t % 16;\n        t = t + 1;\n    }\n    write(count);\n    write(digits);\n    return 0;\n}\n",
+      "base": "tokenizer",
+      "inputs": [
+        [
+          16,
+          1,
+          0
+        ],
+        [
+          16,
+          1,
+          1
+        ],
+        [
+          16,
+          2,
+          3
+        ],
+        [
+          16,
+          3,
+          1
+        ],
+        [
+          16,
+          7,
+          5
+        ],
+        [
+          16,
+          8,
+          9
+        ],
+        [
+          16,
+          9,
+          5
+        ],
+        [
+          16,
+          17,
+          7
+        ],
+        [
+          16,
+          113,
+          4
+        ],
+        [
+          16,
+          65533,
+          300
+        ]
+      ],
+      "answers": [
+        "0\n0\n",
+        "1\n1\n",
+        "3\n16\n",
+        "1\n18\n",
+        "5\n194\n",
+        "9\n400\n",
+        "5\n279\n",
+        "7\n590\n",
+        "4\n3293\n",
+        "300\n146742673\n"
+      ],
+      "builds": {
+        "peer": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f0ae29e0fdf5ad8b1c14d8998d684e93a22b221abeed708ce291736a246767be",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 11,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              17080,
+              26384
+            ],
+            [
+              16263,
+              28308
+            ],
+            [
+              15961,
+              25595
+            ],
+            [
+              16813,
+              33436
+            ],
+            [
+              20995,
+              30264
+            ],
+            [
+              17596,
+              27060
+            ],
+            [
+              16338,
+              27285
+            ],
+            [
+              18187,
+              28147
+            ]
+          ],
+          "speedup": 0.6147722305379306,
+          "cv_percent_c_spl": [
+            9.345854300511476,
+            8.837337017048917
+          ]
+        },
+        "pair1456c": {
+          "compiler": "",
+          "ir_sha256": "51da065c7fb33a247c580b2b32272068abc00996f0d08092685f4d9b38952976",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 11,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              17080,
+              14702
+            ],
+            [
+              16263,
+              14648
+            ],
+            [
+              15961,
+              14441
+            ],
+            [
+              16813,
+              14350
+            ],
+            [
+              20995,
+              16308
+            ],
+            [
+              17596,
+              14809
+            ],
+            [
+              16338,
+              14533
+            ],
+            [
+              18187,
+              15272
+            ]
+          ],
+          "speedup": 1.1694061127302353,
+          "cv_percent_c_spl": [
+            9.345854300511476,
+            4.307857341436993
+          ]
+        },
+        "release": {
+          "compiler": "",
+          "ir_sha256": "b19d2bb60de86dd33a1601266a0feff771fdaf07da1c493f9acf2ac1b8f5aa81",
+          "errors": [],
+          "vector_lines": 0,
+          "br_i1": 15,
+          "packed": false,
+          "cttz": false,
+          "cpu_us_c_spl": [
+            [
+              17080,
+              21262
+            ],
+            [
+              16263,
+              21762
+            ],
+            [
+              15961,
+              20965
+            ],
+            [
+              16813,
+              20902
+            ],
+            [
+              20995,
+              24596
+            ],
+            [
+              17596,
+              21796
+            ],
+            [
+              16338,
+              21821
+            ],
+            [
+              18187,
+              22128
+            ]
+          ],
+          "speedup": 0.7945637783053323,
+          "cv_percent_c_spl": [
+            9.345854300511476,
+            5.355781996067151
+          ]
+        }
+      }
+    }
+  }
+}

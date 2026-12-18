@@ -1,0 +1,298 @@
+{
+  "trips0": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<0 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=0;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "trips1": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<1 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=1;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "trips2": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<2 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=2;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "trips3": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<3 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=3;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "trips4": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<4 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=4;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "trips5": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<5 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=5;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "trips6": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<6 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=6;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "trips7": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<7 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=7;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "trips8": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<8 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=8;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "trips9": {
+    "program": "\nint main0() {\n    int n=read();\n    int a[10];\n    int i=0;\n    while(i<10) {a[i]=i*3; i=i+1;}\n    int sum=0;\n    i=0;\n    while(i<9 && i<n && a[i]<22) {\n        if(i%2==0) {sum=sum+a[i];} else {sum=sum-a[i];}\n        i=i+1;\n    }\n    write(sum); write(i);\n    i=9;\n    while (i>0) {sum=sum+a[i];i=i-2;}\n    write(sum); write(i);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "range": {
+    "program": "\nint main0() {\n    int n=read();\n    int i=-3;\n    int a[32];\n    int sum=0;\n    while(i<17) {\n        if (i>=0 && i<n) {a[i]=31-i;}\n        if (i>=0 && i<n && a[i]>0) {sum=sum+a[i];}\n        i=i+1;\n    }\n    write(sum);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "whole": {
+    "program": "\nstruct P {int x;int y;};\nstruct P global[8];\nint push(struct P a[8], int k) {\n    a[1]=a[0]; a[0].x=k;\n    return a[1].x+a[0].x;\n}\nint main0() {\n    int n=read();\n    global[0].x=n*3;\n    global[0].y=7;\n    write(push(global,n));write(global[1].y);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "condition": {
+    "program": "\nint main0() {\n    int limit=read();\n    int i=0;\n    int sum=0;\n    while (i<4 && (limit=limit-1)>0) {sum=sum+i; i=i+1;}\n    write(i);write(limit);write(sum);\n    return 0;\n}",
+    "inputs": [
+      -5,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      17,
+      23
+    ],
+    "passed": 15,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "default": {
+    "avx2": true,
+    "passed": 2,
+    "log": "[P6-OPT] lvl=2 skip=none"
+  },
+  "disable": {
+    "avx2": false,
+    "passed": 2,
+    "log": "Picked up JAVA_TOOL_OPTIONS: -XX:UseAVX=0\n[P6-OPT] lvl=2 skip=none"
+  }
+}

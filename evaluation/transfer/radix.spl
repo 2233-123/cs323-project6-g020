@@ -1,0 +1,55 @@
+int data[524288];
+int tmp[524288];
+int bins[256];
+
+int main0() {
+    int n = read();
+    int seed = read();
+    int i = 0;
+    while (i < n) {
+        seed = (seed * 421 + 127) % 1000003;
+        data[i] = seed;
+        i = i + 1;
+    }
+    int base = 1;
+    while (base <= 65536) {
+        i = 0;
+        while (i < 256) {
+            bins[i] = 0;
+            i = i + 1;
+        }
+        i = 0;
+        while (i < n) {
+            int b = (data[i] / base) % 256;
+            bins[b] = bins[b] + 1;
+            i = i + 1;
+        }
+        i = 1;
+        while (i < 256) {
+            bins[i] = bins[i] + bins[i-1];
+            i = i + 1;
+        }
+        i = n - 1;
+        while (i >= 0) {
+            int b = (data[i] / base) % 256;
+            bins[b] = bins[b] - 1;
+            tmp[bins[b]] = data[i];
+            i = i - 1;
+        }
+        i = 0;
+        while (i < n) {
+            data[i] = tmp[i];
+            i = i + 1;
+        }
+        base = base * 256;
+    }
+    int checksum = 0;
+    i = 0;
+    while (i < n) {
+        if (i > 0 && data[i] < data[i-1]) { write(-1); return 0; }
+        checksum = (checksum * 307 + data[i]) % 1000003;
+        i = i + 1;
+    }
+    write(checksum);
+    return 0;
+}

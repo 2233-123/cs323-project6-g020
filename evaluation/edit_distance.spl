@@ -1,0 +1,39 @@
+int minimum(int a, int b) {
+    if (a < b) { return a; }
+    return b;
+}
+
+int main0() {
+    int n = read();
+    int m = read();
+    int seed = read();
+    int target[6145];
+    int cost[6145];
+    int j = 1;
+    cost[0] = 0;
+    while (j <= m) {
+        seed = (seed * 173 + 17) % 100003;
+        target[j] = seed % 7;
+        cost[j] = j;
+        j = j + 1;
+    }
+    int i = 1;
+    while (i <= n) {
+        seed = (seed * 173 + 17) % 100003;
+        int letter = seed % 7;
+        int diagonal = cost[0];
+        cost[0] = i;
+        j = 1;
+        while (j <= m) {
+            int above = cost[j];
+            int replace = diagonal;
+            if (letter != target[j]) { replace = replace + 1; }
+            cost[j] = minimum(replace, minimum(above, cost[j - 1]) + 1);
+            diagonal = above;
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    write(cost[m]);
+    return 0;
+}

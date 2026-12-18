@@ -1,0 +1,4 @@
+target/
+shapes/*.ll
+shapes/*.exe
+submission.zip

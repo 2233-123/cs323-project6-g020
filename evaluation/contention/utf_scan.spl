@@ -1,0 +1,39 @@
+int octets[65536];
+int main0() {
+    int n = read();
+    int passes = read();
+    int i = 0;
+    int seed = 883;
+    while (i < n) {
+        seed = (seed * 67 + 311) % 1000003;
+        octets[i] = seed % 256;
+        i = i + 1;
+    }
+    int count = 0;
+    int invalid = 0;
+    int t = 0;
+    while (t < passes) {
+        i = 0;
+        while (i < n) {
+            int size = 1;
+            int c = octets[i];
+            if (c >= 192) {
+                size = 2;
+                if (c >= 224) { size = 3; }
+                if (c >= 240) { size = 4; }
+            }
+            int k = 1;
+            while (k < size && i + k < n && octets[i+k] >= 128 && octets[i+k] < 192) {
+                k = k + 1;
+            }
+            if (k != size || (c >= 128 && c < 192)) { invalid = invalid + 1; }
+            i = i + k;
+            count = count + 1;
+        }
+        octets[t % n] = t % 256;
+        t = t + 1;
+    }
+    write(invalid);
+    write(count);
+    return 0;
+}

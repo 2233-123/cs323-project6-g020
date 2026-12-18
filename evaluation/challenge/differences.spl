@@ -1,0 +1,32 @@
+int main0() {
+    int n = read();
+    int seed = read();
+    int row[8192];
+    int next[8192];
+    int i = 0;
+    while (i < n) {
+        seed = (seed * 173 + 37) % 1000003;
+        row[i] = seed % 65536;
+        i = i + 1;
+    }
+    int sum = 0;
+    while (n > 1) {
+        n = n - 1;
+        i = 0;
+        while (i < n) {
+            int d = row[i + 1] - row[i];
+            if (d < 0) { d = 0 - d; }
+            next[i] = d;
+            i = i + 1;
+        }
+        sum = sum + next[n - 1];
+        i = 0;
+        while (i < n) {
+            row[i] = next[i];
+            i = i + 1;
+        }
+    }
+    write(row[0]);
+    write(sum);
+    return 0;
+}

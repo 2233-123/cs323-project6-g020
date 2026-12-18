@@ -1,0 +1,33 @@
+int start[65536];
+int end[65536];
+int main0() {
+    int n = read();
+    int passes = read();
+    int seed = 97;
+    int i = 0;
+    while (i < n) {
+        seed = (seed * 137 + 51) % 65521;
+        start[i] = 10 * i + seed % 10;
+        end[i] = start[i] + seed % 13;
+        i = i + 1;
+    }
+    int t = 0;
+    int sum = 0;
+    while (t < passes) {
+        i = 0;
+        while (i < n) {
+            int left = start[i];
+            int right = end[i];
+            i = i + 1;
+            while (i < n && start[i] <= right) {
+                if (end[i] > right) { right = end[i]; }
+                i = i + 1;
+            }
+            sum = sum + right - left;
+        }
+        end[t % n] = start[t % n] + t % 9;
+        t = t + 1;
+    }
+    write(sum);
+    return 0;
+}
