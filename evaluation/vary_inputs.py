@@ -21,11 +21,11 @@ PROBES = {
 }
 
 
-def main():
+def main(probes=PROBES):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('output',type=Path)
     ap.add_argument('jars',nargs='+',type=Path)
-    ap.add_argument('--only',nargs='+',choices=PROBES,default=list(PROBES))
+    ap.add_argument('--only',nargs='+',choices=probes,default=list(probes))
     ap.add_argument('--rounds',type=int,default=8)
     ap.add_argument('--core',type=int,default=3)
     args = ap.parse_args()
@@ -34,10 +34,10 @@ def main():
     report = dict(jars={j.stem:hashlib.sha256(j.read_bytes()).hexdigest() for j in args.jars},
                   rounds=args.rounds,core=args.core,cases={})
     os.sched_setaffinity(0,{args.core})
-    sources = {s.stem:s for group in ('all','transfer40','fresh40') for _,s,*_ in programs(group,None)}
+    sources = {s.stem:s for group in ('all','transfer40','fresh40','b04') for _,s,*_ in programs(group,None)}
     for name in args.only:
         src=sources[name]
-        data=[(" ".join(map(str,row))+"\n").encode() for row in PROBES[name]]
+        data=[(" ".join(map(str,row))+"\n").encode() for row in probes[name]]
         with tempfile.TemporaryDirectory() as tmp:
             work=Path(tmp)
             ref,expected,issues=reference_program(src,None,work,data)
@@ -48,7 +48,7 @@ def main():
                 assert not b['errors'], (name,b)
                 hashes[j.stem]=b['ir_sha256']
                 exes.setdefault(b['ir_sha256'],exe)
-            for row,x,y in zip(PROBES[name],data,expected):
+            for row,x,y in zip(probes[name],data,expected):
                 key=name+'_'+'_'.join(map(str,row))
                 builds={exe:{} for exe in exes.values()}
                 measure(ref,builds,x,y,args.rounds)

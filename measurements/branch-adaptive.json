@@ -1,0 +1,205 @@
+{
+  "jar": "0e899b4bd762d716b0b8236f2c986174f3ee9bd61372e90f372a8f8b17ed71a6",
+  "cases": {
+    "rem1": {
+      "marker": "reduced",
+      "rows": 106,
+      "modes": {
+        "native": "c1952bd9ae0e98284f7960b7f4651c69aa5939153477b7610c6811a3f1b199e8",
+        "portable": "b229e2d13f0e1f7c096a96b89048f68085962dfbe94b3d61baf9d0df77f47284"
+      }
+    },
+    "rem2": {
+      "marker": "reduced",
+      "rows": 146,
+      "modes": {
+        "native": "af35db461d49bfb59a45c5866f9814f33808e918f57c75713d14da02f74b2dac",
+        "portable": "c4ff68f6ca58243ecdb4bf9a0b4f9889966e55907f0358557c2f7acc143a9a78"
+      }
+    },
+    "rem97": {
+      "marker": "reduced",
+      "rows": 186,
+      "modes": {
+        "native": "91d37a350ae3c1b7641d607ed744a0d376c7cd7c1572f3256df45853da9fd933",
+        "portable": "f8a38abefa7f0ab3496f4467dead14395a79dbd5b8351a30a96c476bda5a423d"
+      }
+    },
+    "rem65521": {
+      "marker": "reduced",
+      "rows": 186,
+      "modes": {
+        "native": "7c8dbd695ea2fd6d6bb183e9cd449c5bbb51d53f12116b508b67784f6f6985b8",
+        "portable": "f1a730d2d0406f26f666f65ed12505224c571b3f3d319c750b4a73ca31f21360"
+      }
+    },
+    "rem1073741824": {
+      "marker": "reduced",
+      "rows": 136,
+      "modes": {
+        "native": "e4c9859b16c34b8f6fee947b383bbad05f78e051f4ad1ebdfc0d9b5a9cdfbf0e",
+        "portable": "0f3d1ff1f6a47c07e1755b79cb1bd220e35a88a1d944cc83036618888a18e9ab"
+      }
+    },
+    "rem1073741825": {
+      "marker": "!reduced",
+      "rows": 126,
+      "modes": {
+        "native": "543b570041adf76f5d69daf097cb2687b8d41047f1569447948e7ebe1777dd25",
+        "portable": "543b570041adf76f5d69daf097cb2687b8d41047f1569447948e7ebe1777dd25"
+      }
+    },
+    "rem2147483647": {
+      "marker": "!reduced",
+      "rows": 96,
+      "modes": {
+        "native": "af0c20f3ebe6f12404b5e49f33926bf9c64700f71a59a4a559e37cba1e77a6b9",
+        "portable": "af0c20f3ebe6f12404b5e49f33926bf9c64700f71a59a4a559e37cba1e77a6b9"
+      }
+    },
+    "fwd": {
+      "marker": "reduced",
+      "rows": 352,
+      "modes": {
+        "native": "75df0a4bd2e881cec3bee6eb87633a8c7da1738abaad21f54373184aa7570d78",
+        "portable": "2ac9da815f63cee5964b8ccb90df10bc8b5c01e02ca9f93123eecfa8495171dc"
+      }
+    },
+    "rev": {
+      "marker": "reduced",
+      "rows": 352,
+      "modes": {
+        "native": "cb74620b9fd96e5cd5141bd69d1a4735f94b782472d9306af10681e08349e0f8",
+        "portable": "e05fd74ac93ac254e60bf835df19f6b6b1cd34ffcbb66ed9e74c1e5d02ffc4ba"
+      }
+    },
+    "alias": {
+      "marker": null,
+      "rows": 32,
+      "modes": {
+        "native": "ee75c0bf7b29bfbcd999de292a40a923fc8a6cf13cfc3e51baa2f51af5bd4e81",
+        "portable": "64bc65601546992e6212ef7614f6d8efee111d2add1c611b77e8f647e6197327"
+      }
+    },
+    "prefix2": {
+      "marker": "fullrow",
+      "rows": 16,
+      "modes": {
+        "native": "d8e9c12714f2dc30e8b272c6bd8753ae5e4a93e55953defe2220fd3691134a64",
+        "portable": "76a3f12fdef57e27727167bec352415348d22775da94948dfc28efd1020420ed"
+      }
+    },
+    "sum2": {
+      "marker": "stop.",
+      "rows": 16,
+      "modes": {
+        "native": "f6ad267272c20e7a9664f080574a5dad2b242d28dba934927846fe94904fff5e",
+        "portable": "f6ad267272c20e7a9664f080574a5dad2b242d28dba934927846fe94904fff5e"
+      }
+    },
+    "changing2": {
+      "marker": "!fullrow",
+      "rows": 16,
+      "modes": {
+        "native": "740e2bc0abbae0c494d12e0805aa5a508e8b84b37932c1ed8d24d2aea61a3211",
+        "portable": "740e2bc0abbae0c494d12e0805aa5a508e8b84b37932c1ed8d24d2aea61a3211"
+      }
+    },
+    "prefix5": {
+      "marker": "fullrow",
+      "rows": 49,
+      "modes": {
+        "native": "9e75c6e17e50220087b0ad6ab44a8a4247641d42002a245ade9931d225b8781a",
+        "portable": "c2b1e48b9dbb6a5dcc99e579b9748f97eeaa8731b6e122392b9afa973244a9e1"
+      }
+    },
+    "sum5": {
+      "marker": "stop.",
+      "rows": 49,
+      "modes": {
+        "native": "55425b36f73925afd824c150558b9a348ecf96cc9f394d82778134ee22245b5e",
+        "portable": "55425b36f73925afd824c150558b9a348ecf96cc9f394d82778134ee22245b5e"
+      }
+    },
+    "changing5": {
+      "marker": "!fullrow",
+      "rows": 49,
+      "modes": {
+        "native": "a5bf6276d5058d2ec75387407156a30c1b0887496a906a6a402092e6c23e7f31",
+        "portable": "a5bf6276d5058d2ec75387407156a30c1b0887496a906a6a402092e6c23e7f31"
+      }
+    },
+    "prefix7": {
+      "marker": "fullrow",
+      "rows": 81,
+      "modes": {
+        "native": "bf18af71e26759e50bf5ce61de371d78ddc12c66a5184520e0b1147da5a3d228",
+        "portable": "35cad12bfaf28594dc1818b3f997aa94040cb9fa95f912767283197f54cb5c42"
+      }
+    },
+    "sum7": {
+      "marker": "stop.",
+      "rows": 81,
+      "modes": {
+        "native": "a8f8cc81ea045dd92ec31c9ddd75c581b053ba94792420e35b754c5f8edc9d21",
+        "portable": "a8f8cc81ea045dd92ec31c9ddd75c581b053ba94792420e35b754c5f8edc9d21"
+      }
+    },
+    "changing7": {
+      "marker": "!fullrow",
+      "rows": 81,
+      "modes": {
+        "native": "54c16f364797127587dd5204938e6c3903fc6dd8da87f1d02e85e712ea527211",
+        "portable": "54c16f364797127587dd5204938e6c3903fc6dd8da87f1d02e85e712ea527211"
+      }
+    },
+    "prefix8": {
+      "marker": "fullrow",
+      "rows": 100,
+      "modes": {
+        "native": "1fc7097cb7cbc71736bb8c04078cd55b15c930299dd7c5e0dda01ffc16df28e2",
+        "portable": "02c6be2633b27b7bf7a7f26d382601ec9e1be33bf0c109f5bb8fa460974e4811"
+      }
+    },
+    "sum8": {
+      "marker": "stop.",
+      "rows": 100,
+      "modes": {
+        "native": "8ca5d8ea82b638e30993fdbc1562c1d66baaf7cbe1cb482989c567c1f4916d68",
+        "portable": "8ca5d8ea82b638e30993fdbc1562c1d66baaf7cbe1cb482989c567c1f4916d68"
+      }
+    },
+    "changing8": {
+      "marker": "!fullrow",
+      "rows": 100,
+      "modes": {
+        "native": "bdba997010eeed56a2127dc737b26a3d5c28623ed61b4de490d197ba1004b52c",
+        "portable": "bdba997010eeed56a2127dc737b26a3d5c28623ed61b4de490d197ba1004b52c"
+      }
+    },
+    "prefix9": {
+      "marker": "!fullrow",
+      "rows": 121,
+      "modes": {
+        "native": "d0e1999286d9b25e9abb886cb942a6d1c628d12758fc30be222182211a07b0c3",
+        "portable": "d0e1999286d9b25e9abb886cb942a6d1c628d12758fc30be222182211a07b0c3"
+      }
+    },
+    "sum9": {
+      "marker": "!fullrow",
+      "rows": 121,
+      "modes": {
+        "native": "b22fd16a86594bda67be89afdffa5c40dd211ecbe725fd5d26652834b5856c40",
+        "portable": "3eb9b9ea7e0ed212bbe22ea9ca258290efeb852e262d8291907ae4dc3ac2327b"
+      }
+    },
+    "changing9": {
+      "marker": "!fullrow",
+      "rows": 121,
+      "modes": {
+        "native": "991754bd926d493c907132cb6bc9bee51bcf2bde856c68e2b3a0c6fc66d2e919",
+        "portable": "991754bd926d493c907132cb6bc9bee51bcf2bde856c68e2b3a0c6fc66d2e919"
+      }
+    }
+  }
+}
