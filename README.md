@@ -2,14 +2,15 @@
 
 这里保存小组的 SPL → LLVM IR 编译器、测试程序、测量数据和答辩笔记。**线上 AC 版在 [balanced](balanced/)，后续实验与它分目录保存。** 截止时间见[课程任务书](project6%28Chinese%29.pdf)。OJ 以最后一次成功的完整提交为准，全组共用提交额度。
 
-**最新进展**　从 [Flow40 实测与答辩](flow40/实测与答辩.md)和[固定 40 题](evaluation/原40题.md)开始。Flow40 在原低速 40 题上比 Aligned40 提高 4.33%，改善集中在有上限的提前退出、短行和间接更新。队列和指针追踪仍未显著提高。[逐题表](flow40/comparison.csv)同时列出回退，线上暂估 30/50，40+ 有待验证。
+**最新进展**　从 [Guard40 实测与答辩](guard40/实测与答辩.md)和[固定 40 题](evaluation/原40题.md)开始。候选保留短循环中的提前退出和间接更新，按复测结果收紧了三类回退。队列、指针追踪仍是弱项。[逐题表](guard40/comparison.csv)和[与线上题型的对照](guard40/hypotheses.csv)可直接下载。20:00 线上暂估 30/50，40+ 有待验证。
 
 ## 从哪里开始
 
 | 版本 | 用途 | 资料 |
 | --- | --- | --- |
 | [balanced](balanced/) | 已通过 50/50 的基线，1,832 行 | [提交归档](measurements/balanced-1832-oj-20261218-1513.zip) · [答辩导读](balanced/答辩导读.md) |
-| [flow40](flow40/) | 最新候选，1,980 行，未交 OJ | [源码包](flow40/submission.zip) · [答辩](flow40/实测与答辩.md) · [复测](复测说明.md#flow40) |
+| [guard40](guard40/) | 最新候选，1,984 行，未交 OJ | [源码包](guard40/submission.zip) · [答辩](guard40/实测与答辩.md) · [复测](复测说明.md#guard40) |
+| [flow40](flow40/) | 首轮实验，1,980 行，未交 OJ | [源码包](flow40/submission.zip) · [回退和复测](flow40/实测与答辩.md) · [命令](复测说明.md#flow40) |
 | [aligned40](aligned40/) | 直接对照，1,911 行，未交 OJ | [源码包](aligned40/submission.zip) · [答辩](aligned40/实测与答辩.md) · [复测](复测说明.md#aligned40) |
 | [adaptive40](adaptive40/) | 在新增 10 题之前冻结的第一版，1,903 行 | [独立测试](measurements/adaptive-transfer.json) · [前缀回退及修正对照](measurements/aligned-prefix.json) |
 | [zen40](zen40/) | 面向 x86 的候选，1,873 行 | [同机三版对照](zen40/硬件优化与答辩.md) |
@@ -26,9 +27,9 @@
 
 ```bash
 export ANTLR_JAR=/usr/local/share/antlr/antlr.jar
-python3 build.py balanced aligned40 flow40 --test
-python3 evaluation/verify_flow.py build/audit
-python3 evaluation/compare_identical.py build/weak.json build/balanced.jar build/aligned40.jar build/flow40.jar --suite all --only $(python3 evaluation/weak40.py) --rounds 10
+python3 build.py balanced aligned40 guard40 --test
+python3 evaluation/verify_guard.py build/audit
+python3 evaluation/compare_identical.py build/weak.json build/balanced.jar build/aligned40.jar build/guard40.jar --suite all --only $(python3 evaluation/weak40.py) --rounds 10
 ```
 
 构建脚本从当前源码打包，使用临时框架，不动任何已归档的 ZIP。产物在 `build/`。如果机器不能使用逻辑核 3，给评测命令加 `--core` 指定可用核心。更多用例、目录说明和复现限制见[复测说明](复测说明.md)。

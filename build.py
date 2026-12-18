@@ -10,7 +10,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
 FRAME = ROOT / "testfile"
-DEFAULT = ["balanced", "aligned40", "flow40"]
+DEFAULT = ["balanced", "aligned40", "guard40"]
 
 
 def run(args, cwd):
