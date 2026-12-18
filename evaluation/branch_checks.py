@@ -97,6 +97,8 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('jar',type=Path)
     ap.add_argument('output',type=Path)
+    ap.add_argument('--split-edges',action='store_true',
+                    help="verify two direct exhaustion blocks in Stream40")
     args=ap.parse_args()
     if args.output.exists():
         ap.error('choose a new output')
@@ -121,11 +123,14 @@ def main():
                 assert mode!='portable' or '+avx2' not in ir
                 for x,y in zip(inputs,answers):
                     check(exe,x,y)
-                if marker:
+                if args.split_edges and marker=='edge.':
+                    assert all(tag in ir for tag in ('left.','right.','both.')),name
+                elif marker:
                     assert (marker.lstrip('!') in ir) != marker.startswith('!'),name
                 modes[mode]=digest
             print(name,len(rows),flush=True)
-            result['cases'][name]=dict(rows=len(rows),modes=modes,marker=marker,
+            actual='left./right./both.' if args.split_edges and marker=='edge.' else marker
+            result['cases'][name]=dict(rows=len(rows),modes=modes,marker=actual,
                                       source_sha256=hashlib.sha256(src.read_bytes()).hexdigest())
     args.output.write_text(json.dumps(result,indent=2)+'\n')
 

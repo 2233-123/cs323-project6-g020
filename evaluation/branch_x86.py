@@ -41,6 +41,7 @@ def region(src, jar, labels):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--stream',action='store_true',help='measure the split exhaustion blocks')
     p.add_argument('output',type=Path)
     args=p.parse_args()
     if args.output.exists():
@@ -48,5 +49,5 @@ if __name__=='__main__':
     result={}
     for name,labels in BLOCKS.items():
         result[Path(name).stem]={k:region(HERE/name,Path('build')/(k+'.jar'),pair)
-            for k,pair in zip(('guard40','branch40'),labels)}
+            for k,pair in zip(('guard40','stream40' if args.stream else 'branch40'),labels)}
     args.output.write_text(json.dumps(result,indent=2)+'\n')
