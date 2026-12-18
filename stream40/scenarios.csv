@@ -1,0 +1,7 @@
+﻿proxy,previous_distance,AC,Guard40,Stream40,change_vs_AC_pct,repeat_vs_Guard40_pct,tier,threshold,needed_change_pct,required_share_pct
+segment_filter,1.1136,1.26529,1.24305,1.40951,11.4,20.04,6,1.1832,6.92,63.23
+segment_filter,1.1136,1.26529,1.24305,1.40951,11.4,20.04,7,1.4185,28.18,unreachable
+merge_sort,1.13038,1.25433,1.27091,1.97002,57.06,60.81,6,1.1832,6.92,17.81
+merge_sort,1.13038,1.25433,1.27091,1.97002,57.06,60.81,7,1.4185,28.18,60.52
+shift_match,1.14306,1.09843,1.24444,1.24444,13.29,0.0,6,1.1832,6.92,55.14
+shift_match,1.14306,1.09843,1.24444,1.24444,13.29,0.0,7,1.4185,28.18,unreachable

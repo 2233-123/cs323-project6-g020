@@ -1,0 +1,1064 @@
+{
+  "cross_zero": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "global_calls": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "inline_phi": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "alias": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "struct_value": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "scaled_offset": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "paired_index": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "pow_sign": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "guarded_reads": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "div_tail": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "correlation": {
+    "same_ir": false,
+    "guard40": {
+      "object": "7e97ec09d70380fb2c58355b07e054ab132c874e4faa6d4f4181242d5c9c8112",
+      "asm": "4f05981fdfc537c235e3a524f40974a414f1c0bc41dbe43ab206978917d70733",
+      "bytes": 3048
+    },
+    "stream40": {
+      "object": "3435b53653e27e860f6907cb553ef41c5b1f5eb47c0649a8dda9e843fcabff8f",
+      "asm": "4e41c15d0daaba364842dc250731fef0a5f4dd3593f380faa079ce906bae08b7",
+      "bytes": 2904
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "edit_distance": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "walk": {
+    "same_ir": false,
+    "guard40": {
+      "object": "6bf2cfd3fe8e64e9cb908039d1de44e0b543a9e1b31544d1595108bc566ba44c",
+      "asm": "a14bb6729f2a702b42b36df7714069511f62384d6aa40be376e502bf21e2d823",
+      "bytes": 2480
+    },
+    "stream40": {
+      "object": "650e94dc8b1a361b7b551af774b4c98c6eeee7ae7ae7f533c95af070f5f28cbb",
+      "asm": "33385fe2f3b8824f6388fd4989be1d540ac3de48ea6b2ebe3852d4d1a3d754fe",
+      "bytes": 2464
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "merge_sort": {
+    "same_ir": false,
+    "guard40": {
+      "object": "defab9881a17036934722417e101127da87a3db3ed1d70682344f011feb59dbf",
+      "asm": "5bb3c8ff9237c9e52e7b05fb7eaa2a5bdffabaddd2f5cb10f9c13f4eb7578225",
+      "bytes": 3920
+    },
+    "stream40": {
+      "object": "98dc93ae510a7a418fd5c4e2d5cd3d82355b35afd22524607176556877c04e85",
+      "asm": "0d61458957756219020f9203c65c945a5bf01bc1e6ab0b8e296919ad1d3937ee",
+      "bytes": 4168
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "escape": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "fold_map": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "differences": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "short_windows": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "heap_sort": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "coin_change": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "matmul_ijk": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "matmul_ikj": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "blur": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "quicksort": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "knapsack": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "sieve": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "floyd": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "particles": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "fir": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "lcg_mix": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "fsm": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "bfs": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "matrix_chain": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "components": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "kmp": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "m0_control": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "m1_clamp": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "m2_maxred": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "m3_shift": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "m4_stride": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "m5_condadd": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "n4_hash": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "n5_select": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "r1_short": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "signed_dot": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "prediction": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "audio_feedback": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "rolling_register": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "striped_dp": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "relaxation": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "viterbi": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "ring_buffer": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "tiny_dot": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "telemetry": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "sparse_events": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "bottleneck": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "stair_cost": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "motion_sad": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "parity_scan": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "triangle": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "grid_flood": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "topological": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "block_rank": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "sparse_vote": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "adaptive_rgb": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "scatter_bins": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "component_fill": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "candidate_join": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "rle_runs": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "small_sort": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "rule_table": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "edge_relax": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "open_table": {
+    "same_ir": false,
+    "guard40": {
+      "object": "c4a824bb678544a99d0c37f3b5e1c9da9adaed457d25fa27ac2148876616f2b6",
+      "asm": "fef3a029aeb2bab563baa4f946f9a21fd2140124f755ebe2b04f3c19b8366244",
+      "bytes": 2768
+    },
+    "stream40": {
+      "object": "450621be8a5ad1442bdfeb0d6efcb6804ee2027a9b7ac84ed410bce782f23d51",
+      "asm": "fdf4439e031e10217e3a377d7621c5e93dc76e693425ac72dc774fc2a6278632",
+      "bytes": 2760
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "interval_union": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "patch_match": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "union_grid": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "tokenizer": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "cluster_access": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "utf_scan": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "small_histogram": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "fold_back": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "shift_match": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "shell_sort": {
+    "same_ir": false,
+    "guard40": {
+      "object": "e6be0997a3f01ea1ca7b48fa6d7c269bf1faa20da90735e2ad8a85c4187e7b54",
+      "asm": "d81b3de01cbaea7f78a71498f9d0c3e05c86809be53dcc6359001fd17648fc59",
+      "bytes": 2760
+    },
+    "stream40": {
+      "object": "4c9292de9e6e354f0ad8684ff4ccc86e138de7247665d29f31ed4116e4a84df2",
+      "asm": "849e05d3d40ad4ed1baea8a72c8f9d2f1b2170fbb504d035f9c5317603ff34ae",
+      "bytes": 2752
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "sparse": {
+    "same_ir": false,
+    "guard40": {
+      "object": "8007008fa6996fa8ff2c2eabec4b8c0596bba38b31f4649d21f1468ab43e85bc",
+      "asm": "c2157a451952f1deed92f2061bac4886bb27516bfb87a3d29b2e14abb9dc2dce",
+      "bytes": 4360
+    },
+    "stream40": {
+      "object": "cfb7b10eddb46e7e2db84f7047d75a5f0284dcad7116ca0b3f2230a6aab2196d",
+      "asm": "ba4878e1f162595659cd88434645a4036bdb19ed31e71db79d0f5e4085c8d170",
+      "bytes": 4360
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "rectangle": {
+    "same_ir": false,
+    "guard40": {
+      "object": "8a2754fbbe7234ff6adf343495026e3e8a6c5670720f2961a082b5c8de45f743",
+      "asm": "567a5a149c2364e6e37139148f2d9fb176343c685362948eec979238049d1067",
+      "bytes": 2648
+    },
+    "stream40": {
+      "object": "9e285a0d1088e4f8f611691b1792929e45c47289bb52e48639ecddb27b012b71",
+      "asm": "4fde63a13f8943a4c2feed95cd10595384790a6d327a316a1cfdf4c374a4e928",
+      "bytes": 2648
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "grid_path": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "segments": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "radix": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "life": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "intervals": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "distance_field": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "delta_decode": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "prefix_queue": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "merge_streams": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "prefix_tree": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "octagons": {
+    "same_ir": false,
+    "guard40": {
+      "object": "76845812a1dc09fa657c4c48b678eec247831e1ea4a3c974dd0dcbef21192f73",
+      "asm": "68bbfc3b163611e39e3b007c978858871b7b91ec8caea21bbe9f8fb3787a3312",
+      "bytes": 1904
+    },
+    "stream40": {
+      "object": "e03a6a4b506ab4d9184009d3e07bcd24de314c8563097f3a0bec164cfd39b31e",
+      "asm": "2db55dbc96f424a0555b871a5069aa88d03cde29f2ce4928f19888fa8053745a",
+      "bytes": 1904
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "segment_filter": {
+    "same_ir": false,
+    "guard40": {
+      "object": "b084bb946036b5ce095c631193beffed9db84e524e981af903304a4faa532211",
+      "asm": "6c14f9de672069ec62735a64f3ca0ce3343c890318468c2a3ba4aaecff81016c",
+      "bytes": 2576
+    },
+    "stream40": {
+      "object": "13e6c0e16fadea1905a8ae3a220f5681e65bb039fd584e8a274f682713beffd2",
+      "asm": "13025588da20d9aa3de026f3a77ea73ef3268af562428cfab0e9ddf6a18ba6e1",
+      "bytes": 2536
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "tracking": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "window_product": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "mst": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "balance_run": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "pair_energy": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "bin_router": {
+    "same_ir": false,
+    "guard40": {
+      "object": "e2f46faf5756488e75371b423bb93d8a95bac766fb9fd2887a1be2764d9c8567",
+      "asm": "cf6779d5665d40acec651e467a4df1e8f4af6144068bccff5def8c7b332cdcbf",
+      "bytes": 3224
+    },
+    "stream40": {
+      "object": "89d26f8bd740b2ade90b7a211ed66fccd3b5566e7fe58df623545810dcfa5436",
+      "asm": "169e8de48cf371dd926372b22700adfdf325a362e7b4969d6f6780afa856a9bc",
+      "bytes": 3160
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "chunk_peak": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "walk_sum": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "channel_mix": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "overlap_windows": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "c01_signed_mod_hoist": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "c02_global_in_loop_call": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "c03_alias_overlap": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "c04_short_circuit_side_effect": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "c05_int32_edge": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "c06_struct_value_copy": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b01_matmul_ijk": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b02_matmul_ikj": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b03_conv2d": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b04_quicksort": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b05_dp_knapsack": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b06_sieve_nt": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b07_floyd_graph": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b08_struct_physics": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b09_param_array_dsp": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b10_lcg_hash_mix": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "b11_mergesort_rec": {
+    "same_ir": false,
+    "guard40": {
+      "object": "58ecbb22cc30df6b613adcec368ff2d1e982a061312fc5ac74e8d6d739ad16e4",
+      "asm": "51fcc9e6c5467ce803bcb79feae1acb88b4ec5105affd0b3f08d89e860d602f7",
+      "bytes": 3824
+    },
+    "stream40": {
+      "object": "df66edb60f614d5c94f49dd6a4efb6fbfe8ad085423116fbe9a9773ea505adab",
+      "asm": "d2da285f30064e6e18f79ed5fd3e9b8f3ac664b35ebd7f04550ced3c11304e61",
+      "bytes": 3672
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "b12_branch_fsm": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "signal_base": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "signal_flipped": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "signal_integer": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "signal_lower": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "signal_grouped": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "lookup_base": {
+    "same_ir": false,
+    "guard40": {
+      "object": "6a13a7b483577239a6db931b4ad08de4608dc42f47be9776d5526dd1ece913a2",
+      "asm": "3aee0ef0c8fb018bd728030401cc310cc9410f64e13ad17634a85bd384c2fe82",
+      "bytes": 3064
+    },
+    "stream40": {
+      "object": "eb5e48e0b38c10a8278a1a8dfcef17803018ca31be4556420664159b7118dc36",
+      "asm": "1b47c65aadbff8ce1268ff575d0210ccedc9fde1a9e6116b58aeca3daf01b7ac",
+      "bytes": 2936
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "lookup_inclusive": {
+    "same_ir": false,
+    "guard40": {
+      "object": "6a13a7b483577239a6db931b4ad08de4608dc42f47be9776d5526dd1ece913a2",
+      "asm": "3aee0ef0c8fb018bd728030401cc310cc9410f64e13ad17634a85bd384c2fe82",
+      "bytes": 3064
+    },
+    "stream40": {
+      "object": "eb5e48e0b38c10a8278a1a8dfcef17803018ca31be4556420664159b7118dc36",
+      "asm": "1b47c65aadbff8ce1268ff575d0210ccedc9fde1a9e6116b58aeca3daf01b7ac",
+      "bytes": 2936
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "lookup_dynamic": {
+    "same_ir": false,
+    "guard40": {
+      "object": "ce78d6a0885813fd199e8270fda6c8e52c1f020c1133f2c232b481f149444deb",
+      "asm": "c0e6c633fb56110a41d3b2add48bb4366773e4b86c73c37d73d34cdc1f35fef5",
+      "bytes": 3456
+    },
+    "stream40": {
+      "object": "c7d4bf307f02ec883ebf3b188632a97dde78cabebef8f922b543fbae77090236",
+      "asm": "5e6e773514fbd41f81309cdbd131862970a7b099e8fecf6cb0df219cd5e722bd",
+      "bytes": 3280
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "lookup_plus": {
+    "same_ir": false,
+    "guard40": {
+      "object": "6a13a7b483577239a6db931b4ad08de4608dc42f47be9776d5526dd1ece913a2",
+      "asm": "3aee0ef0c8fb018bd728030401cc310cc9410f64e13ad17634a85bd384c2fe82",
+      "bytes": 3064
+    },
+    "stream40": {
+      "object": "eb5e48e0b38c10a8278a1a8dfcef17803018ca31be4556420664159b7118dc36",
+      "asm": "1b47c65aadbff8ce1268ff575d0210ccedc9fde1a9e6116b58aeca3daf01b7ac",
+      "bytes": 2936
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "lookup_flipped": {
+    "same_ir": false,
+    "guard40": {
+      "object": "6a13a7b483577239a6db931b4ad08de4608dc42f47be9776d5526dd1ece913a2",
+      "asm": "3aee0ef0c8fb018bd728030401cc310cc9410f64e13ad17634a85bd384c2fe82",
+      "bytes": 3064
+    },
+    "stream40": {
+      "object": "eb5e48e0b38c10a8278a1a8dfcef17803018ca31be4556420664159b7118dc36",
+      "asm": "1b47c65aadbff8ce1268ff575d0210ccedc9fde1a9e6116b58aeca3daf01b7ac",
+      "bytes": 2936
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "lag_base": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "lag_order": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "lag_temp": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "lag_compare": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "lag_partial": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "match_base": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "match_inclusive": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "match_dynamic": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "match_plus": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "match_flipped": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "energy_base": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "energy_index": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "energy_next": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "energy_test": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "energy_flipped": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "rise_total": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "warm_pixels": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "ticket_hist": {
+    "same_ir": false,
+    "guard40": {
+      "object": "38cae66c6e12026433a61c203f8ba60b92a1656de58f6fba2184c601656ce024",
+      "asm": "85164a8d5473a18e005a3aa8d48c53038732026bb2afc4d8d72e65a0478717e8",
+      "bytes": 4720
+    },
+    "stream40": {
+      "object": "1875d924f773f15dc84e15f82d6a8990a4b0587978b9def6294df721af6458e0",
+      "asm": "2c6399fb6bde8907264a780c97a8c9e6b50230c7132a7558533ed7ffa7fc8376",
+      "bytes": 4560
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "partial_picks": {
+    "same_ir": false,
+    "guard40": {
+      "object": "f76a32ae5f96596ef481d57a3864cc19d49da5f16a76a0d93d7333e2a59e9159",
+      "asm": "471d9cdec4c9ac43116ea8d2475b5c262bd5aa8d30a163c722ded811deaa71a1",
+      "bytes": 3120
+    },
+    "stream40": {
+      "object": "6c83e1c4261a06518ea1a4dc295916811efe04ffd5c6ea968b4126ed938b43c0",
+      "asm": "e0d026c222e536570421e340c8a52cc80ad8c76d4badcf59afeff2e6005003c8",
+      "bytes": 3056
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "reverse_lag": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "outlier_map": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "row_prefix": {
+    "same_ir": false,
+    "guard40": {
+      "object": "a5a71752481ea42a00f5df9a5df4414b166a2eb12415e77c1805d90cd5613151",
+      "asm": "0d4beeb1566cfcd0edc9b5b187a51ec8cba6ec756ca7392874af982beee9f878",
+      "bytes": 3240
+    },
+    "stream40": {
+      "object": "24eada754667c78f19c3eaeac515a3f7aee13ec50b98e093ed6e3210e006906e",
+      "asm": "4f20ce965b5c73246c386bde7c6bbb10a690c9596f8c83f62b86da74a1fa0cda",
+      "bytes": 3064
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "guarded_run": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "pair_best": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "pair_stream": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "positive_edges": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "clipped_counts": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "periodic_steps": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "catalog_compare": {
+    "same_ir": false,
+    "guard40": {
+      "object": "12eb21d36119ec3be7579b2edbc256122aa3b19e0d51fba7b4ec18b65ad9705f",
+      "asm": "837f8857fced805f4a0a6e2c00bf39b29d2d096ca73f0d0762801e09b3594a94",
+      "bytes": 3248
+    },
+    "stream40": {
+      "object": "352767c08ad54297cdfedd2a4c63b8f1c0dab98cad7411f6daabc6c7d7daca04",
+      "asm": "d00fd3d797c194130163539e673783acca4faa8d306570846c95d279b7e61274",
+      "bytes": 3024
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "pair_floor": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "jump_queue": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "hot_buckets": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "cold_stop": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "run_roll": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "trimmed_min": {
+    "same_ir": false,
+    "guard40": {
+      "object": "04f1d75ded3a6ef857195b3e043b7080c1b3f0805d7c446a9e05e455b73b4656",
+      "asm": "c73230ea59e970b3775afd4b01fc00ea40454936380171312325b6befe05aa13",
+      "bytes": 2832
+    },
+    "stream40": {
+      "object": "fbce1b8bf973474ccc6cb63ffb5540ad64c771e6569047486b49008e311b08b1",
+      "asm": "71874b9db07c15e57c576cf5e44341fe862a368352513daeff4dce773a1e08e2",
+      "bytes": 2784
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "ragged_sum": {
+    "same_ir": false,
+    "guard40": {
+      "object": "c80ad0553423f6b83d08af38299e1faf46f6ef86806f63a79241845728e3a63f",
+      "asm": "dc68d74a7be8498777d9e247382d8d0dd25fa32c71709a582dd1e6d2502831c3",
+      "bytes": 2624
+    },
+    "stream40": {
+      "object": "d36c57f26eda6ea36e033e402f48a0072c487335ef56257cc3ceee49207320fc",
+      "asm": "395e71908ad445d536c35609c9b4b004abdef5842f137ded7909db906206fa54",
+      "bytes": 2624
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "tap_mix": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "pop_runs": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "merge_limits": {
+    "same_ir": false,
+    "guard40": {
+      "object": "b937056c9ed6e476fdb19fd4917ed99dbb30e7a02358b5a1d7e0e97393febc50",
+      "asm": "6588c8369588f30da5deda6489dfa89982474cee5a2e7f3e2c9de109b1b913a4",
+      "bytes": 4736
+    },
+    "stream40": {
+      "object": "71713876df1c0035b05366760662a045399a10ce9c57d444b340bea7e4a1c215",
+      "asm": "3d066d1ee8163ede8813ff894af4867ce7c764eaad0972df1ef65d54dfc1bf87",
+      "bytes": 5000
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "merge_tails": {
+    "same_ir": false,
+    "guard40": {
+      "object": "95ad1c6ddc9415bd5dd657f83f6d5d764cb388b0c1bba3f855e460aed3fc0cdb",
+      "asm": "50dd9f31d29d4347472a6c57c8496a7c9720e4c6e8ecbef8980426a8ae49fe71",
+      "bytes": 4320
+    },
+    "stream40": {
+      "object": "938aa3319e780e122aa3811976b3bc239cd2003c2667da216382b53fa31a3aba",
+      "asm": "93f0d7d304dfb2a36bd09e4ccfb4b220b967c0af85f6f91645bd395cea7fe234",
+      "bytes": 4088
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "merge_reverse": {
+    "same_ir": false,
+    "guard40": {
+      "object": "e1ac1e47122c18c1fcfca5c39466170a4e9b4ecfdd878344e60e426219965e1a",
+      "asm": "8bbe32fd0f0142a21f32adf6bcae8fbd2cfd1a53a2e4eee6a1ca1fb2764439e9",
+      "bytes": 4736
+    },
+    "stream40": {
+      "object": "254c398b919d2b7438f2e15bcbc5459c3158d172dbd2457f76ea12c1d12ebbda",
+      "asm": "108313efa14ad7c0df576c737e4f56186d896dd53ef0e58d055234b5800dedd2",
+      "bytes": 5000
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "merge_nested": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "cut_inner": {
+    "same_ir": false,
+    "guard40": {
+      "object": "f8ae672b1f0a3f2d5991288b0743c23608757bd374c65889c6d410d1a7426d67",
+      "asm": "c43659128a7ea7987c3a80d89f26ec7cb38e7e0cec17c367eccf372601a3d459",
+      "bytes": 2664
+    },
+    "stream40": {
+      "object": "ff7af53c0e35c3b42e21be806557c966f638ebbc57b3e5e4fe30bc6eb07ddd67",
+      "asm": "c869c11018d22adbd5a14f9afcda34e9e92a44ef1b88dd8463a2d802d6271d0a",
+      "bytes": 2640
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "cut_outer": {
+    "same_ir": false,
+    "guard40": {
+      "object": "31f1071e5a9cf01404ee93c3135d1db081d13f571a2a53254ac7ff1b54396d98",
+      "asm": "83e415b2390c3180e9c85bd0d153935b7e132eb3a0bb98eaa23b414c4ae1d3f6",
+      "bytes": 2680
+    },
+    "stream40": {
+      "object": "ff7af53c0e35c3b42e21be806557c966f638ebbc57b3e5e4fe30bc6eb07ddd67",
+      "asm": "c869c11018d22adbd5a14f9afcda34e9e92a44ef1b88dd8463a2d802d6271d0a",
+      "bytes": 2640
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "cut_order": {
+    "same_ir": false,
+    "guard40": {
+      "object": "e80d9e28d41576ae78724dfc1775668ebbae9944d31d58f51af5671c049c79c8",
+      "asm": "38a9059fd5636bb4a859677b57d41be9be79942c6457e955d598d05dc7eb73b4",
+      "bytes": 2648
+    },
+    "stream40": {
+      "object": "0d2eaab26d0358512e814304ae8f508c75b197c863ee3401fdd6c5b32362fe11",
+      "asm": "908e3bfd2888b0ffee45ada1b615aa2ff3e4f7b9c6864bbf3e4a0d5d1c88df23",
+      "bytes": 2608
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "rows_end": {
+    "same_ir": false,
+    "guard40": {
+      "object": "a7412f5a235942d55c785a3577ada163a6e480114d9ae14a7234a23930d4af92",
+      "asm": "98c77c211175b5395211942ee827a01401b9332180234b04018967818346d47f",
+      "bytes": 2728
+    },
+    "stream40": {
+      "object": "649d958561665ed27c4176e0477f4dc2895d5680ae8d6dde669ba65668a0f27f",
+      "asm": "f0454bb03936f41ac457fa5a787e0bfb5bb21cc92dd94bb4775fa50f3c9a8886",
+      "bytes": 2728
+    },
+    "same_object": false,
+    "same_asm": false
+  },
+  "rows_local": {
+    "same_ir": true,
+    "same_object": true
+  },
+  "rows_reverse": {
+    "same_ir": false,
+    "guard40": {
+      "object": "7be42f61129052e5107468811775b7a9b0a5fea47ecb29d88848dd6190c05b00",
+      "asm": "cdecf282ca9fefe7f0733a6591be2a059c61a0a7d0cb79e1f07c56565cb39c85",
+      "bytes": 2728
+    },
+    "stream40": {
+      "object": "649d958561665ed27c4176e0477f4dc2895d5680ae8d6dde669ba65668a0f27f",
+      "asm": "f0454bb03936f41ac457fa5a787e0bfb5bb21cc92dd94bb4775fa50f3c9a8886",
+      "bytes": 2728
+    },
+    "same_object": false,
+    "same_asm": false
+  }
+}
