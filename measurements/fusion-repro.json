@@ -1,0 +1,91 @@
+{
+  "prefix": {
+    "input": "16\n",
+    "expected": "51\n96\n",
+    "builds": {
+      "combined_default": {
+        "jar": "fb71d6e2d92f77050b80f9630435983bd6636f08f83acf2b9aabe5e426a24684",
+        "log": "[P6-OPT] lvl=2 skip=none\n",
+        "ir_sha256": "cdff9be4baa43fc6e6b19f9f3933382d9d9f781d21d280d5d7c6ad4956a86271",
+        "verified": true,
+        "correct": false,
+        "actual": "51\n27\n"
+      },
+      "fusion40_default": {
+        "jar": "47d37ddfe685380740a8a0553fe0a329b007be69d446995a4d6754ab21ab0f93",
+        "log": "[P6-OPT] lvl=2 skip=none\n",
+        "ir_sha256": "8080004af79750fbcf044efc1558134c3dc96df456a148235fee9e88538b7410",
+        "verified": true,
+        "correct": false,
+        "actual": "51\n27\n"
+      },
+      "fusion40_SPL_NO_VEC": {
+        "jar": "47d37ddfe685380740a8a0553fe0a329b007be69d446995a4d6754ab21ab0f93",
+        "log": "[P6-OPT] lvl=2 skip=none\n",
+        "ir_sha256": "2c2df9a69bd73b858e039988fb3e2e427059655a3d9f2f98d9c560083d426446",
+        "verified": true,
+        "correct": true,
+        "actual": "51\n96\n"
+      },
+      "stream40_default": {
+        "jar": "3e57e4f93f5841d638fa7a23dd21958780d68fc432ee04974719375173368048",
+        "log": "",
+        "ir_sha256": "d846da854ca10a8f53b04d3cd3f501c6550f902145a4201c323759f8f4ae4d7f",
+        "verified": true,
+        "correct": true,
+        "actual": "51\n96\n"
+      },
+      "fusionTest_default": {
+        "jar": "0696e6b5e3c90943d5e077503c10775d37c16df67f30f57c188bdf26e52220f0",
+        "log": "[P6-OPT] lvl=2 skip=none\n",
+        "ir_sha256": "0d5f15a5354f1297ce5712e28ba5b576badaf947b116879b604398a7533c0165",
+        "verified": true,
+        "correct": true,
+        "actual": "51\n96\n"
+      }
+    }
+  },
+  "order": {
+    "input": "16 2 3\n",
+    "expected": "6\n",
+    "builds": {
+      "combined_default": {
+        "jar": "fb71d6e2d92f77050b80f9630435983bd6636f08f83acf2b9aabe5e426a24684",
+        "log": "[P6-OPT] lvl=2 skip=none\n",
+        "ir_sha256": "735a497b7d8aea2917458253a31bb1e5de5d16be247066270c6547ef27652b9a",
+        "verified": false,
+        "error": "['opt-19', '-passes=verify', '-disable-output', '-'] exited 1: Instruction does not dominate all uses!\n  %v5 = add i32 %v1, %v2\n  %v4 = icmp sgt i32 %v5, 0\nopt-19: -: error: input module is broken!\n"
+      },
+      "fusion40_default": {
+        "jar": "47d37ddfe685380740a8a0553fe0a329b007be69d446995a4d6754ab21ab0f93",
+        "log": "[P6-OPT] lvl=2 skip=none\n",
+        "ir_sha256": "75f7bea39674cf3545cdd01672c86d4dd65c80867e34ff9c32fbc2e9ea2bea5d",
+        "verified": false,
+        "error": "['opt-19', '-passes=verify', '-disable-output', '-'] exited 1: Instruction does not dominate all uses!\n  %v5 = add i32 %v1, %v2\n  %v4 = icmp sgt i32 %v5, 0\nopt-19: -: error: input module is broken!\n"
+      },
+      "fusion40_SPL_NO_VEC": {
+        "jar": "47d37ddfe685380740a8a0553fe0a329b007be69d446995a4d6754ab21ab0f93",
+        "log": "[P6-OPT] lvl=2 skip=none\n",
+        "ir_sha256": "c2b04f6e401886e9330da169363452273885f2f0170b61e74791a1b40264e63c",
+        "verified": false,
+        "error": "['opt-19', '-passes=verify', '-disable-output', '-'] exited 1: Instruction does not dominate all uses!\n  %v5 = add i32 %v1, %v2\n  %v4 = icmp sgt i32 %v5, 0\nopt-19: -: error: input module is broken!\n"
+      },
+      "stream40_default": {
+        "jar": "3e57e4f93f5841d638fa7a23dd21958780d68fc432ee04974719375173368048",
+        "log": "",
+        "ir_sha256": "a5a092c151026359ec3443beb0acd9e14e4a2197e6face04246f18b52734dedb",
+        "verified": true,
+        "correct": true,
+        "actual": "6\n"
+      },
+      "fusionTest_default": {
+        "jar": "0696e6b5e3c90943d5e077503c10775d37c16df67f30f57c188bdf26e52220f0",
+        "log": "[P6-OPT] lvl=2 safe skip=none\n",
+        "ir_sha256": "f68b5568a02893f8c1ad32b559a9883e6ab53c21230c2fdaa200a259ea94f354",
+        "verified": true,
+        "correct": true,
+        "actual": "6\n"
+      }
+    }
+  }
+}

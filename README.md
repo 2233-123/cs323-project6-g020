@@ -4,6 +4,8 @@
 
 **最新进展**　先读 [Stream40 实测与答辩](stream40/实测与答辩.md)。这版专门处理变长分段、双路归并和不规则行访问，保留了此前未变化的 29 题和 B04 的三个近似程序作为固定对照。[逐题表](stream40/comparison.csv)、[输入分布实验](stream40/distributions.csv)与[分档情景](stream40/scenarios.csv)均可复算。20:35 的线上成绩暂估 30/50，40+ 有待验证。
 
+[队友 Fusion40 分支复核](evaluation/fusion_review/README.md)包含同轮四版计时、两个复现程序和一个独立的试验补丁。原包与补丁版分开验证，未修改队友分支。
+
 ## 从哪里开始
 
 | 版本 | 用途 | 资料 |

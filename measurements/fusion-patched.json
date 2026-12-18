@@ -1,0 +1,6768 @@
+{
+  "core": 3,
+  "rounds": 0,
+  "clang": "Debian clang version 19.1.7 (3+b1)",
+  "jars": {
+    "fusionTest": "0696e6b5e3c90943d5e077503c10775d37c16df67f30f57c188bdf26e52220f0"
+  },
+  "cases": {
+    "cross_zero": {
+      "group": "correctness",
+      "source_sha256": "85408233003e8c234e261edbb4045f0b4f781c7fef34115670dfad3cd7285ac9",
+      "inputs": [
+        "0 18\n",
+        "1 -7\n",
+        "2 12\n",
+        "3 0\n",
+        "5 0\n",
+        "7 13\n",
+        "8 -13\n",
+        "9 -1\n",
+        "16 6\n",
+        "117 11\n"
+      ],
+      "answers": [
+        "18\n0\n",
+        "0\n-7\n",
+        "5\n-2\n",
+        "10\n-2\n",
+        "-3\n11\n",
+        "4\n4\n",
+        "2\n-7\n",
+        "4\n-6\n",
+        "-11\n7\n",
+        "-1\n1\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "8382bd975800265414f15fa5792c9883e330a503f193e160a0cdfba9ba302ab5",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "global_calls": {
+      "group": "correctness",
+      "source_sha256": "f11ae70bfe149ce9926f5619f319d37249386ad07569cb0f380bf1486b693c98",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "2\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "16\n",
+        "17\n",
+        "65\n"
+      ],
+      "answers": [
+        "0\n",
+        "129271\n",
+        "206550\n",
+        "326965\n",
+        "515349\n",
+        "794412\n",
+        "1169718\n",
+        "1705778\n",
+        "1821471\n",
+        "6496212\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "23d51c8f8ded99debe4a48182589df5ab7c547188fe9025dcb1241c487e58b97",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "inline_phi": {
+      "group": "correctness",
+      "source_sha256": "15bf5db77042d23c37e1d53e83c77d7961568f8eaad8fbdc49991c2cf5f88711",
+      "inputs": [
+        "0 0\n",
+        "0 1\n",
+        "1 0\n",
+        "1 1\n",
+        "2 -2\n",
+        "-1 1\n",
+        "17 0\n",
+        "7 3\n",
+        "-3 7\n",
+        "32 1\n"
+      ],
+      "answers": [
+        "0\n",
+        "2\n",
+        "0\n",
+        "3\n",
+        "0\n",
+        "2\n",
+        "0\n",
+        "1\n",
+        "2\n",
+        "3\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "3c1e9a50388f37e82ded9558d81070a704d555ab910fe68450bef3719b8b0d48",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "alias": {
+      "group": "correctness",
+      "source_sha256": "babeeaa5ec83ae5235bbaa8299c1ab8668093506ee27781857b892252bf13fa2",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "2\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "16\n",
+        "17\n",
+        "65\n"
+      ],
+      "answers": [
+        "1\n0\n",
+        "3\n4\n",
+        "6\n9\n",
+        "10\n15\n",
+        "15\n22\n",
+        "36\n49\n",
+        "78\n99\n",
+        "153\n184\n",
+        "171\n204\n",
+        "2211\n2340\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b8dd19d018532fae01dfff7abb45c60554b968bc3e2480f409a80c5cc9312b2b",
+          "errors": [],
+          "vector_lines": 15
+        }
+      },
+      "shared": {}
+    },
+    "struct_value": {
+      "group": "correctness",
+      "source_sha256": "59e48f4079a3479ee86ccfdc8a921e6cdff23f61602a990761d08696c788a77c",
+      "inputs": [
+        "0 0\n",
+        "1 0\n",
+        "0 1\n",
+        "-1 1\n",
+        "1 -1\n",
+        "5 11\n",
+        "11 5\n",
+        "-7 -7\n",
+        "257 19\n",
+        "-413 77\n"
+      ],
+      "answers": [
+        "0\n0\n0\n0\n",
+        "1\n0\n-1\n1\n",
+        "0\n1\n1\n1\n",
+        "-1\n1\n2\n0\n",
+        "1\n-1\n-2\n0\n",
+        "5\n11\n6\n16\n",
+        "11\n5\n-6\n16\n",
+        "-7\n-7\n0\n-14\n",
+        "257\n19\n-238\n276\n",
+        "-413\n77\n490\n-336\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e3c1910684ad8397936f20459bce80c8c28b165dc4d51934346cba2e69e8582f",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "scaled_offset": {
+      "group": "correctness",
+      "source_sha256": "42ba24e5b1e992deac1a426ac5eada52895425f4b146e9553633c4724ced4bdb",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 9\n",
+        "4 3\n",
+        "7 11\n",
+        "11 2\n",
+        "12 5\n",
+        "13 5\n",
+        "15 4\n",
+        "25 6\n"
+      ],
+      "answers": [
+        "0\n",
+        "13\n",
+        "1526\n",
+        "764\n",
+        "11599\n",
+        "5511\n",
+        "12244\n",
+        "14625\n",
+        "17435\n",
+        "77025\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "ee2dd26a1b462bf438d9bbd8d633fdd59c02c6ddbfafaa664602cba6077bf0d3",
+          "errors": [],
+          "vector_lines": 25
+        }
+      },
+      "shared": {}
+    },
+    "paired_index": {
+      "group": "correctness",
+      "source_sha256": "d0e5d440cd22a15e54cbaa0de3fe5fc4398fff9cf153d3b60ae1dec5e3131598",
+      "inputs": [
+        "0 4\n",
+        "1 1\n",
+        "3 2\n",
+        "5 3\n",
+        "7 23\n",
+        "8 16\n",
+        "12 13\n",
+        "16 5\n",
+        "17 9\n",
+        "30 33\n"
+      ],
+      "answers": [
+        "0\n",
+        "13\n",
+        "78\n",
+        "195\n",
+        "2093\n",
+        "1664\n",
+        "2028\n",
+        "1040\n",
+        "1989\n",
+        "12870\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "95071aa0b17e7138b514ce466a3504cdc2e5150f348b2e84084076d23c632de8",
+          "errors": [],
+          "vector_lines": 45
+        }
+      },
+      "shared": {}
+    },
+    "pow_sign": {
+      "group": "correctness",
+      "source_sha256": "9c023a039f35c26409159d79ccd963fc1b3cb41589944f471d0b9dc3a9d4e029",
+      "inputs": [
+        "0 0\n",
+        "0 5\n",
+        "1 -2\n",
+        "-1 7\n",
+        "-2 0\n",
+        "-2 3\n",
+        "-2 4\n",
+        "3 6\n",
+        "7 5\n",
+        "12 4\n"
+      ],
+      "answers": [
+        "1\n1\n0\n0\n1\n256\n",
+        "0\n1\n0\n0\n1\n256\n",
+        "0\n1\n1\n1\n16\n256\n",
+        "-1\n1\n-1\n-1\n0\n256\n",
+        "1\n1\n-2\n-8\n1\n256\n",
+        "-8\n1\n-2\n-8\n1\n256\n",
+        "16\n1\n-2\n-8\n1\n256\n",
+        "729\n1\n3\n27\n256\n256\n",
+        "16807\n1\n7\n343\n4096\n256\n",
+        "20736\n1\n12\n1728\n28561\n256\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "25f9a590993b0b7d571b998a73e5ac4c34a075ed578a646608a5d1ab07802dc1",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "guarded_reads": {
+      "group": "correctness",
+      "source_sha256": "9aa2cd4aa79a92c4c4467981c7324ac55d3437389c98695637862964a9b24456",
+      "inputs": [
+        "0 1 2 3\n",
+        "1 2 3 5\n",
+        "-1 1 9 7\n",
+        "2 1 11 17\n",
+        "3 0 7 8\n",
+        "4 2 4 5\n",
+        "5 1 8 6\n",
+        "6 0 9 1\n",
+        "7 1 4 8\n",
+        "8 2 9 0\n"
+      ],
+      "answers": [
+        "1\n3\n",
+        "1\n2\n5\n",
+        "2\n1\n",
+        "1\n17\n",
+        "1\n8\n",
+        "2\n2\n",
+        "2\n1\n",
+        "2\n0\n",
+        "2\n1\n",
+        "2\n2\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b470c5642b7c99156b2a984bc8384fd26be2e835988d624a944004e64f014f9b",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "div_tail": {
+      "group": "correctness",
+      "source_sha256": "16f44751773693e86e562c87fbc45e482e14b1e2344cb708903a21d30fedaea3",
+      "inputs": [
+        "0 0\n",
+        "1 -1\n",
+        "2 -1025\n",
+        "3 1023\n",
+        "4 -33\n",
+        "7 31\n",
+        "9 -257\n",
+        "12 -4095\n",
+        "17 8129\n",
+        "33 -20001\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "-2\n1\n",
+        "-40\n2\n",
+        "74\n3\n",
+        "-59\n4\n",
+        "63\n7\n",
+        "-169\n9\n",
+        "-1049\n12\n",
+        "2661\n17\n",
+        "-12183\n33\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "93f85a0cc35fd5b3f4939ce45763d82b75ecb509cd8d3d9d4d0b382a9562616d",
+          "errors": [],
+          "vector_lines": 28
+        }
+      },
+      "shared": {}
+    },
+    "correlation": {
+      "group": "original",
+      "source_sha256": "fc2fdb566680519299e0eed7664c07f89320106d2c6f4249d5982077b9cad1a3",
+      "inputs": [
+        "0 1\n",
+        "1 0\n",
+        "2 17\n",
+        "3 37\n",
+        "4 11\n",
+        "7 8\n",
+        "16 65\n",
+        "65 3\n",
+        "1023 1\n",
+        "8191 73\n"
+      ],
+      "answers": [
+        "-1\n-2147483647\n",
+        "0\n-8470\n",
+        "1\n9471\n",
+        "0\n6337\n",
+        "1\n12156\n",
+        "2\n20094\n",
+        "1\n13807\n",
+        "0\n78835\n",
+        "201\n455263\n",
+        "360\n1395253\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "67a2f88ee2c427f715f2e99cb8a39f7ec13f10bd1119b051643a8cbe317f6a1e",
+          "errors": [],
+          "vector_lines": 31
+        }
+      },
+      "shared": {}
+    },
+    "edit_distance": {
+      "group": "original",
+      "source_sha256": "a60cf82e032c7fd3e2c5a5dbfd231c554f8c5c15188e72eac78d4895ad9cd343",
+      "inputs": [
+        "0 0 1\n",
+        "0 13 2\n",
+        "3 0 1\n",
+        "1 1 0\n",
+        "2 3 7\n",
+        "15 16 2\n",
+        "16 17 5\n",
+        "101 37 13\n",
+        "7 6144 10\n",
+        "5101 4093 57\n"
+      ],
+      "answers": [
+        "0\n",
+        "13\n",
+        "3\n",
+        "1\n",
+        "2\n",
+        "13\n",
+        "13\n",
+        "71\n",
+        "6137\n",
+        "3174\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f14bb5ab0fcae4ada4976a6a269f13316c2ec186ad1acb7ee968d989237e2050",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "walk": {
+      "group": "original",
+      "source_sha256": "52b81ca77537df113018a37067418a2673abed3d13abd2bf1a1d3fab87198008",
+      "inputs": [
+        "1 0 0\n",
+        "1 3 1\n",
+        "2 2 1\n",
+        "3 7 7\n",
+        "7 5 0\n",
+        "17 60 11\n",
+        "63 127 2\n",
+        "1024 50 13\n",
+        "65537 4000 101\n",
+        "1048576 9000000 39\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n1\n",
+        "2\n2\n",
+        "5\n2\n",
+        "1\n29\n",
+        "5\n63\n",
+        "959\n19\n",
+        "38471\n2027\n",
+        "65920\n4499785\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6b81017e0d308311205950b9b2e562590e63835abca1dcc2a7125167c842a026",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "merge_sort": {
+      "group": "original",
+      "source_sha256": "ed8988d0002b64cdf2c3be357f90e91eeeb8676c27b114d39f9725608503dc0e",
+      "inputs": [
+        "0 1\n",
+        "1 7\n",
+        "2 0\n",
+        "3 9\n",
+        "7 1\n",
+        "8 65\n",
+        "15 11\n",
+        "32 2\n",
+        "1025 99\n",
+        "524287 19\n"
+      ],
+      "answers": [
+        "0\n",
+        "7310\n",
+        "16891\n",
+        "853751\n",
+        "79314\n",
+        "994881\n",
+        "201015\n",
+        "403941\n",
+        "847741\n",
+        "260977\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "feda5de8cc0383a70f1904146f6d2b4535a475e0a6b1cb30994871fc0f882210",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "escape": {
+      "group": "original",
+      "source_sha256": "809202407ce51662168b88682914cb517611b623ffb9737a47cb1521e88c5017",
+      "inputs": [
+        "1 1 1\n",
+        "2 3 0\n",
+        "3 2 2\n",
+        "5 5 8\n",
+        "7 4 5\n",
+        "13 11 3\n",
+        "16 15 32\n",
+        "33 22 63\n",
+        "100 50 20\n",
+        "1200 830 72\n"
+      ],
+      "answers": [
+        "1\n1\n",
+        "6\n0\n",
+        "5\n11\n",
+        "8\n111\n",
+        "12\n100\n",
+        "112\n384\n",
+        "53\n2488\n",
+        "158\n12664\n",
+        "1183\n39342\n",
+        "209142\n19003451\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f57e9f325f4116b2a5f80f634f4f23d93b633ad2e7bcfb088f1c28de9ef23be7",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "fold_map": {
+      "group": "challenge",
+      "source_sha256": "f27b977756ba5b3d3d4100af1aeaa0739204ae01c0768ef85bb953867c530f0c",
+      "inputs": [
+        "0 1 1\n",
+        "1 0 3\n",
+        "3 4 7\n",
+        "4 5 19\n",
+        "7 3 5\n",
+        "11 2 42\n",
+        "12 8 11\n",
+        "13 8 11\n",
+        "128 12 8\n",
+        "32767 900 73\n"
+      ],
+      "answers": [
+        "0\n",
+        "556\n",
+        "955302\n",
+        "674720\n",
+        "774152\n",
+        "175658\n",
+        "210857\n",
+        "455386\n",
+        "46664\n",
+        "648099\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6b0402cb6c6bf1f97a2fc635e06fc62a61ce4c1684350d8ea2174ead255a4fc3",
+          "errors": [],
+          "vector_lines": 35
+        }
+      },
+      "shared": {}
+    },
+    "differences": {
+      "group": "challenge",
+      "source_sha256": "b7d2f969e77055f4040ec504b78597a2c1484faf52a3a37a5954b523a8ad4acb",
+      "inputs": [
+        "1 0\n",
+        "2 11\n",
+        "3 7\n",
+        "4 127\n",
+        "5 31\n",
+        "12 20\n",
+        "13 8\n",
+        "17 1\n",
+        "256 77\n",
+        "8191 9\n"
+      ],
+      "answers": [
+        "37\n0\n",
+        "6037\n6037\n",
+        "7379\n18085\n",
+        "13570\n55322\n",
+        "22145\n113857\n",
+        "1226\n84465\n",
+        "17\n57465\n",
+        "353\n182565\n",
+        "0\n119863\n",
+        "1\n211876\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "fbddd407d2deb6dd8eb15fc564f6b5012434eafb99c67c6b93c1ffb2c161e112",
+          "errors": [],
+          "vector_lines": 45
+        }
+      },
+      "shared": {}
+    },
+    "short_windows": {
+      "group": "challenge",
+      "source_sha256": "53924edc8a5362dbfcdad1fadecfc7a17148dae83bcab5092b69ac08b597c103",
+      "inputs": [
+        "0 0 0\n",
+        "1 1 5\n",
+        "2 2 4\n",
+        "7 3 3\n",
+        "8 4 2\n",
+        "11 5 1\n",
+        "12 8 99\n",
+        "13 9 13\n",
+        "2048 250 47\n",
+        "65536 110 37\n"
+      ],
+      "answers": [
+        "0\n",
+        "83\n",
+        "555\n",
+        "5283\n",
+        "3186\n",
+        "5321\n",
+        "12289\n",
+        "16564\n",
+        "714648\n",
+        "202604\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "07cf5bb153d4bb87466b9aa257a2bafbfafde6e6854c0d8e680830d3b6358559",
+          "errors": [],
+          "vector_lines": 31
+        }
+      },
+      "shared": {}
+    },
+    "heap_sort": {
+      "group": "challenge",
+      "source_sha256": "5b573506aaf586472ffc24d735cfb7cfa4d4a1404012d099f15a5f79f1490bbe",
+      "inputs": [
+        "0 1 7\n",
+        "1 3 1\n",
+        "2 1 5\n",
+        "3 9 2\n",
+        "8 3 7\n",
+        "17 42 11\n",
+        "126 13 17\n",
+        "127 7 257\n",
+        "4097 2 1024\n",
+        "524287 19 1000003\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "175\n",
+        "0\n",
+        "25033\n",
+        "684294\n",
+        "769369\n",
+        "54131\n",
+        "489201\n",
+        "69215\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a9d460dcef6a09a80a9d37a4fa24d34958f8d0eb3622df12e0552560e6cb76b8",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "coin_change": {
+      "group": "challenge",
+      "source_sha256": "aee6d200455e8b95f71a5e95c4aed918020d47993c4cca6d10485a3eb94bfede",
+      "inputs": [
+        "0 0 1\n",
+        "0 1 7\n",
+        "1 1 3\n",
+        "3 2 13\n",
+        "7 4 31\n",
+        "13 7 5\n",
+        "32 17 1\n",
+        "127 43 2\n",
+        "1023 120 11\n",
+        "65535 650 41\n"
+      ],
+      "answers": [
+        "1\n1\n",
+        "1\n1\n",
+        "0\n1\n",
+        "1\n0\n",
+        "4\n1\n",
+        "2\n1\n",
+        "240\n24\n",
+        "31517\n337\n",
+        "299181\n151609\n",
+        "773162\n422185\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "72fd5dea583eb24b88f1e98a736780143aab5bc94739d98b91b85c0490e1b662",
+          "errors": [],
+          "vector_lines": 39
+        }
+      },
+      "shared": {}
+    },
+    "matmul_ijk": {
+      "group": "macro",
+      "source_sha256": "14d35ed3f77f0d99eb01c2d61da57fcb500844d60c85a5cea618a5bb50d7c6c4",
+      "inputs": [
+        "0 0 1\n",
+        "1 1 1\n",
+        "2 1 3\n",
+        "3 2 19\n",
+        "4 3 50\n",
+        "7 7 41\n",
+        "16 5 31\n",
+        "31 2 13\n",
+        "64 1 42\n",
+        "127 35 23\n"
+      ],
+      "answers": [
+        "0\n",
+        "-161\n",
+        "206016\n",
+        "861028\n",
+        "154233\n",
+        "510623\n",
+        "547764\n",
+        "422954\n",
+        "249886\n",
+        "252516\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b850c8f4dd023a1d2d659aa07cd35f6d632b5cb73e45e0381a1d45af9baf3502",
+          "errors": [],
+          "vector_lines": 36
+        }
+      },
+      "shared": {}
+    },
+    "matmul_ikj": {
+      "group": "macro",
+      "source_sha256": "9ed3071c6a81985f1c7484a6f1ad4b33997d756ce4bc4ec73ee39765766420ea",
+      "inputs": [
+        "0 0 1\n",
+        "1 1 1\n",
+        "2 1 3\n",
+        "3 2 19\n",
+        "4 3 50\n",
+        "7 7 41\n",
+        "16 5 31\n",
+        "31 2 13\n",
+        "64 1 42\n",
+        "127 35 23\n"
+      ],
+      "answers": [
+        "0\n",
+        "-161\n",
+        "206016\n",
+        "861028\n",
+        "154233\n",
+        "510623\n",
+        "547764\n",
+        "422954\n",
+        "249886\n",
+        "252516\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "276f6752b6f70572b2ee8ec957db4358e0ef9fa1b56ea813fbbfdf5651909503",
+          "errors": [],
+          "vector_lines": 36
+        }
+      },
+      "shared": {}
+    },
+    "blur": {
+      "group": "macro",
+      "source_sha256": "bb1a855f242e31b55574a7b332270bc12f95aba6d8bc74a5f2dd3ed9d6d832ad",
+      "inputs": [
+        "1 0\n",
+        "2 3\n",
+        "3 1\n",
+        "5 7\n",
+        "8 2\n",
+        "15 5\n",
+        "16 5\n",
+        "17 5\n",
+        "99 2\n",
+        "255 305\n"
+      ],
+      "answers": [
+        "-1267\n-1267\n",
+        "-1744\n-809\n",
+        "-7748\n-786\n",
+        "-5674\n-199\n",
+        "-18629\n97\n",
+        "-17232\n323\n",
+        "8472\n-163\n",
+        "-4287\n493\n",
+        "22154\n801\n",
+        "373802\n0\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b824db603abec1897deb600fc2fa755e1e61cac28557735d0fba4a041a3b9ea0",
+          "errors": [],
+          "vector_lines": 55
+        }
+      },
+      "shared": {}
+    },
+    "quicksort": {
+      "group": "macro",
+      "source_sha256": "4c0ae21a1e383073def3eee66e59c968c6e9f9d8a64c6713b6029b02a03ef17a",
+      "inputs": [
+        "0 1\n",
+        "1 4\n",
+        "2 1\n",
+        "3 9\n",
+        "8 2\n",
+        "17 3\n",
+        "31 97\n",
+        "256 8\n",
+        "1025 17\n",
+        "786431 1000003\n"
+      ],
+      "answers": [
+        "0\n",
+        "2\n",
+        "0\n",
+        "7661\n",
+        "500192\n",
+        "161530\n",
+        "899920\n",
+        "675603\n",
+        "204484\n",
+        "47238\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "1100747c05f31c266a7aa6a3311c38ba39fbcd80ec9c897f990ee4fb5f96e53e",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "knapsack": {
+      "group": "macro",
+      "source_sha256": "6456af0c6d926275d010d497a5f5032f446f45826029573cf478fb14fd65157d",
+      "inputs": [
+        "0 0 1\n",
+        "0 2 7\n",
+        "1 3 0\n",
+        "9 1 3\n",
+        "17 5 23\n",
+        "32 10 17\n",
+        "64 16 5\n",
+        "101 40 43\n",
+        "2048 77 21\n",
+        "65535 750 19\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "520\n403\n",
+        "1879\n1237\n",
+        "15956\n11727\n",
+        "248780\n180912\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "c5bffb2d733c848968aac9e7d7e88ebe0f34f07b00ad4185b3954ed1785237d6",
+          "errors": [],
+          "vector_lines": 17
+        }
+      },
+      "shared": {}
+    },
+    "sieve": {
+      "group": "macro",
+      "source_sha256": "59fce1c479023e89367c2cff813dfaa5c7ec721dbfad97c83da3bf138cce5108",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "2\n",
+        "3\n",
+        "4\n",
+        "17\n",
+        "49\n",
+        "97\n",
+        "8191\n",
+        "4000000\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "1\n8\n",
+        "2\n35\n",
+        "2\n35\n",
+        "7\n467\n",
+        "15\n978\n",
+        "25\n1851\n",
+        "1028\n75582\n",
+        "283146\n20821617\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4d8c0065c4c907a253207a3769b6b3092de4d06b08ea55f0037e85ee71deaa8a",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "floyd": {
+      "group": "macro",
+      "source_sha256": "6270eec0bc7899a7b959d9795286418d18b3e6947c0aa1dc8cd05811a266be6b",
+      "inputs": [
+        "1 1\n",
+        "2 2\n",
+        "3 1\n",
+        "5 17\n",
+        "9 8\n",
+        "16 23\n",
+        "17 99\n",
+        "31 7\n",
+        "64 31\n",
+        "320 13\n"
+      ],
+      "answers": [
+        "0\n",
+        "188955\n",
+        "571342\n",
+        "321532\n",
+        "602506\n",
+        "751334\n",
+        "508347\n",
+        "907525\n",
+        "158238\n",
+        "898389\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "35636781123f88b05fdca843a9cc34573160d52f7e6de7482788184ada24c6e6",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "particles": {
+      "group": "macro",
+      "source_sha256": "7ff5c65c71fdeae5b7c1dbe9397b95a94301efc6a72591084e12a369528d311c",
+      "inputs": [
+        "0 1\n",
+        "1 0\n",
+        "1 1\n",
+        "2 200\n",
+        "7 8\n",
+        "15 19\n",
+        "16 20\n",
+        "17 50\n",
+        "511 15\n",
+        "16383 960\n"
+      ],
+      "answers": [
+        "0\n",
+        "-12\n",
+        "-58\n",
+        "22145\n",
+        "13740\n",
+        "70477\n",
+        "77794\n",
+        "137529\n",
+        "4154295\n",
+        "134220633\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a450bbe546f5de7744a018f23d1cb4d9e76ea4a7575046ab6a2331141d6fac16",
+          "errors": [],
+          "vector_lines": 42
+        }
+      },
+      "shared": {}
+    },
+    "fir": {
+      "group": "macro",
+      "source_sha256": "16a65b76597e39d52981f92f8e49640a61aad27c836f487c54c30491d5b7663a",
+      "inputs": [
+        "4 0\n",
+        "5 1\n",
+        "6 2\n",
+        "8 3\n",
+        "11 4\n",
+        "15 3\n",
+        "16 8\n",
+        "17 9\n",
+        "1027 13\n",
+        "32767 420\n"
+      ],
+      "answers": [
+        "-3442\n",
+        "-4448\n",
+        "-4740\n",
+        "-1624\n",
+        "17972\n",
+        "-5703\n",
+        "-13102\n",
+        "-11327\n",
+        "-9347\n",
+        "-106030\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "bc8ce6e647f35246c114a5a516be315505a61595c8738aa31c7db8ee5c0c7c6d",
+          "errors": [],
+          "vector_lines": 44
+        }
+      },
+      "shared": {}
+    },
+    "lcg_mix": {
+      "group": "macro",
+      "source_sha256": "08b2dce82fec9c693efddd663a6ccaa24d80b4855e0b2c222be821caf732e9a2",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 -1\n",
+        "5 -7\n",
+        "7 23\n",
+        "16 -53\n",
+        "17 13\n",
+        "97 71\n",
+        "4096 -99\n",
+        "26000000 513\n"
+      ],
+      "answers": [
+        "0\n0\n0\n",
+        "421\n73\n15\n",
+        "-177507\n-8424\n-9379\n",
+        "-609673\n-4347\n-10734\n",
+        "233971\n51184\n3310\n",
+        "-60125\n-29191\n-16641\n",
+        "430824\n9742\n18495\n",
+        "904146\n-15371\n59242\n",
+        "-795672\n-5518\n-93475\n",
+        "-250080\n-6340\n-27564\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6d9089f40722f5c2d2af486847798191286d5592ba81c1595748cb898bcd7aa5",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "fsm": {
+      "group": "macro",
+      "source_sha256": "6d808745ea367a40301491c9ad1786e743ed937d3113fac79c7f9fdcebb80bd6",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 13\n",
+        "3 4\n",
+        "5 11\n",
+        "7 13\n",
+        "13 2\n",
+        "17 99\n",
+        "8193 117\n",
+        "10500000 65\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "1\n0\n",
+        "4\n0\n",
+        "2\n0\n",
+        "10\n14\n",
+        "4\n3\n",
+        "9\n22\n",
+        "5\n40\n",
+        "0\n9488\n",
+        "4\n12226653\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e1bbf46eb5769e43243ebe9edd4f9411d0adef2d22739a722b074afee95aeb6e",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "bfs": {
+      "group": "macro",
+      "source_sha256": "08018a1333dc9a3e5f5c0e3e88dc5567ffdab78bec85d47873d7403d88faf806",
+      "inputs": [
+        "1 1\n",
+        "2 3\n",
+        "4 2\n",
+        "7 5\n",
+        "15 7\n",
+        "16 3\n",
+        "17 13\n",
+        "127 3\n",
+        "1013 15\n",
+        "65521 90\n"
+      ],
+      "answers": [
+        "0\n",
+        "3\n",
+        "11\n",
+        "52\n",
+        "238\n",
+        "110\n",
+        "508\n",
+        "1624\n",
+        "92068\n",
+        "124457\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "1096a726987f93cc02d8c1adaf8b3d8e92e7657721fde1b28f3ed82772656aee",
+          "errors": [],
+          "vector_lines": 9
+        }
+      },
+      "shared": {}
+    },
+    "matrix_chain": {
+      "group": "macro",
+      "source_sha256": "a61c86853a976788afeac276aa3c6d00247737a1bac301b92b624f397965005b",
+      "inputs": [
+        "1 3\n",
+        "2 4\n",
+        "3 21\n",
+        "5 7\n",
+        "7 6\n",
+        "16 3\n",
+        "17 13\n",
+        "31 29\n",
+        "67 8\n",
+        "511 37\n"
+      ],
+      "answers": [
+        "0\n",
+        "8470\n",
+        "2576\n",
+        "112838\n",
+        "18846\n",
+        "31240\n",
+        "10778\n",
+        "19386\n",
+        "33165\n",
+        "309138\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4bb16381a8583dd7e36f2f1c75c7647798bcb6bcbe1c4ce53e20bff97a6220ce",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "components": {
+      "group": "macro",
+      "source_sha256": "fd87939d2414d3a3548d6929b25b2fb4369bbbd3b168127a9032bb49af202ec0",
+      "inputs": [
+        "1 0\n",
+        "2 1\n",
+        "3 2\n",
+        "5 11\n",
+        "15 43\n",
+        "16 0\n",
+        "17 16\n",
+        "127 55\n",
+        "1000 8192\n",
+        "524287 8500000\n"
+      ],
+      "answers": [
+        "1\n0\n",
+        "1\n0\n",
+        "2\n1\n",
+        "1\n29\n",
+        "1\n395\n",
+        "16\n0\n",
+        "4\n38\n",
+        "73\n1\n",
+        "1\n78391\n",
+        "1\n902532\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6a9a8eddf2a303f8c961b3e8a768dc6efda3dcc14a98f0fc0b0eb021ea76b991",
+          "errors": [],
+          "vector_lines": 12
+        }
+      },
+      "shared": {}
+    },
+    "kmp": {
+      "group": "macro",
+      "source_sha256": "1ec0d078d2da8323cb4677fea456b3e18c5a113780134f5d8e1f23645f14d127",
+      "inputs": [
+        "0 1 2\n",
+        "1 1 3\n",
+        "3 4 2\n",
+        "7 3 1\n",
+        "15 5 2\n",
+        "17 9 3\n",
+        "257 17 2\n",
+        "4096 127 3\n",
+        "8192 256 5\n",
+        "20000000 13 2\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "1\n0\n",
+        "0\n1\n",
+        "5\n2\n",
+        "0\n1\n",
+        "0\n1\n",
+        "0\n2\n",
+        "0\n1\n",
+        "0\n0\n",
+        "1999\n1\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6f8ed934f3f82dbca598e2b8adbcff444c6836836340f022e3e0d2b705534771",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "m0_control": {
+      "group": "micro",
+      "source_sha256": "2d7e3d5f2327a52087e3ce32d722eb1ab4d66cacd36be284ccd4f791269fc083",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "12\n",
+        "17\n",
+        "257\n",
+        "39999\n"
+      ],
+      "answers": [
+        "0\n",
+        "-472\n",
+        "490\n",
+        "895\n",
+        "1706\n",
+        "1951\n",
+        "1801\n",
+        "530\n",
+        "4009\n",
+        "-117777\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "fad1bfe25345e48236cdb1d33bd9c5f015716e975bbe9ed35ca4f89260413b2a",
+          "errors": [],
+          "vector_lines": 15
+        }
+      },
+      "shared": {}
+    },
+    "m1_clamp": {
+      "group": "micro",
+      "source_sha256": "7efe2fd973c1caa3f6ae1e4682a1e3eae124bc1cb97af2c49ef33dfa7db3b271",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "12\n",
+        "17\n",
+        "257\n",
+        "39999\n"
+      ],
+      "answers": [
+        "0\n",
+        "473\n",
+        "1433\n",
+        "1837\n",
+        "4103\n",
+        "5152\n",
+        "5303\n",
+        "7051\n",
+        "128880\n",
+        "982257\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "dda5e3f01a4545de80346e5e7b8ba62eb8c11fc812eebe303b4b889f4b8bb334",
+          "errors": [],
+          "vector_lines": 25
+        }
+      },
+      "shared": {}
+    },
+    "m2_maxred": {
+      "group": "micro",
+      "source_sha256": "86037036c26e631220fa00906b3378325658a4dbda9d5e19547fc27dd2b0afae",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "12\n",
+        "17\n",
+        "257\n",
+        "39999\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "592896\n",
+        "592896\n",
+        "22973\n",
+        "22973\n",
+        "22973\n",
+        "22973\n",
+        "22973\n",
+        "23997\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "ddf238f76275674a4d6dfff35459cd9d2ae297ac1aa6e383306652dad3df3212",
+          "errors": [],
+          "vector_lines": 29
+        }
+      },
+      "shared": {}
+    },
+    "m3_shift": {
+      "group": "micro",
+      "source_sha256": "570698459ea9b278f571750c05e12f9dcedf9030389ef6d1497ea1614a7c81cd",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "12\n",
+        "17\n",
+        "257\n",
+        "39999\n"
+      ],
+      "answers": [
+        "0\n",
+        "-466\n",
+        "1454\n",
+        "2262\n",
+        "3878\n",
+        "4360\n",
+        "4058\n",
+        "1506\n",
+        "7984\n",
+        "-315072\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "9f9ee2cbde98775dcddbd7ec48cea668ebb4c023b7655edd6eb71f7cd60ef02b",
+          "errors": [],
+          "vector_lines": 20
+        }
+      },
+      "shared": {}
+    },
+    "m4_stride": {
+      "group": "micro",
+      "source_sha256": "ab45d42b224a9d313d7849d98ec8860538ac3307c13761e7f42efae92f3ff9cf",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "12\n",
+        "17\n",
+        "257\n",
+        "39999\n"
+      ],
+      "answers": [
+        "0\n",
+        "-473\n",
+        "-821\n",
+        "178\n",
+        "-528\n",
+        "-1998\n",
+        "-2308\n",
+        "-113\n",
+        "-3200\n",
+        "54053\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "45348c8afb45393423a9a83df3286a1fa59fbfe81de5b586d462381b5e98a0cb",
+          "errors": [],
+          "vector_lines": 20
+        }
+      },
+      "shared": {}
+    },
+    "m5_condadd": {
+      "group": "micro",
+      "source_sha256": "cb5960e0e14b697987b9a13a8678acec9a37b689c1cd516f30c4d3740655b8d6",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "12\n",
+        "17\n",
+        "257\n",
+        "39999\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "983040\n",
+        "396733\n",
+        "970618\n",
+        "631095\n",
+        "631095\n",
+        "872759\n",
+        "907383\n",
+        "133006\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "dfcdc14774d110bf1f950f38da130e430ed8b60788631c18bf072397f7cc06cf",
+          "errors": [],
+          "vector_lines": 23
+        }
+      },
+      "shared": {}
+    },
+    "n4_hash": {
+      "group": "micro",
+      "source_sha256": "079be1e804abc0b9058ce5f2379869d3890a06eab8de0522e20b1d750ef4bc7e",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "12\n",
+        "17\n",
+        "257\n",
+        "39999\n"
+      ],
+      "answers": [
+        "0\n",
+        "-473\n",
+        "-815317\n",
+        "-291550\n",
+        "-11171\n",
+        "-308360\n",
+        "-120211\n",
+        "-287424\n",
+        "-490744\n",
+        "-241571\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "20251e79ffd6031a60633b28573679b9deaf5cdaa2edd0fb5778878cd437252b",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "n5_select": {
+      "group": "micro",
+      "source_sha256": "24ae0173fcf31e6b03a5a3d40c40d8cdf8cdf6d63f966da85b10c4c1e2f97abe",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "12\n",
+        "17\n",
+        "257\n",
+        "39999\n"
+      ],
+      "answers": [
+        "0\n",
+        "-1412\n",
+        "1482\n",
+        "2701\n",
+        "5146\n",
+        "5897\n",
+        "5451\n",
+        "1658\n",
+        "13055\n",
+        "-193335\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "8f658d8168f5b1f506623818949182d3fd2f5846d13ba3c9bc6c061cff528dd4",
+          "errors": [],
+          "vector_lines": 25
+        }
+      },
+      "shared": {}
+    },
+    "r1_short": {
+      "group": "micro",
+      "source_sha256": "77cb1210d554bb1771ba9c5e4ed9ddfbb48f753cacc5021c5a854f33ef29e5ad",
+      "inputs": [
+        "4\n",
+        "5\n",
+        "7\n",
+        "8\n",
+        "11\n",
+        "12\n",
+        "13\n",
+        "16\n",
+        "17\n",
+        "4096\n"
+      ],
+      "answers": [
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n",
+        "557752\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b8e3a0192bebf9b560adde201af6c547f0f3c609a6aebbec9473acadadb44cfc",
+          "errors": [],
+          "vector_lines": 17
+        }
+      },
+      "shared": {}
+    },
+    "signed_dot": {
+      "group": "micro",
+      "source_sha256": "16e8e285ca9fb195392b8589a236b9e41228fb2dffe24d0c5ceb58d32b207f11",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "7\n",
+        "11\n",
+        "12\n",
+        "17\n",
+        "257\n",
+        "39999\n"
+      ],
+      "answers": [
+        "0\n",
+        "237117\n",
+        "609099\n",
+        "254769\n",
+        "-295301\n",
+        "-493810\n",
+        "-117775\n",
+        "-808771\n",
+        "-939394\n",
+        "852557\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "672211416d9d68776fa875d18a3b98c29a637d2747ec77b9ee4b4d05ad967a0e",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "prediction": {
+      "group": "stress",
+      "source_sha256": "aed885ca1121be1e88d1e48c0452d13f5339f04c2fde73f9dd444c8b307f9571",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 77\n",
+        "3 123\n",
+        "7 5\n",
+        "8 19\n",
+        "15 23\n",
+        "17 61\n",
+        "1023 99\n",
+        "17000000 39\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "10\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "9\n0\n",
+        "0\n0\n",
+        "7\n0\n",
+        "19\n0\n",
+        "248\n119\n",
+        "4401769\n2545321\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "5a173068a3558737dbbb7257e6a1e933de31e43f8420529e83041e9837adb674",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "audio_feedback": {
+      "group": "stress",
+      "source_sha256": "e6873137e7a2f320ade6115e7d9df4ded7ef00672e578a532391d72ffd8dff23",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 -7\n",
+        "3 173\n",
+        "7 -32767\n",
+        "8 32767\n",
+        "15 -31\n",
+        "16 77\n",
+        "1777 -296\n",
+        "16000000 -391\n"
+      ],
+      "answers": [
+        "0\n1\n0\n",
+        "155\n-8834\n69\n",
+        "55724\n-31508\n340\n",
+        "36263\n-2084\n728\n",
+        "-29564\n28995\n-679\n",
+        "50557\n-21360\n308\n",
+        "57415\n-7935\n771\n",
+        "34967\n-8330\n347\n",
+        "34185\n-27080\n326\n",
+        "24506\n-15602\n478\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a720342e29f1babc3f19713506bc715121a9d12fda8eff9b1974c36e036e2e5c",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "rolling_register": {
+      "group": "stress",
+      "source_sha256": "7144bd46ebc6637175031373da001532393db76746cfd6536d2027540698d43e",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 77\n",
+        "3 123\n",
+        "7 5\n",
+        "8 19\n",
+        "15 23\n",
+        "17 61\n",
+        "1023 99\n",
+        "21000000 39\n"
+      ],
+      "answers": [
+        "465\n5652\n",
+        "1018\n75857\n",
+        "1726\n70040\n",
+        "3254\n486492\n",
+        "176742\n846571\n",
+        "299424\n358885\n",
+        "388836\n796441\n",
+        "562883\n771747\n",
+        "649867\n617341\n",
+        "377490\n605135\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "cd48949a1aad25cde88f3aaff04e6bb74ddaea1d4b49ecd6a5a39abe09b542cd",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "striped_dp": {
+      "group": "stress",
+      "source_sha256": "284a16077c73eb6e8e843eb42ba16cf9c0cafb623b9c78d596470f6e7224566a",
+      "inputs": [
+        "0 1\n",
+        "1 10\n",
+        "7 4\n",
+        "8 3\n",
+        "16 2\n",
+        "17 2\n",
+        "20 5\n",
+        "33 17\n",
+        "513 151\n",
+        "65535 950\n"
+      ],
+      "answers": [
+        "0\n",
+        "1\n",
+        "202508\n",
+        "858272\n",
+        "134784\n",
+        "882733\n",
+        "789492\n",
+        "764568\n",
+        "350916\n",
+        "993295\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f33dfa49eed4ed59d177b1a1b80ce56c2dbe497f6327596dea0793dc1255cdaa",
+          "errors": [],
+          "vector_lines": 8
+        }
+      },
+      "shared": {}
+    },
+    "relaxation": {
+      "group": "stress",
+      "source_sha256": "997ed18dc87d65b36ef6db7115b271a9fb1930027925549459f30a0068b8e9d7",
+      "inputs": [
+        "1 1\n",
+        "2 3\n",
+        "3 7\n",
+        "5 21\n",
+        "9 0\n",
+        "15 17\n",
+        "17 13\n",
+        "29 33\n",
+        "101 43\n",
+        "233 700\n"
+      ],
+      "answers": [
+        "2755\n",
+        "7784\n",
+        "18325\n",
+        "52447\n",
+        "159289\n",
+        "458058\n",
+        "585642\n",
+        "1685048\n",
+        "20717786\n",
+        "98054533\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d74a5f88bdf45ee5b854538be8ff4c8555cf60d3bc3a3d799e41828e98584650",
+          "errors": [],
+          "vector_lines": 46
+        }
+      },
+      "shared": {}
+    },
+    "viterbi": {
+      "group": "stress",
+      "source_sha256": "c094f1c4a2389b7e61b6037f18002dd17a981a9f9005de7c8ada48a6e0a2553b",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 77\n",
+        "3 123\n",
+        "7 5\n",
+        "8 19\n",
+        "15 23\n",
+        "17 61\n",
+        "1023 99\n",
+        "3500000 39\n"
+      ],
+      "answers": [
+        "0\n40\n80\n120\n",
+        "2\n42\n82\n21\n",
+        "3\n43\n43\n22\n",
+        "19\n50\n29\n10\n",
+        "47\n36\n29\n40\n",
+        "51\n50\n55\n56\n",
+        "97\n94\n91\n92\n",
+        "99\n102\n101\n98\n",
+        "5782\n5783\n5782\n5781\n",
+        "20179939\n20179938\n20179937\n20179938\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "494c4259d7768b9f0e02d0b28d4b6ef527b1ab3fdaf2731a136be7379ef4fd6c",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "ring_buffer": {
+      "group": "stress",
+      "source_sha256": "5ef58809d85c4a70dfcde8bad29fbe0519724743a938f346b3512b5a50fd39b2",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 77\n",
+        "3 123\n",
+        "7 5\n",
+        "8 19\n",
+        "15 23\n",
+        "17 61\n",
+        "1023 99\n",
+        "20000000 39\n"
+      ],
+      "answers": [
+        "0\n7\n",
+        "14304\n8\n",
+        "19614\n84\n",
+        "63354\n130\n",
+        "194124\n12\n",
+        "261712\n21434\n",
+        "578906\n39326\n",
+        "474952\n45460\n",
+        "997782\n51594\n",
+        "351263\n30570\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "21c312f8b794d3aff79168838519cc32d56f32dd6fe2f86a81bafaf513c466ea",
+          "errors": [],
+          "vector_lines": 27
+        }
+      },
+      "shared": {}
+    },
+    "tiny_dot": {
+      "group": "stress",
+      "source_sha256": "56be395668b1d77c4fabc6aa93eae1c4055ea54d2fba48e6b2ab83865a1fc7b9",
+      "inputs": [
+        "0 1\n",
+        "1 0\n",
+        "2 11\n",
+        "3 1\n",
+        "4 13\n",
+        "5 9\n",
+        "7 11\n",
+        "8 7\n",
+        "9 713\n",
+        "4 16000000\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "-19267\n",
+        "-6\n",
+        "9865\n",
+        "17601\n",
+        "53307\n",
+        "37332\n",
+        "22317\n",
+        "33761\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "07ea1238350e354e6bb26b3451a5ff2de94c280cfb784400c1f4dce377552ec3",
+          "errors": [],
+          "vector_lines": 47
+        }
+      },
+      "shared": {}
+    },
+    "telemetry": {
+      "group": "stress",
+      "source_sha256": "c0e586b6f6d114e5a446b347e0bd1bb25faeda41fdb145e36a039f19c3051bce",
+      "inputs": [
+        "0 1\n",
+        "1 2\n",
+        "3 4\n",
+        "4 5\n",
+        "7 7\n",
+        "8 7\n",
+        "9 3\n",
+        "17 13\n",
+        "65 19\n",
+        "32765 700\n"
+      ],
+      "answers": [
+        "0\n",
+        "17\n",
+        "54\n",
+        "74\n",
+        "140\n",
+        "164\n",
+        "208\n",
+        "425\n",
+        "34960\n",
+        "65254027\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "1016abe016b1cb7e3e6726ad7500b471f608dd679ed080f2587a1da8f622bf0b",
+          "errors": [],
+          "vector_lines": 51
+        }
+      },
+      "shared": {}
+    },
+    "sparse_events": {
+      "group": "stress",
+      "source_sha256": "a95fb42c2c6758c989a69b0adef9e6c84b18e91e2bcfd1782d2915644c20468c",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 77\n",
+        "3 123\n",
+        "7 5\n",
+        "8 19\n",
+        "15 23\n",
+        "17 61\n",
+        "1023 99\n",
+        "15000000 39\n"
+      ],
+      "answers": [
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "13\n13\n1\n364\n0\n0\n364\n",
+        "-1\n-1\n0\n0\n0\n0\n0\n",
+        "140\n901\n3\n518\n602\n299\n249\n",
+        "16\n14999814\n88827\n270736\n758\n31270\n369\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "98c6f616b6bdab12fe606739ce818c5facc4948a8fee41ff10449e2e66799b9f",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "bottleneck": {
+      "group": "pressure",
+      "source_sha256": "9f07b4b41b85dd08aa28115e9699009f73279eb8d794581fc9c6d2609ff7c924",
+      "inputs": [
+        "1 31\n",
+        "2 7\n",
+        "3 3\n",
+        "4 9\n",
+        "7 31\n",
+        "8 9\n",
+        "15 73\n",
+        "17 123\n",
+        "65 43\n",
+        "321 29\n"
+      ],
+      "answers": [
+        "1001\n",
+        "565981\n",
+        "60878\n",
+        "143821\n",
+        "417298\n",
+        "35950\n",
+        "144735\n",
+        "484888\n",
+        "275906\n",
+        "437411\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "98f316cdb8bfa873788d6147783a3797c2f46f1a53b6465adabbdfe1fd93547e",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "stair_cost": {
+      "group": "pressure",
+      "source_sha256": "a5a80d2a7e2ed29ba9e6bd571e082b0e56385087b2a5d6eb4fc2167d9c8fcccd",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 1\n",
+        "3 3\n",
+        "4 3\n",
+        "7 11\n",
+        "8 17\n",
+        "17 31\n",
+        "64 100\n",
+        "32767 1300\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "931\n931\n",
+        "909\n909\n",
+        "430\n249\n",
+        "284\n243\n",
+        "696\n359\n",
+        "510\n125\n",
+        "963\n569\n",
+        "3860\n2287\n",
+        "1815021\n907771\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d60d6b899d366816df028b888c4e3a41b1f471bce4e702cb7066adf60b10c403",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "motion_sad": {
+      "group": "pressure",
+      "source_sha256": "f6df50d7ce9e55a01f5fb21a6110371857aded71b26d4c5cdab6abb21e2665c1",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 7\n",
+        "7 4\n",
+        "8 5\n",
+        "9 3\n",
+        "16 6\n",
+        "31 51\n",
+        "63 11000\n"
+      ],
+      "answers": [
+        "0\n",
+        "205\n",
+        "692153\n",
+        "939791\n",
+        "839891\n",
+        "988182\n",
+        "171844\n",
+        "465699\n",
+        "361913\n",
+        "764365\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d7dfaaed07c0e0c4b390a553049b8157fd475e07335647fae4cef473aac85b99",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "parity_scan": {
+      "group": "pressure",
+      "source_sha256": "b969705fc56dd582044913d02a86d31da2424057735bf5885fad3b397db91fb4",
+      "inputs": [
+        "0 3\n",
+        "1 4\n",
+        "2 7\n",
+        "3 0\n",
+        "7 8\n",
+        "8 13\n",
+        "17 31\n",
+        "32 6\n",
+        "103 13\n",
+        "65534 1600\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "793\n",
+        "0\n",
+        "4146\n",
+        "9500\n",
+        "49782\n",
+        "18853\n",
+        "132922\n",
+        "106111200\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "3cecfbd5be6dcc940939e47e965c0265ca5bab381c4b2ba3ae02c106a9e77a01",
+          "errors": [],
+          "vector_lines": 46
+        }
+      },
+      "shared": {}
+    },
+    "triangle": {
+      "group": "pressure",
+      "source_sha256": "06c2a5a798500465c98da6e83cc59bfd597b3fae608c2d47f011906382c45f8f",
+      "inputs": [
+        "1 1\n",
+        "2 3\n",
+        "3 5\n",
+        "4 2\n",
+        "7 6\n",
+        "8 11\n",
+        "9 3\n",
+        "16 3\n",
+        "63 100\n",
+        "512 430\n"
+      ],
+      "answers": [
+        "90\n",
+        "1794\n",
+        "4789\n",
+        "2308\n",
+        "12498\n",
+        "31219\n",
+        "8271\n",
+        "14139\n",
+        "1815466\n",
+        "55825912\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "5586e515ed5189fa4eee4850f77033b583575b87a72c08d883e5348aeb96258d",
+          "errors": [],
+          "vector_lines": 9
+        }
+      },
+      "shared": {}
+    },
+    "grid_flood": {
+      "group": "frontier",
+      "source_sha256": "1bdcea00611e38bbaf67000f2e3a8a2a48fea45518bb8eb9b206ed64469dc9fe",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "253 85\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "24142\n",
+        "262251\n",
+        "697854\n",
+        "226113\n",
+        "149014\n",
+        "951529\n",
+        "724593\n",
+        "344999\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "fc4e0c42d6760d3d27b896c244624bf34259c886e9d0f7c16411e8584e9a017f",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "topological": {
+      "group": "frontier",
+      "source_sha256": "73d2f7f0f6e7b201b1107e8607a15045062570bba4ca6b50b2087e92ea04eace",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "60000 85\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "83811\n",
+        "19\n",
+        "77902\n",
+        "378780\n",
+        "675445\n",
+        "976641\n",
+        "981812\n",
+        "403254\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "c8fd447bcbc7a57a1d09cbdb5459978510bfa692c303788d1ba5b822fd34cc25",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "block_rank": {
+      "group": "frontier",
+      "source_sha256": "ca86c059ff4b613f2b26cd675788c7fe5e9c04ab85be8779ee2e47dd0780fdd6",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65535 175\n"
+      ],
+      "answers": [
+        "0\n",
+        "361\n",
+        "6076\n",
+        "4674\n",
+        "48325\n",
+        "122864\n",
+        "63124\n",
+        "194595\n",
+        "630736\n",
+        "911942\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "c1e163dc97828f799ddbad99ea22eaf6cba8b7b2d0b22f1d1464465aba94433f",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "sparse_vote": {
+      "group": "frontier",
+      "source_sha256": "bca60a80656bbddd9c088f957bf2e19de751cc00bec39cc85c74038f37c0a207",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32761 330\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n2\n",
+        "2\n0\n",
+        "6\n0\n",
+        "12\n3\n",
+        "18\n3\n",
+        "34\n3\n",
+        "330\n0\n",
+        "253201\n2\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "3c952e4c8ebdfe3f7a356bea540163c2959bfeda8c390cd5516efff0c9845310",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "adaptive_rgb": {
+      "group": "frontier",
+      "source_sha256": "9535b390c3674a127f5cd0340f2eec633fca99499112d5024de1b090fb8faf39",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32767 420\n"
+      ],
+      "answers": [
+        "0\n0\n0\n",
+        "2\n30\n245\n",
+        "2\n5\n44\n",
+        "2\n13\n107\n",
+        "2\n6\n49\n",
+        "2\n5\n45\n",
+        "2\n9\n78\n",
+        "4\n1\n12\n",
+        "13\n15\n120\n",
+        "459168\n15\n122\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "63cae85eefca74af43f00b0c53628a41532dd90b1ef89a9b199cb12facd910f6",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "scatter_bins": {
+      "group": "frontier",
+      "source_sha256": "33985c18095e429ce71e6ebcce0d2035fde6c741086f7ba17cd2a9f8c48c6074",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32767 330\n"
+      ],
+      "answers": [
+        "0\n0\n0\n",
+        "0\n-494\n0\n",
+        "0\n-2904\n0\n",
+        "0\n-1482\n0\n",
+        "0\n-16590\n0\n",
+        "0\n-32688\n0\n",
+        "0\n-21330\n0\n",
+        "0\n-55216\n0\n",
+        "0\n-215422\n0\n",
+        "428758\n-8647093\n119\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "cc062d20d6e707acaaf61ae9f1df5d811012459e2744e6b8e966ef2e3914d4a7",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "component_fill": {
+      "group": "irregular",
+      "source_sha256": "63d840fe14d5781a181ee56735204d0eeaa85728d759ef80680cad8b34830472",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65535 100\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "2\n",
+        "2\n",
+        "20\n",
+        "35\n",
+        "30\n",
+        "91\n",
+        "442\n",
+        "6548450\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4e8851e3a3a2b9c59be1a84a2fd425abe92e0ea4cba610fb958dca56d255ad3e",
+          "errors": [],
+          "vector_lines": 9
+        }
+      },
+      "shared": {}
+    },
+    "candidate_join": {
+      "group": "irregular",
+      "source_sha256": "2083839fd497f74f3cb15b66d1144515c9f73b82178a8eed51d6342ee5101638",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32760 410\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n2\n",
+        "0\n9\n",
+        "0\n5\n",
+        "0\n55\n",
+        "0\n108\n",
+        "0\n70\n",
+        "0\n210\n",
+        "16\n864\n",
+        "24040350\n2305840\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "8353abe2647ab5eaf889372d0d267076af7c7276344297ec658d2144aacbb10f",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "rle_runs": {
+      "group": "irregular",
+      "source_sha256": "da08cd6bfd643f9c52e1901e7c59ae10667632366d492f4d95f578428d32bca5",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65534 410\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n1\n",
+        "0\n6\n",
+        "0\n3\n",
+        "1\n34\n",
+        "8\n64\n",
+        "6\n39\n",
+        "15\n104\n",
+        "65\n371\n",
+        "3335941\n22981829\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "40fa45e563734f60e118f02a4f447aaf237e46406ed7397a89121209ded77bd9",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "small_sort": {
+      "group": "irregular",
+      "source_sha256": "caadcf5eb33fdfadcc888a10d586e299fb5a56efa6635fbff2641d290a090d63",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32768 130\n"
+      ],
+      "answers": [
+        "0\n",
+        "137\n",
+        "931\n",
+        "792\n",
+        "12375\n",
+        "21971\n",
+        "14053\n",
+        "37770\n",
+        "196086\n",
+        "161909\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a4de88cd0d8f9e62db3bd22c269636726f4e35265e5d111bc85b1adc02682fe9",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "rule_table": {
+      "group": "irregular",
+      "source_sha256": "c18538af8d894356d920fef7f4e339349ef2d41144e7dfef768477e1e17bff95",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "16383 480\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n4\n",
+        "6\n21\n",
+        "4\n10\n",
+        "30\n115\n",
+        "86\n235\n",
+        "40\n150\n",
+        "70\n392\n",
+        "420\n1521\n",
+        "7375196\n26542561\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "0fcdfd2a82a5390e040ab274a0fbce4d49d8223e55f2bb1f6f070842e062222a",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "edge_relax": {
+      "group": "irregular",
+      "source_sha256": "f09d6341b6f2aedaba5d656c529dc28339da9bdfdf0943eb7427d514cc59b361",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32768 270\n"
+      ],
+      "answers": [
+        "0\n100000\n",
+        "0\n0\n",
+        "1\n0\n",
+        "1\n100000\n",
+        "8\n3\n",
+        "11\n0\n",
+        "15\n5\n",
+        "24\n3\n",
+        "211\n6\n",
+        "36116\n100000\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "0d03b87419706fce7ed1723c4183a41c05fc24e8c5f6e5e77a26f133e258044a",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "open_table": {
+      "group": "contention",
+      "source_sha256": "3aadae079842d7bda87cd201dab95b532ce20603a9c60d94796619c4388ec1f5",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65531 103\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "1\n0\n",
+        "6457201\n458724\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "36b7912cd3337a22cbf0101e9f03a3c3577cb704a0831b41320c931e0c1ad82c",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "interval_union": {
+      "group": "contention",
+      "source_sha256": "f2c406466bd22f5c3b523b864d7b68ad9c0f99f1cfbbb26494618d1eda16924e",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65533 130\n"
+      ],
+      "answers": [
+        "0\n",
+        "2\n",
+        "27\n",
+        "14\n",
+        "124\n",
+        "255\n",
+        "189\n",
+        "389\n",
+        "2182\n",
+        "46294999\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "cead474e85ad6ced81c6f9b10ee7f175dc9a3eb83eb4c5e5139a38d69d77f802",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "patch_match": {
+      "group": "contention",
+      "source_sha256": "d25864ae0123e540bd76291f4394a5ce51d2abe3b679f8be3f0e0404f6173d44",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32765 240\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "1\n1\n",
+        "1\n1\n",
+        "1\n1\n",
+        "1\n2\n",
+        "2\n47\n",
+        "4\n784377\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "0c0fde98d9d519c35b83aab41a8eb47e7c3eed76d957e3f2d48b98459e1d9d51",
+          "errors": [],
+          "vector_lines": 3
+        }
+      },
+      "shared": {}
+    },
+    "union_grid": {
+      "group": "contention",
+      "source_sha256": "efbb678653c3085c31d40cf36ab6fc0fa6da313ac43e3288d91912bb42983cdd",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "253 125\n"
+      ],
+      "answers": [
+        "0\n31\n",
+        "0\n-1\n",
+        "7\n-3\n",
+        "8\n31\n",
+        "99\n-5\n",
+        "133\n-9\n",
+        "163\n-5\n",
+        "581\n-7\n",
+        "25537\n-4\n",
+        "128137\n-125\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "35c563404efffd8869764b2fd0a5f4949c1f71b3ff7d89c234773818697ce64d",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "tokenizer": {
+      "group": "contention",
+      "source_sha256": "79f377c13380ed15b4479b9e3613a7ffdc727e0a0e35215852603553ab2856a3",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65533 300\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "1\n1\n",
+        "3\n16\n",
+        "1\n8\n",
+        "8\n99\n",
+        "12\n175\n",
+        "13\n119\n",
+        "24\n301\n",
+        "107\n1167\n",
+        "4649891\n56376914\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4cf0a58f795757d3c8545b1daf6105ae56cc534dac39a8d4550c6bfb29293392",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "cluster_access": {
+      "group": "contention",
+      "source_sha256": "f029995e7818efbdb17b17ae63c0f01248b2bd2eda003d033137a77e37bf7858",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65535 120\n"
+      ],
+      "answers": [
+        "0\n143\n",
+        "0\n143\n",
+        "0\n143\n",
+        "0\n143\n",
+        "0\n143\n",
+        "0\n143\n",
+        "0\n143\n",
+        "0\n143\n",
+        "0\n143\n",
+        "4900789\n5\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "0a6e493e800ecbfdc321337b60720f99dc5cf1904af52d823302809f2c2d2ce8",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "utf_scan": {
+      "group": "contention",
+      "source_sha256": "e2779d621b4c76fcc429d10b6c7e93a5d0e60e0ef7c55ec537663d9f148668c2",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65535 275\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n1\n",
+        "0\n6\n",
+        "1\n3\n",
+        "7\n30\n",
+        "16\n67\n",
+        "17\n40\n",
+        "43\n114\n",
+        "191\n428\n",
+        "7068589\n16735218\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "3e5ac673516feb75a247f29d037cde92c2ccebdbd74b195002b28145843c90d9",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "small_histogram": {
+      "group": "contention",
+      "source_sha256": "629b24a49db6772651e131cefca7bb9d8e66c1b313f8a0c03420b662fd3dc46c",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32767 311\n"
+      ],
+      "answers": [
+        "0\n",
+        "3\n",
+        "14\n",
+        "6\n",
+        "76\n",
+        "155\n",
+        "100\n",
+        "251\n",
+        "1066\n",
+        "23721179\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a0328040bbf21bd7dfa3ea226671031692e1c62aa6a2660f6b8bb61cb99772f5",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "fold_back": {
+      "group": "contention",
+      "source_sha256": "c567f9e871f610d00c0119f54d61ea7ded941111a133795db50ddf6b08c3555b",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32765 120\n"
+      ],
+      "answers": [
+        "0\n",
+        "1\n",
+        "5\n",
+        "1\n",
+        "27\n",
+        "47\n",
+        "37\n",
+        "105\n",
+        "396\n",
+        "3438866\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e0734510afb57ca05ec11b20a9c13f64da9c99335fab893dda22940e328ee838",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "shift_match": {
+      "group": "contention",
+      "source_sha256": "837552783a75d2ad617ccd9de485a0a8dde3d2566536eb8ed38ce1348213a95f",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65535 170\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "0\n0\n",
+        "1\n2\n",
+        "1\n3\n",
+        "1\n4\n",
+        "2\n15\n",
+        "3\n105\n",
+        "7\n2782192\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e9279ba801311381b830a258a345e130faaf134f8ae14c288236e7287a92fc64",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "shell_sort": {
+      "group": "holdout",
+      "source_sha256": "3ba48da89f0e93a72820b14b8f7be2fd2f941cf3d2ae0b420f5f554eb7c3d282",
+      "inputs": [
+        "0 1\n",
+        "1 3\n",
+        "2 13\n",
+        "3 7\n",
+        "7 5\n",
+        "15 3\n",
+        "16 37\n",
+        "17 3\n",
+        "511 31\n",
+        "300001 71\n"
+      ],
+      "answers": [
+        "0\n",
+        "-32140\n",
+        "-929580\n",
+        "-703004\n",
+        "-11498\n",
+        "-791294\n",
+        "-390087\n",
+        "-890929\n",
+        "-45191\n",
+        "86449\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d90a827c2216c3ddb9fe237f9b7f012867ac3ba968843193c55bd2cd091a7fe3",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "sparse": {
+      "group": "holdout",
+      "source_sha256": "ab673f83f49d82d2f80be5560f0a0761b63511dfacdd6937317f9e8b4ead5272",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 8\n",
+        "7 9\n",
+        "11 11\n",
+        "17 17\n",
+        "23 13\n",
+        "1025 3\n",
+        "65535 75\n"
+      ],
+      "answers": [
+        "-50\n",
+        "250\n",
+        "1478\n",
+        "-11810\n",
+        "1431\n",
+        "3628\n",
+        "9490\n",
+        "-21057\n",
+        "-423447\n",
+        "-1701627\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "987a3f84e7e2ad282334a355a32fc7d913a91aa8ad58a05d054d89056db21af3",
+          "errors": [],
+          "vector_lines": 31
+        }
+      },
+      "shared": {}
+    },
+    "rectangle": {
+      "group": "holdout",
+      "source_sha256": "ed1d90d9858cdaa30b3c758ac2b37304fdb696583828f4f9ee459192f26cdc26",
+      "inputs": [
+        "0 1\n",
+        "1 9\n",
+        "2 7\n",
+        "4 0\n",
+        "7 1\n",
+        "11 3\n",
+        "13 9\n",
+        "17 5\n",
+        "4096 11\n",
+        "262143 40\n"
+      ],
+      "answers": [
+        "0\n",
+        "4472\n",
+        "5769\n",
+        "0\n",
+        "1130\n",
+        "6945\n",
+        "25460\n",
+        "18344\n",
+        "88284\n",
+        "348160\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "42c6ad46db20d1f44eeef09b56f676abf03cd10e94a9d60660e6fce56f944aca",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "grid_path": {
+      "group": "holdout",
+      "source_sha256": "f6a6a7e45d3d02612330ba424e93e8f28e12809d59e300f2eb5a3469a604316e",
+      "inputs": [
+        "1 1\n",
+        "1 33\n",
+        "2 1\n",
+        "2 2\n",
+        "3 13\n",
+        "7 15\n",
+        "17 16\n",
+        "32 31\n",
+        "255 256\n",
+        "5000 6001\n"
+      ],
+      "answers": [
+        "8\n",
+        "-51\n",
+        "-22\n",
+        "-14\n",
+        "-86\n",
+        "-198\n",
+        "-392\n",
+        "-768\n",
+        "-6907\n",
+        "-151013\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "93ddc14570c44857fa242e5029799072887b76e39ddb98c9322b11fc264a2e04",
+          "errors": [],
+          "vector_lines": 9
+        }
+      },
+      "shared": {}
+    },
+    "segments": {
+      "group": "holdout",
+      "source_sha256": "9c9432ed306aa9d7c97a92bac4146bd38835ac1b924ed3f2e30b80faa477d253",
+      "inputs": [
+        "0 0\n",
+        "1 1\n",
+        "2 1\n",
+        "7 17\n",
+        "11 31\n",
+        "16 13\n",
+        "17 32\n",
+        "127 113\n",
+        "512 4095\n",
+        "131072 450000\n"
+      ],
+      "answers": [
+        "0\n",
+        "882\n",
+        "882\n",
+        "24305\n",
+        "41498\n",
+        "17258\n",
+        "51002\n",
+        "622721\n",
+        "134829\n",
+        "991900\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "2ce51d48c8c53b06d4a872796d2e9116c0546098f0fd28fa9549b655ba9af41e",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "radix": {
+      "group": "transfer",
+      "source_sha256": "c0e721fc3d67823e87ef6d37ae04881f118707d20f11341e88fe2bd62168abe1",
+      "inputs": [
+        "0 1\n",
+        "1 7\n",
+        "2 17\n",
+        "3 31\n",
+        "4 91\n",
+        "7 37\n",
+        "17 51\n",
+        "256 913\n",
+        "1025 431\n",
+        "524287 21\n"
+      ],
+      "answers": [
+        "0\n",
+        "3074\n",
+        "302864\n",
+        "988929\n",
+        "124231\n",
+        "788745\n",
+        "726069\n",
+        "701031\n",
+        "78091\n",
+        "925167\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b1987924b96809937f0080fba755265ffb6f92edd45d12d3ebe08b5cfcd3e44b",
+          "errors": [],
+          "vector_lines": 42
+        }
+      },
+      "shared": {}
+    },
+    "life": {
+      "group": "transfer",
+      "source_sha256": "879baf651ad4d1a4a02edd3d13c1ab52765bf75f4a823e402ea8c977df975048",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "4 7\n",
+        "7 13\n",
+        "8 19\n",
+        "17 23\n",
+        "33 29\n",
+        "100 3\n",
+        "191 530\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "0\n",
+        "771580\n",
+        "232608\n",
+        "394104\n",
+        "983662\n",
+        "443857\n",
+        "765164\n",
+        "88906\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "5fb9ed681f0954c4c9b9ea0723861b6dd6c430f6e81fdbf56be8b502c95550c9",
+          "errors": [],
+          "vector_lines": 26
+        }
+      },
+      "shared": {}
+    },
+    "intervals": {
+      "group": "transfer",
+      "source_sha256": "f4de6892da3b57caebacb8e234aaaa8b1072a5fe0cced43c996a0270e2e8a2a9",
+      "inputs": [
+        "0 11\n",
+        "1 9\n",
+        "2 13\n",
+        "5 1\n",
+        "7 3\n",
+        "8 0\n",
+        "17 777\n",
+        "31 89\n",
+        "1001 991\n",
+        "524287 371\n"
+      ],
+      "answers": [
+        "0\n",
+        "37\n",
+        "210\n",
+        "185\n",
+        "190\n",
+        "208\n",
+        "233\n",
+        "373\n",
+        "2848\n",
+        "1500015\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "eecff6704ba88d2c03fc36b26820ba414e929e93f28a48b7bf6c314027970553",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "distance_field": {
+      "group": "transfer",
+      "source_sha256": "42726e523e0e8305d931d8ac0f40302a68be745567a513017ea56a2bbdcbe4d2",
+      "inputs": [
+        "1 1\n",
+        "2 8\n",
+        "3 4\n",
+        "4 9\n",
+        "5 7\n",
+        "7 11\n",
+        "11 5\n",
+        "17 13\n",
+        "65 11\n",
+        "255 450\n"
+      ],
+      "answers": [
+        "0\n",
+        "16\n",
+        "42\n",
+        "228\n",
+        "385\n",
+        "1594\n",
+        "3054\n",
+        "27596\n",
+        "497927\n",
+        "400982\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "06cd6165e51a657ec55882ff59a54f7046ed2d52322bd0c933f597fc4c222944",
+          "errors": [],
+          "vector_lines": 9
+        }
+      },
+      "shared": {}
+    },
+    "delta_decode": {
+      "group": "transfer",
+      "source_sha256": "28ef4dce95006d104ebb81de5b9adc0d9a6007abe2eed60912cc1de283ed25d5",
+      "inputs": [
+        "0 1\n",
+        "1 17\n",
+        "2 7\n",
+        "4 19\n",
+        "7 21\n",
+        "8 3\n",
+        "15 4\n",
+        "17 5\n",
+        "8191 53\n",
+        "65533 250\n"
+      ],
+      "answers": [
+        "0\n0\n0\n",
+        "-2048\n-2048\n6\n",
+        "2047\n2047\n4\n",
+        "2047\n2047\n64\n",
+        "2047\n2047\n131\n",
+        "2047\n2047\n7\n",
+        "2047\n2047\n29\n",
+        "2047\n2047\n56\n",
+        "-2048\n-2048\n401408\n",
+        "-2048\n-2048\n15363160\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "69ab2f4c4255da35d121b214d089a655764550279ec8966aa0cfca3589bbecdc",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "prefix_queue": {
+      "group": "reserve",
+      "source_sha256": "bd30cafb1ff508093206cbb26b48816b1cd35024d7106c5d897e0c374fbf8b6f",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65535 65\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "2\n",
+        "3\n",
+        "98\n",
+        "212\n",
+        "182\n",
+        "1022\n",
+        "25998\n",
+        "18023\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b7dcbae66882fa76e9da7ee7a421a588610cc9db2bea7aebfe2a79d5a510d068",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "merge_streams": {
+      "group": "reserve",
+      "source_sha256": "0fc6921a8ed3413778032bd73fecac81aad56b403eb486a474574c728d6e4f91",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65535 35\n"
+      ],
+      "answers": [
+        "0\n",
+        "2280\n",
+        "655400\n",
+        "358366\n",
+        "509419\n",
+        "273410\n",
+        "456711\n",
+        "843093\n",
+        "424259\n",
+        "793493\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6d7816961c9b8d56d5a657013cff00da35babcf1f6762751eac3c7c254a163b3",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "prefix_tree": {
+      "group": "reserve",
+      "source_sha256": "e0d7445cb1e1f6fea819423d6ac7ed6f71ad61558c78f17997e1ecf1408c265c",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65535 800000\n"
+      ],
+      "answers": [
+        "0\n",
+        "1\n",
+        "6\n",
+        "1\n",
+        "13\n",
+        "26\n",
+        "12\n",
+        "17\n",
+        "2\n",
+        "437054\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "611f9877d781026f6f5f7635e3f6d8ce30837c45c1b1013dc615039d400c5f76",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "octagons": {
+      "group": "reserve",
+      "source_sha256": "18f34d849b7dada282c5ee08fe2bb2438e6abb6da1847955068b8f59d23a7879",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32767 205\n"
+      ],
+      "answers": [
+        "0\n",
+        "148\n",
+        "938\n",
+        "418\n",
+        "5250\n",
+        "12840\n",
+        "6720\n",
+        "14476\n",
+        "68668\n",
+        "101389\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "40c46d653599cd3881ce1c6c1e6c4cd71c660cb5374b3e30fa87e564c5101f97",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "segment_filter": {
+      "group": "reserve",
+      "source_sha256": "1f5ea7f099c762a27b860b81200b888df7e3a39e87918635a543aa96ede3d0eb",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "65533 80\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "15\n2\n",
+        "7\n1\n",
+        "-11\n6\n",
+        "-11\n6\n",
+        "34\n11\n",
+        "80\n34\n",
+        "-249\n137\n",
+        "2125141\n1526232\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4a2508f29255c5851f10057679ad9c158d6f284d4c898873017e051577912db7",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "tracking": {
+      "group": "reserve",
+      "source_sha256": "6961d86763f2b8a4df044a55d630ae3876da50607155e5c28cdee3ed392b692e",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "32765 600\n"
+      ],
+      "answers": [
+        "-63\n",
+        "7\n",
+        "75\n",
+        "36\n",
+        "755\n",
+        "1885\n",
+        "1257\n",
+        "3683\n",
+        "16379\n",
+        "5195\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "c49fe3008e65979c04dad6f44d2c6bcfc15d3e2db05c119e78fb7927b817e0dd",
+          "errors": [],
+          "vector_lines": 17
+        }
+      },
+      "shared": {}
+    },
+    "window_product": {
+      "group": "reserve",
+      "source_sha256": "2d757c9598da173fdc739cfc106f7049327499ebcd348d41b18ed0f795fdf5cf",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "16381 200\n"
+      ],
+      "answers": [
+        "0\n",
+        "-158\n",
+        "68\n",
+        "-513\n",
+        "-1834\n",
+        "-1123\n",
+        "-1150\n",
+        "2649\n",
+        "19187\n",
+        "-5943\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "bcc3b69d68a5165ef7d45587186f498d9529f98ca66530a7040819518e85ea5f",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "mst": {
+      "group": "reserve",
+      "source_sha256": "5bc6b4c3042f1c253a07161bad63a081acb3bc86995685dc1de8b43f4e37d461",
+      "inputs": [
+        "1 0\n",
+        "1 1\n",
+        "2 3\n",
+        "3 1\n",
+        "7 5\n",
+        "8 9\n",
+        "9 5\n",
+        "17 7\n",
+        "113 4\n",
+        "1536 15\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "5508\n",
+        "37835\n",
+        "296870\n",
+        "548496\n",
+        "145150\n",
+        "435715\n",
+        "333072\n",
+        "504572\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "3769d86083df0bc0d6ca40709c7a2ce9fefba860687be800394bd59917e2873c",
+          "errors": [],
+          "vector_lines": 18
+        }
+      },
+      "shared": {}
+    },
+    "balance_run": {
+      "group": "general40",
+      "source_sha256": "138728053293d08ac55530e8f9677fa447255925be7f94bb62b618f227ac7b81",
+      "inputs": [
+        "0 1\n",
+        "1 1\n",
+        "2 3\n",
+        "7 1\n",
+        "16 5\n",
+        "33 12\n",
+        "100 9\n",
+        "129 13\n",
+        "2048 31\n",
+        "32767 580\n"
+      ],
+      "answers": [
+        "0\n0\n512\n",
+        "194\n0\n706\n",
+        "513\n1270\n600\n",
+        "263\n1333\n328\n",
+        "4696\n13512\n665\n",
+        "22568\n67217\n491\n",
+        "49375\n145649\n906\n",
+        "94463\n280589\n642\n",
+        "985142\n859545\n642\n",
+        "607765\n270577\n698\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b7cff54cb6d249def3e94ad755df2005d18102c5cc42ee326a93bdc8ece5715d",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "pair_energy": {
+      "group": "general40",
+      "source_sha256": "077fcac91f4e3a557a29a9739f2b0335adb3be0fc14d6138ecca2e418433433d",
+      "inputs": [
+        "0 1\n",
+        "1 2\n",
+        "2 3\n",
+        "15 3\n",
+        "16 3\n",
+        "17 4\n",
+        "18 11\n",
+        "33 11\n",
+        "65537 1\n",
+        "65535 640\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "13862\n",
+        "67199\n",
+        "70953\n",
+        "93605\n",
+        "411642\n",
+        "564628\n",
+        "113191\n",
+        "635593\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6621903db465939670f626e59fddee21e3a9ec6b5d499d0bedd34aa25a5ec356",
+          "errors": [],
+          "vector_lines": 46
+        }
+      },
+      "shared": {}
+    },
+    "bin_router": {
+      "group": "general40",
+      "source_sha256": "16296b6057d01dbd1f09191b03ff9550f467ad08c071e0730db311faf7aa2a90",
+      "inputs": [
+        "0 1\n",
+        "1 3\n",
+        "2 5\n",
+        "7 11\n",
+        "8 7\n",
+        "16 13\n",
+        "33 13\n",
+        "4096 12\n",
+        "9000 1\n",
+        "65536 270\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "942715\n0\n",
+        "212753\n5\n",
+        "420359\n33\n",
+        "302238\n21\n",
+        "385031\n78\n",
+        "773886\n143\n",
+        "413998\n16195\n",
+        "492990\n2900\n",
+        "109378\n5617006\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "1b5703544b6c2101e6f60769186e7ceb69e7d467293f37fe6a9f3cc151d53780",
+          "errors": [],
+          "vector_lines": 41
+        }
+      },
+      "shared": {}
+    },
+    "chunk_peak": {
+      "group": "general40",
+      "source_sha256": "38feaf20d7b00e36de6c34ea881db55d2f861f890f8137ce5ecf9534c56900a7",
+      "inputs": [
+        "1 1\n",
+        "7 1\n",
+        "8 1\n",
+        "15 1\n",
+        "16 1\n",
+        "31 1\n",
+        "32 1\n",
+        "33 1\n",
+        "64 1\n",
+        "23 430\n"
+      ],
+      "answers": [
+        "-829539\n",
+        "811685\n",
+        "290785\n",
+        "669619\n",
+        "686144\n",
+        "506918\n",
+        "597081\n",
+        "950413\n",
+        "839903\n",
+        "321968\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "0088d17bc82ab62e3c7e59d62fe8a075757874f1b09d0a7cb3a6cf3c5a314b15",
+          "errors": [],
+          "vector_lines": 29
+        }
+      },
+      "shared": {}
+    },
+    "walk_sum": {
+      "group": "general40",
+      "source_sha256": "beeb0f1ad29be20f15a323ace3f4a7e7aebeee36b3ecd9ae3c56e2247f4ae196",
+      "inputs": [
+        "1 10\n",
+        "2 11\n",
+        "8 30\n",
+        "31 77\n",
+        "1024 77\n",
+        "2001 500\n",
+        "8192 500\n",
+        "65536 3000\n",
+        "131072 11000\n",
+        "131071 12000000\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n1\n",
+        "0\n92\n",
+        "16\n1092\n",
+        "975\n42698\n",
+        "720\n411997\n",
+        "7227\n77209\n",
+        "57404\n419131\n",
+        "41947\n62400\n",
+        "51576\n421722\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "922dc3fd82fc5bcc06eaa6e4e193f485ab3f137681345b6a9a588847a6d83d11",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "channel_mix": {
+      "group": "patterns",
+      "source_sha256": "2b29c4eff5711e9f30b184b5aae666bb42ffada9ffe8facf11c6be93010fc95f",
+      "inputs": [
+        "0 0 0 0\n",
+        "1 0 8 2\n",
+        "2 4 1 1\n",
+        "3 1 7 1\n",
+        "7 2 8 3\n",
+        "8 17 9 2\n",
+        "19 11 32 3\n",
+        "25 29 33 1\n",
+        "161 101 193 1\n",
+        "157 97 189 9\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "960800\n0\n",
+        "18129\n4\n",
+        "143287\n1\n",
+        "718360\n2\n",
+        "70090\n17\n",
+        "700151\n11\n",
+        "593968\n29\n",
+        "348084\n101\n",
+        "648859\n97\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "aa2902626dc51832aa1b97add8feee7b6a55fc7626d7373d5d4392da2cff47d0",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "overlap_windows": {
+      "group": "patterns",
+      "source_sha256": "371d021b5a7e8a10d6383459d3439f8e9ac9343a55d27b1a43ed3638684e05ef",
+      "inputs": [
+        "0 1 1\n",
+        "1 3 2\n",
+        "7 16 1\n",
+        "8 16 8\n",
+        "9 10 3\n",
+        "16 1 7\n",
+        "17 8 22\n",
+        "257 73 13\n",
+        "65535 1 1\n",
+        "4093 8191 7\n"
+      ],
+      "answers": [
+        "0\n",
+        "690795\n",
+        "818462\n",
+        "313057\n",
+        "59872\n",
+        "331751\n",
+        "816389\n",
+        "279109\n",
+        "123250\n",
+        "510179\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "95a8f4e98c67018d47fa27631f58cf235932608b53b3df9a9f47ce22e02f050f",
+          "errors": [],
+          "vector_lines": 26
+        }
+      },
+      "shared": {}
+    },
+    "c01_signed_mod_hoist": {
+      "group": "team_correctness",
+      "source_sha256": "94b83b367a8c77330287b9889d409c53a5b68821b08688523a5a12ee40c26522",
+      "inputs": [
+        "17 12345\n",
+        "50 77\n",
+        "128 999\n",
+        "200 54321\n"
+      ],
+      "answers": [
+        "-3408\n6\n89\n",
+        "6885\n-10\n-94\n",
+        "1145\n9\n83\n",
+        "-8826\n9\n6\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "ea0acf36de60c750f9dca18af96cc728b3418242e0a76b46a905f42c870eda17",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "c02_global_in_loop_call": {
+      "group": "team_correctness",
+      "source_sha256": "d789e743084e659804e898e0b21788ad4222bcc31eccfbe687e91bbcbe052f2b",
+      "inputs": [
+        "1\n",
+        "5\n",
+        "25\n"
+      ],
+      "answers": [
+        "7393\n7393\n",
+        "39059\n9664\n",
+        "182228\n5938\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "f74c4465dc2c04b40e3f362e983ebcfca18432d7cd4aed24ff6b8750216eb84b",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "c03_alias_overlap": {
+      "group": "team_correctness",
+      "source_sha256": "02a164bee337052123cef1e491cb16c2aee91f4a3edcfd2f7429fd08855a4d74",
+      "inputs": [
+        "3\n",
+        "15\n",
+        "64\n",
+        "129\n"
+      ],
+      "answers": [
+        "9278\n",
+        "740744\n",
+        "344479\n",
+        "499194\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "ac5d6c0f4d5212e02f3ac11c5befb47de936fe8e0c6e04453f85e3fd187a7382",
+          "errors": [],
+          "vector_lines": 36
+        }
+      },
+      "shared": {}
+    },
+    "c04_short_circuit_side_effect": {
+      "group": "team_correctness",
+      "source_sha256": "019d4ecb298a8943a4e76f298c55484f2fdcf985e4ff7d6e98a70fc221b9841d",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "10\n",
+        "40\n"
+      ],
+      "answers": [
+        "5\n0\n",
+        "5\n1\n",
+        "74\n10\n",
+        "770\n40\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6adafd23959a40133be088292bd42a7add09fca5b890582302467f698733d426",
+          "errors": [],
+          "vector_lines": 26
+        }
+      },
+      "shared": {}
+    },
+    "c05_int32_edge": {
+      "group": "team_correctness",
+      "source_sha256": "2370a4276384407832a136033c06dda738d992bdd99e03fade8703886a715123",
+      "inputs": [
+        "0\n",
+        "1\n",
+        "3\n",
+        "4\n",
+        "5\n",
+        "11\n",
+        "12\n",
+        "13\n",
+        "31\n"
+      ],
+      "answers": [
+        "0\n1\n0\n-27\n512\n0\n",
+        "-10\n1\n0\n-27\n512\n1\n",
+        "-26\n1\n0\n-27\n512\n81\n",
+        "-32\n1\n0\n-27\n512\n256\n",
+        "-28\n1\n0\n-27\n512\n0\n",
+        "28\n1\n0\n-27\n512\n1\n",
+        "42\n1\n0\n-27\n512\n16\n",
+        "58\n1\n0\n-27\n512\n81\n",
+        "562\n1\n0\n-27\n512\n1\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "cf89c83e21075983da3b1c611e8efcc201005b23d8c49cd4eb10a487f42a91c8",
+          "errors": [],
+          "vector_lines": 36
+        }
+      },
+      "shared": {}
+    },
+    "c06_struct_value_copy": {
+      "group": "team_correctness",
+      "source_sha256": "b088f9ee9275fe995add40186bef07c3a8c8bcf72c28ffd0d7cfbddd999df435",
+      "inputs": [
+        "1\n",
+        "7\n",
+        "32\n"
+      ],
+      "answers": [
+        "3\n",
+        "105\n",
+        "2080\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "817959b53d49e858dda9f30ff24afb5a51a07233e4b4839eb172a4ffc58126f5",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "b01_matmul_ijk": {
+      "group": "team_macro",
+      "source_sha256": "a42a697e45c42c9b7ec8cd443689201bb1133f08392cf74a3b490dfbec72596d",
+      "inputs": [
+        "1 1\n",
+        "5 2\n",
+        "13 2\n",
+        "80 300\n"
+      ],
+      "answers": [
+        "-172\n",
+        "132898\n",
+        "680385\n",
+        "72372\n"
+      ],
+      "ubsan_failures": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4fe797fd7ee5c68f0bd12b04a8a0777176754f3754e34dbc363d618644e85f48",
+          "errors": [],
+          "vector_lines": 38
+        }
+      },
+      "shared": {}
+    },
+    "b02_matmul_ikj": {
+      "group": "team_macro",
+      "source_sha256": "76da57bb25c4e61688dbd044117562552e6a3b8dc3e2a3943d08670c6b9ba7d0",
+      "inputs": [
+        "1 1\n",
+        "5 2\n",
+        "13 2\n",
+        "80 400\n"
+      ],
+      "answers": [
+        "-84\n",
+        "36466\n",
+        "858002\n",
+        "133148\n"
+      ],
+      "ubsan_failures": [
+        2,
+        3,
+        4
+      ],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e84e2433e4be81dd158fa126e723c08c21cc82c36dd7f4f0b0c808c9bcb8b8a6",
+          "errors": [],
+          "vector_lines": 36
+        }
+      },
+      "shared": {}
+    },
+    "b03_conv2d": {
+      "group": "team_macro",
+      "source_sha256": "396d901830636628658f4596a3540cd8f08c5012003642e2753484ab02051d0a",
+      "inputs": [
+        "3 1\n",
+        "11 3\n",
+        "32 2\n",
+        "128 1100\n"
+      ],
+      "answers": [
+        "206784\n",
+        "922866\n",
+        "715592\n",
+        "687214\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d52e413b45651aa621b908913793d7c6be0655383da52edd716fcbb0fcda780c",
+          "errors": [],
+          "vector_lines": 37
+        }
+      },
+      "shared": {}
+    },
+    "b04_quicksort": {
+      "group": "team_macro",
+      "source_sha256": "65cb24ef1a4148f292e907a6341a34b895e566aaa599989e0734697fe71ef145",
+      "inputs": [
+        "1 7 1\n",
+        "15 13 2\n",
+        "1000 99 2\n",
+        "100000 17 14\n"
+      ],
+      "answers": [
+        "-479934\n",
+        "-496629\n",
+        "347930\n",
+        "205467\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "422dd66d1977a30e4f1e8a939964de80083d0e41f546271ac0e93fefe8bbd72e",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "b05_dp_knapsack": {
+      "group": "team_macro",
+      "source_sha256": "149421d4b89bfa8f31647688354d8e4ab663999e46b1757944fbe0876b352d9f",
+      "inputs": [
+        "5 30\n",
+        "25 200\n",
+        "50 500\n",
+        "800 32000\n"
+      ],
+      "answers": [
+        "333\n",
+        "2299\n",
+        "4229\n",
+        "80004\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "eafec6fd563d3b6a81ea1b2eb747f23cefef647677d376230f1d5d06f9aba754",
+          "errors": [],
+          "vector_lines": 17
+        }
+      },
+      "shared": {}
+    },
+    "b06_sieve_nt": {
+      "group": "team_macro",
+      "source_sha256": "c83968a4a523bf11f8e7e64ca21865883636a0d4dbc863aa22d6462f8167aaca",
+      "inputs": [
+        "10 1\n",
+        "100 2\n",
+        "2000 2\n",
+        "150000 120\n"
+      ],
+      "answers": [
+        "166\n",
+        "4152\n",
+        "157208\n",
+        "404919\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "443591925e3c1c2b61f0740cdc071392a7ca9d8ba327a2f9b4898f886c6aaccc",
+          "errors": [],
+          "vector_lines": 9
+        }
+      },
+      "shared": {}
+    },
+    "b07_floyd_graph": {
+      "group": "team_macro",
+      "source_sha256": "52679a30d9483f0d28dbcbd58cefda89a8b512e6764ef75b5dc48a67df16dfa4",
+      "inputs": [
+        "4 1\n",
+        "15 2\n",
+        "40 1\n",
+        "220 10\n"
+      ],
+      "answers": [
+        "443\n",
+        "11630\n",
+        "20069\n",
+        "669587\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "18b4e575550259cb41a6a93998f3a51ce32b6026212e1ae0e1aa241699805edd",
+          "errors": [],
+          "vector_lines": 32
+        }
+      },
+      "shared": {}
+    },
+    "b08_struct_physics": {
+      "group": "team_macro",
+      "source_sha256": "92fae0bdef37fafc8ee01f81f395333e25c87d07ec3a7985d730603266862a6f",
+      "inputs": [
+        "5 3\n",
+        "33 10\n",
+        "200 20\n",
+        "6000 4000\n"
+      ],
+      "answers": [
+        "-3987\n",
+        "14581\n",
+        "-2493\n",
+        "-3408\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d83fb8e14c9f40998f34f52aa1c8225ee1c7eb77ba65011ee39ca37b75d2226f",
+          "errors": [],
+          "vector_lines": 91
+        }
+      },
+      "shared": {}
+    },
+    "b09_param_array_dsp": {
+      "group": "team_macro",
+      "source_sha256": "2c8112016c4fb99a0ae881482d32a74fb57dda43bf58e5f37aff04e3ce0aaa95",
+      "inputs": [
+        "6 2\n",
+        "19 3\n",
+        "256 4\n",
+        "25000 960\n"
+      ],
+      "answers": [
+        "15560\n",
+        "109199\n",
+        "481225\n",
+        "985827\n"
+      ],
+      "ubsan_failures": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a83c3b88b645fa02ad3a8f386d0e7ac07dd15a919e9dc11fdfa4638f5a4c2d2b",
+          "errors": [],
+          "vector_lines": 21
+        }
+      },
+      "shared": {}
+    },
+    "b10_lcg_hash_mix": {
+      "group": "team_macro",
+      "source_sha256": "8b989829c20f882d0ef1f8e03a53bcf42419d0af8568ee37e4f2c0efd0e88f06",
+      "inputs": [
+        "0 42\n",
+        "17 42\n",
+        "1000 99\n",
+        "12000000 42\n"
+      ],
+      "answers": [
+        "0\n",
+        "946893\n",
+        "437858\n",
+        "61928\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "21e36ed2a65abf4b5489e357babfa88c139ca96b0031fa817910ba03c1741aa8",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "b11_mergesort_rec": {
+      "group": "team_macro",
+      "source_sha256": "d5660efdd3b85d8169e96843a87a3c1856bb5ed6f7f11a0d506e4880db043a32",
+      "inputs": [
+        "1 5 1\n",
+        "17 11 2\n",
+        "512 29 2\n",
+        "100000 31 12\n"
+      ],
+      "answers": [
+        "-482140\n",
+        "-658017\n",
+        "492059\n",
+        "632543\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "7369ab18a05658f370a01f6902505d7a0b758ac35f50484113fcb0a229e66b9f",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "b12_branch_fsm": {
+      "group": "team_macro",
+      "source_sha256": "73117ec19eb953db6eaebe6b54f0fa37c22e659396fc43d85c9579dc7471f2ca",
+      "inputs": [
+        "10 2\n",
+        "100 5\n",
+        "500 5\n",
+        "20000 1200\n"
+      ],
+      "answers": [
+        "2218\n",
+        "38754\n",
+        "231684\n",
+        "550161\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d448feb976d34a02dc30150064814813b90cf604770ade231e25b9eb0516697d",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "signal_base": {
+      "group": "variants",
+      "source_sha256": "4c5d6000bb2d060386f255fc4638e76024690c17f8ea5f3023bbd73b55ab74ae",
+      "inputs": [
+        "0 2 37\n",
+        "7 3 37\n",
+        "8 5 37\n",
+        "31 5 37\n",
+        "32 7 37\n",
+        "511 2 37\n",
+        "512 3 37\n",
+        "513 4 37\n",
+        "2049 7 37\n",
+        "32767 370 37\n"
+      ],
+      "answers": [
+        "0\n",
+        "4266\n",
+        "7990\n",
+        "19065\n",
+        "26569\n",
+        "26954\n",
+        "90036\n",
+        "52867\n",
+        "90453\n",
+        "84113\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "97636a62cd4224c4464d7a3f1bda73fb883eaae5d0d5f98dfc3a1c6b81a5295d",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "signal_flipped": {
+      "group": "variants",
+      "source_sha256": "1b32a6116ecdd6f75b791f9a14252906432590f81cbe0972091e8eb25d52e388",
+      "inputs": [
+        "0 2 37\n",
+        "7 3 37\n",
+        "8 5 37\n",
+        "31 5 37\n",
+        "32 7 37\n",
+        "511 2 37\n",
+        "512 3 37\n",
+        "513 4 37\n",
+        "2049 7 37\n",
+        "32767 370 37\n"
+      ],
+      "answers": [
+        "0\n",
+        "4266\n",
+        "7990\n",
+        "19065\n",
+        "26569\n",
+        "26954\n",
+        "90036\n",
+        "52867\n",
+        "90453\n",
+        "84113\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "97636a62cd4224c4464d7a3f1bda73fb883eaae5d0d5f98dfc3a1c6b81a5295d",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "signal_integer": {
+      "group": "variants",
+      "source_sha256": "e470b0a45abd1eafebcff594146f6b84e075a63d2b287f24d985ec4311d9ec63",
+      "inputs": [
+        "0 2 37\n",
+        "7 3 37\n",
+        "8 5 37\n",
+        "31 5 37\n",
+        "32 7 37\n",
+        "511 2 37\n",
+        "512 3 37\n",
+        "513 4 37\n",
+        "2049 7 37\n",
+        "32767 370 37\n"
+      ],
+      "answers": [
+        "0\n",
+        "4266\n",
+        "7990\n",
+        "19065\n",
+        "26569\n",
+        "26954\n",
+        "90036\n",
+        "52867\n",
+        "90453\n",
+        "84113\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4688e50e765aca70ce1791b743bc05e4a62bd54248c9d65ea8acc10018ac9286",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "signal_lower": {
+      "group": "variants",
+      "source_sha256": "b5e8df9bd55eea29d0baa7c5624520e8416e6d472cd61f8d8be659fe4ee6f5e1",
+      "inputs": [
+        "0 2 37\n",
+        "7 3 37\n",
+        "8 5 37\n",
+        "31 5 37\n",
+        "32 7 37\n",
+        "511 2 37\n",
+        "512 3 37\n",
+        "513 4 37\n",
+        "2049 7 37\n",
+        "32767 370 37\n"
+      ],
+      "answers": [
+        "0\n",
+        "4266\n",
+        "7990\n",
+        "19065\n",
+        "26569\n",
+        "26954\n",
+        "90036\n",
+        "52867\n",
+        "90453\n",
+        "84113\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4688e50e765aca70ce1791b743bc05e4a62bd54248c9d65ea8acc10018ac9286",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "signal_grouped": {
+      "group": "variants",
+      "source_sha256": "3cd28e1c268546dab0ab0f0fcb240dcef8b89eb1698f05ed72544782cae16216",
+      "inputs": [
+        "0 2 37\n",
+        "7 3 37\n",
+        "8 5 37\n",
+        "31 5 37\n",
+        "32 7 37\n",
+        "511 2 37\n",
+        "512 3 37\n",
+        "513 4 37\n",
+        "2049 7 37\n",
+        "32767 370 37\n"
+      ],
+      "answers": [
+        "0\n",
+        "4266\n",
+        "7990\n",
+        "19065\n",
+        "26569\n",
+        "26954\n",
+        "90036\n",
+        "52867\n",
+        "90453\n",
+        "84113\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "97636a62cd4224c4464d7a3f1bda73fb883eaae5d0d5f98dfc3a1c6b81a5295d",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "lookup_base": {
+      "group": "variants",
+      "source_sha256": "ffe544f3fa77b7e5bf178aeb482f859f1636453eecb30236b30a13af02a7f6e6",
+      "inputs": [
+        "0 1 5\n",
+        "1 1 5\n",
+        "2 2 5\n",
+        "7 5 5\n",
+        "8 3 5\n",
+        "15 4 5\n",
+        "33 2 5\n",
+        "257 3 5\n",
+        "8192 5 5\n",
+        "16381 87 5\n"
+      ],
+      "answers": [
+        "0\n",
+        "1013\n",
+        "3965\n",
+        "31568\n",
+        "22044\n",
+        "45924\n",
+        "43406\n",
+        "316008\n",
+        "654080\n",
+        "11380992\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "79e02741fe8be8fe1dd0d5cadead9eaca9466b449cab636472ae11a65502abcf",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "lookup_inclusive": {
+      "group": "variants",
+      "source_sha256": "836797f7726087d7021df12a60a698e6b86313042235899cc81b3ab404110330",
+      "inputs": [
+        "0 1 5\n",
+        "1 1 5\n",
+        "2 2 5\n",
+        "7 5 5\n",
+        "8 3 5\n",
+        "15 4 5\n",
+        "33 2 5\n",
+        "257 3 5\n",
+        "8192 5 5\n",
+        "16381 87 5\n"
+      ],
+      "answers": [
+        "0\n",
+        "1013\n",
+        "3965\n",
+        "31568\n",
+        "22044\n",
+        "45924\n",
+        "43406\n",
+        "316008\n",
+        "654080\n",
+        "11380992\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "79e02741fe8be8fe1dd0d5cadead9eaca9466b449cab636472ae11a65502abcf",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "lookup_dynamic": {
+      "group": "variants",
+      "source_sha256": "2414d0803079747f410c2b87a4fe41f91c9faaf32b734b4ab37af0e502e3eca2",
+      "inputs": [
+        "0 1 5\n",
+        "1 1 5\n",
+        "2 2 5\n",
+        "7 5 5\n",
+        "8 3 5\n",
+        "15 4 5\n",
+        "33 2 5\n",
+        "257 3 5\n",
+        "8192 5 5\n",
+        "16381 87 5\n"
+      ],
+      "answers": [
+        "0\n",
+        "1013\n",
+        "3965\n",
+        "31568\n",
+        "22044\n",
+        "45924\n",
+        "43406\n",
+        "316008\n",
+        "654080\n",
+        "11380992\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "95133be350d2f2a5b65328aa94d116fd94320845c02679a2ddf4509581ceedda",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "lookup_plus": {
+      "group": "variants",
+      "source_sha256": "158d4fb103eeef6b1371dbf3fe212199a2e13768e3a33f67fc058138f8ed9203",
+      "inputs": [
+        "0 1 5\n",
+        "1 1 5\n",
+        "2 2 5\n",
+        "7 5 5\n",
+        "8 3 5\n",
+        "15 4 5\n",
+        "33 2 5\n",
+        "257 3 5\n",
+        "8192 5 5\n",
+        "16381 87 5\n"
+      ],
+      "answers": [
+        "0\n",
+        "1013\n",
+        "3965\n",
+        "31568\n",
+        "22044\n",
+        "45924\n",
+        "43406\n",
+        "316008\n",
+        "654080\n",
+        "11380992\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "79e02741fe8be8fe1dd0d5cadead9eaca9466b449cab636472ae11a65502abcf",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "lookup_flipped": {
+      "group": "variants",
+      "source_sha256": "775481efac64dce2bef796f16e6bc65a67e2a35be1ce2805524891c01f19eddc",
+      "inputs": [
+        "0 1 5\n",
+        "1 1 5\n",
+        "2 2 5\n",
+        "7 5 5\n",
+        "8 3 5\n",
+        "15 4 5\n",
+        "33 2 5\n",
+        "257 3 5\n",
+        "8192 5 5\n",
+        "16381 87 5\n"
+      ],
+      "answers": [
+        "0\n",
+        "1013\n",
+        "3965\n",
+        "31568\n",
+        "22044\n",
+        "45924\n",
+        "43406\n",
+        "316008\n",
+        "654080\n",
+        "11380992\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "79e02741fe8be8fe1dd0d5cadead9eaca9466b449cab636472ae11a65502abcf",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "lag_base": {
+      "group": "variants",
+      "source_sha256": "1850f07ca6ca0609f13e3a506370e872b0b66a0125887b16aabf2254d570d508",
+      "inputs": [
+        "0 1 1\n",
+        "1 1 1\n",
+        "7 2 1\n",
+        "15 4 7\n",
+        "16 4 8\n",
+        "63 2 16\n",
+        "257 4 31\n",
+        "257 4 32\n",
+        "511 2 33\n",
+        "32765 350 79\n"
+      ],
+      "answers": [
+        "0\n",
+        "7\n",
+        "61904\n",
+        "129101\n",
+        "88771\n",
+        "325773\n",
+        "257301\n",
+        "155885\n",
+        "322661\n",
+        "49570\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a41bbc5cb3d18715adc7c7441b98a5d87ca3f8a6618b338bd512e10f6117d203",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "lag_order": {
+      "group": "variants",
+      "source_sha256": "009bd219845279e4f9106e813ab8b691341a2da3558f7bc27dcf3391a4508e02",
+      "inputs": [
+        "0 1 1\n",
+        "1 1 1\n",
+        "7 2 1\n",
+        "15 4 7\n",
+        "16 4 8\n",
+        "63 2 16\n",
+        "257 4 31\n",
+        "257 4 32\n",
+        "511 2 33\n",
+        "32765 350 79\n"
+      ],
+      "answers": [
+        "0\n",
+        "7\n",
+        "61904\n",
+        "129101\n",
+        "88771\n",
+        "325773\n",
+        "257301\n",
+        "155885\n",
+        "322661\n",
+        "49570\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "007d4782a3394795592bfe9d6dca6543691caa74260ce0ad44df696014353661",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "lag_temp": {
+      "group": "variants",
+      "source_sha256": "7b12f68d8db3a9cdfa782a2bf23faf6263f9ec970298c8b9f8faac3a88343a3f",
+      "inputs": [
+        "0 1 1\n",
+        "1 1 1\n",
+        "7 2 1\n",
+        "15 4 7\n",
+        "16 4 8\n",
+        "63 2 16\n",
+        "257 4 31\n",
+        "257 4 32\n",
+        "511 2 33\n",
+        "32765 350 79\n"
+      ],
+      "answers": [
+        "0\n",
+        "7\n",
+        "61904\n",
+        "129101\n",
+        "88771\n",
+        "325773\n",
+        "257301\n",
+        "155885\n",
+        "322661\n",
+        "49570\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "592e2e2140ecc62e15eb8b04b223335c23ed1187558cb98303890a27bca69683",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "lag_compare": {
+      "group": "variants",
+      "source_sha256": "9f20e0a58b8e525b22582894c6974583db36242cd25f52c8d0777b99242ba997",
+      "inputs": [
+        "0 1 1\n",
+        "1 1 1\n",
+        "7 2 1\n",
+        "15 4 7\n",
+        "16 4 8\n",
+        "63 2 16\n",
+        "257 4 31\n",
+        "257 4 32\n",
+        "511 2 33\n",
+        "32765 350 79\n"
+      ],
+      "answers": [
+        "0\n",
+        "7\n",
+        "61904\n",
+        "129101\n",
+        "88771\n",
+        "325773\n",
+        "257301\n",
+        "155885\n",
+        "322661\n",
+        "49570\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "35a2cf3b098512b63786675240fded7e8bc05159d1cf1557b3c7d8d2c9697583",
+          "errors": [],
+          "vector_lines": 35
+        }
+      },
+      "shared": {}
+    },
+    "lag_partial": {
+      "group": "variants",
+      "source_sha256": "819ce8e68dbcfd55caf85136ea6170d148b80954c6155faf5601ca706cf1d3af",
+      "inputs": [
+        "0 1 1\n",
+        "1 1 1\n",
+        "7 2 1\n",
+        "15 4 7\n",
+        "16 4 8\n",
+        "63 2 16\n",
+        "257 4 31\n",
+        "257 4 32\n",
+        "511 2 33\n",
+        "32765 350 79\n"
+      ],
+      "answers": [
+        "0\n",
+        "7\n",
+        "61904\n",
+        "129101\n",
+        "88771\n",
+        "325773\n",
+        "257301\n",
+        "155885\n",
+        "322661\n",
+        "49570\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "959d6f612da859b94d15db8bd07ac2efa0f713a372d0f6f27845ad04d4a5a4ea",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "match_base": {
+      "group": "variants",
+      "source_sha256": "0867fa86e271f67cd555b92e90baf1184112d0447a61fb1082a05d89d3557ff2",
+      "inputs": [
+        "0 1 6\n",
+        "1 1 6\n",
+        "2 2 6\n",
+        "6 5 6\n",
+        "7 6 6\n",
+        "15 4 6\n",
+        "33 2 6\n",
+        "257 4 6\n",
+        "4096 5 6\n",
+        "24573 280 6\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "0\n",
+        "7\n",
+        "8\n",
+        "35\n",
+        "29\n",
+        "505\n",
+        "10329\n",
+        "3445106\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "5051675e559d9cfd6c8fd3db0d54318705e08ddc6ae3030999a2566ee2c4904f",
+          "errors": [],
+          "vector_lines": 3
+        }
+      },
+      "shared": {}
+    },
+    "match_inclusive": {
+      "group": "variants",
+      "source_sha256": "1475aec371b65df4cb7fdc6734a8ef218fb15f9bdca7f80e03615d99fb1027bc",
+      "inputs": [
+        "0 1 6\n",
+        "1 1 6\n",
+        "2 2 6\n",
+        "6 5 6\n",
+        "7 6 6\n",
+        "15 4 6\n",
+        "33 2 6\n",
+        "257 4 6\n",
+        "4096 5 6\n",
+        "24573 280 6\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "0\n",
+        "7\n",
+        "8\n",
+        "35\n",
+        "29\n",
+        "505\n",
+        "10329\n",
+        "3445106\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "5051675e559d9cfd6c8fd3db0d54318705e08ddc6ae3030999a2566ee2c4904f",
+          "errors": [],
+          "vector_lines": 3
+        }
+      },
+      "shared": {}
+    },
+    "match_dynamic": {
+      "group": "variants",
+      "source_sha256": "5c217fdf1c0e104204a1c734261bf8461de0b61f8edc4efc1a2c2e5a771ea843",
+      "inputs": [
+        "0 1 6\n",
+        "1 1 6\n",
+        "2 2 6\n",
+        "6 5 6\n",
+        "7 6 6\n",
+        "15 4 6\n",
+        "33 2 6\n",
+        "257 4 6\n",
+        "4096 5 6\n",
+        "24573 280 6\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "0\n",
+        "7\n",
+        "8\n",
+        "35\n",
+        "29\n",
+        "505\n",
+        "10329\n",
+        "3445106\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "9f9d45b16cd320acebd9d288dbce73bb1013ab408dd53ede794987cae649c7bb",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "match_plus": {
+      "group": "variants",
+      "source_sha256": "219c99aef0977a0f807e509de3105619c20f0832d9e39678cafaeab58443f552",
+      "inputs": [
+        "0 1 6\n",
+        "1 1 6\n",
+        "2 2 6\n",
+        "6 5 6\n",
+        "7 6 6\n",
+        "15 4 6\n",
+        "33 2 6\n",
+        "257 4 6\n",
+        "4096 5 6\n",
+        "24573 280 6\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "0\n",
+        "7\n",
+        "8\n",
+        "35\n",
+        "29\n",
+        "505\n",
+        "10329\n",
+        "3445106\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "5051675e559d9cfd6c8fd3db0d54318705e08ddc6ae3030999a2566ee2c4904f",
+          "errors": [],
+          "vector_lines": 3
+        }
+      },
+      "shared": {}
+    },
+    "match_flipped": {
+      "group": "variants",
+      "source_sha256": "37b4a0467a4edae2859b9e7e2aee227c7a9e4c34652f3e6132f6b48a6bbe1ec0",
+      "inputs": [
+        "0 1 6\n",
+        "1 1 6\n",
+        "2 2 6\n",
+        "6 5 6\n",
+        "7 6 6\n",
+        "15 4 6\n",
+        "33 2 6\n",
+        "257 4 6\n",
+        "4096 5 6\n",
+        "24573 280 6\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "0\n",
+        "7\n",
+        "8\n",
+        "35\n",
+        "29\n",
+        "505\n",
+        "10329\n",
+        "3445106\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "7d4713658b85b34b75f34996fea828ea5c9b42510f55e1deefab8f0050de0159",
+          "errors": [],
+          "vector_lines": 3
+        }
+      },
+      "shared": {}
+    },
+    "energy_base": {
+      "group": "variants",
+      "source_sha256": "c479e49af49d5b457aca4b2f08ada700b14ab4017377d08fe9fc3683974eedbb",
+      "inputs": [
+        "0 1\n",
+        "1 5\n",
+        "2 5\n",
+        "15 3\n",
+        "16 4\n",
+        "17 2\n",
+        "65 2\n",
+        "512 3\n",
+        "513 3\n",
+        "65535 390\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "31267\n",
+        "118476\n",
+        "228694\n",
+        "112259\n",
+        "473422\n",
+        "762491\n",
+        "762491\n",
+        "396341\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "2a84e8034c5785bf04f8f0d4df3734b052e7dac0bcca96aa311da6c2ae7b3271",
+          "errors": [],
+          "vector_lines": 46
+        }
+      },
+      "shared": {}
+    },
+    "energy_index": {
+      "group": "variants",
+      "source_sha256": "33a3a6c4f7992322f3b03f371ca7efbf77f4555cb4bc6877e36db737de6b8277",
+      "inputs": [
+        "0 1\n",
+        "1 5\n",
+        "2 5\n",
+        "15 3\n",
+        "16 4\n",
+        "17 2\n",
+        "65 2\n",
+        "512 3\n",
+        "513 3\n",
+        "65535 390\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "31267\n",
+        "118476\n",
+        "228694\n",
+        "112259\n",
+        "473422\n",
+        "762491\n",
+        "762491\n",
+        "396341\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "2a84e8034c5785bf04f8f0d4df3734b052e7dac0bcca96aa311da6c2ae7b3271",
+          "errors": [],
+          "vector_lines": 46
+        }
+      },
+      "shared": {}
+    },
+    "energy_next": {
+      "group": "variants",
+      "source_sha256": "a0f8cd8540748efc4a16287738a08fe2bd78244c7c494c4f59b3f0620249c215",
+      "inputs": [
+        "0 1\n",
+        "1 5\n",
+        "2 5\n",
+        "15 3\n",
+        "16 4\n",
+        "17 2\n",
+        "65 2\n",
+        "512 3\n",
+        "513 3\n",
+        "65535 390\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "31267\n",
+        "118476\n",
+        "228694\n",
+        "112259\n",
+        "473422\n",
+        "762491\n",
+        "762491\n",
+        "396341\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "2a84e8034c5785bf04f8f0d4df3734b052e7dac0bcca96aa311da6c2ae7b3271",
+          "errors": [],
+          "vector_lines": 46
+        }
+      },
+      "shared": {}
+    },
+    "energy_test": {
+      "group": "variants",
+      "source_sha256": "9dd97cd345d4ac42fa8d33817bedb2b1250832bab2f15bd598548294e0f5693f",
+      "inputs": [
+        "0 1\n",
+        "1 5\n",
+        "2 5\n",
+        "15 3\n",
+        "16 4\n",
+        "17 2\n",
+        "65 2\n",
+        "512 3\n",
+        "513 3\n",
+        "65535 390\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "31267\n",
+        "118476\n",
+        "228694\n",
+        "112259\n",
+        "473422\n",
+        "762491\n",
+        "762491\n",
+        "396341\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "2a84e8034c5785bf04f8f0d4df3734b052e7dac0bcca96aa311da6c2ae7b3271",
+          "errors": [],
+          "vector_lines": 46
+        }
+      },
+      "shared": {}
+    },
+    "energy_flipped": {
+      "group": "variants",
+      "source_sha256": "3c5a85301bd405f441422adac11732491d72b1c0275f8970c1b34c68e9013c0b",
+      "inputs": [
+        "0 1\n",
+        "1 5\n",
+        "2 5\n",
+        "15 3\n",
+        "16 4\n",
+        "17 2\n",
+        "65 2\n",
+        "512 3\n",
+        "513 3\n",
+        "65535 390\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "31267\n",
+        "118476\n",
+        "228694\n",
+        "112259\n",
+        "473422\n",
+        "762491\n",
+        "762491\n",
+        "396341\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "7f3376ff621b450abe36be3fc473fd46cd183fc49ed593bcd7d1311f2b1012e3",
+          "errors": [],
+          "vector_lines": 46
+        }
+      },
+      "shared": {}
+    },
+    "rise_total": {
+      "group": "transfer40",
+      "source_sha256": "253e96a9afbc0ef58b39a2975f40b4eaf113071339a07d7ee26295994e250fe9",
+      "inputs": [
+        "1 1\n",
+        "2 2\n",
+        "7 3\n",
+        "8 1\n",
+        "9 2\n",
+        "31 3\n",
+        "32 1\n",
+        "33 2\n",
+        "513 3\n",
+        "32767 320\n"
+      ],
+      "answers": [
+        "7\n",
+        "763\n",
+        "3663\n",
+        "1885\n",
+        "4362\n",
+        "14163\n",
+        "5135\n",
+        "10435\n",
+        "65277\n",
+        "16159\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "27cc0f02bbdaa510938350c981f4015a02676d6768c02ab7827e8d5ba4daae33",
+          "errors": [],
+          "vector_lines": 33
+        }
+      },
+      "shared": {}
+    },
+    "warm_pixels": {
+      "group": "transfer40",
+      "source_sha256": "ee19d97f2c7cd8c122a1fa7ec58bfadc346f89000eea753da2edcd53c4a0f51d",
+      "inputs": [
+        "0 1\n",
+        "2 2\n",
+        "7 3\n",
+        "8 1\n",
+        "9 2\n",
+        "31 3\n",
+        "32 1\n",
+        "33 2\n",
+        "513 3\n",
+        "16381 610\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "4779\n",
+        "2856\n",
+        "5708\n",
+        "36906\n",
+        "12318\n",
+        "25807\n",
+        "586590\n",
+        "703970\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "69258cca754e3109f44162a2c7d11c4393188c95c8805593a922e3b01066a4e6",
+          "errors": [],
+          "vector_lines": 40
+        }
+      },
+      "shared": {}
+    },
+    "ticket_hist": {
+      "group": "transfer40",
+      "source_sha256": "9813159530efc33f3e2332a93ffccb5e9464894bbc0c8f561084b3d19f1fbd4b",
+      "inputs": [
+        "0 1 0\n",
+        "2 2 7\n",
+        "7 3 3\n",
+        "8 1 5\n",
+        "9 2 1\n",
+        "31 3 6\n",
+        "32 1 7\n",
+        "33 2 4\n",
+        "513 3 2\n",
+        "8191 160 7\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "4\n664192\n",
+        "15\n697707\n",
+        "8\n281678\n",
+        "8\n687853\n",
+        "90\n282982\n",
+        "35\n316068\n",
+        "43\n784236\n",
+        "499\n130291\n",
+        "1405040\n184537\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "163742f7a67355c2289006b315792379bf68aaa8b6c57edfffa13f055969afdc",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "partial_picks": {
+      "group": "transfer40",
+      "source_sha256": "d747a5fb5d71c24bd3ad1209c025adfa3660a3925b9306cbd851b9c37d039087",
+      "inputs": [
+        "0 1\n",
+        "2 2\n",
+        "7 3\n",
+        "8 1\n",
+        "9 2\n",
+        "31 3\n",
+        "32 1\n",
+        "33 2\n",
+        "513 3\n",
+        "16379 120\n"
+      ],
+      "answers": [
+        "0\n",
+        "-354\n",
+        "165\n",
+        "432\n",
+        "1284\n",
+        "25125\n",
+        "8748\n",
+        "18480\n",
+        "456042\n",
+        "772201\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d0a104345a2275f1b522d699fb3c826db42e07d729a945eae591bbb68cbf40b5",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "reverse_lag": {
+      "group": "transfer40",
+      "source_sha256": "3fe882d0f897a6f887aeed31c8c550cc29d069773a5793a2efa55ecc395a3d7e",
+      "inputs": [
+        "0 1 1\n",
+        "2 2 3\n",
+        "7 3 1\n",
+        "8 1 7\n",
+        "9 2 8\n",
+        "31 3 9\n",
+        "32 1 31\n",
+        "33 2 32\n",
+        "513 3 33\n",
+        "32765 290 63\n"
+      ],
+      "answers": [
+        "0\n",
+        "-16179\n",
+        "426026\n",
+        "528267\n",
+        "-799424\n",
+        "178718\n",
+        "954859\n",
+        "-111674\n",
+        "991143\n",
+        "256700\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6003982aab4e8a53c82d619fe4e3f11824541bba5ddc6091833a22202f7b9414",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "outlier_map": {
+      "group": "transfer40",
+      "source_sha256": "43fbaa9943113600b76bd848c22b00f289ad13cd23206cfe504bd720e91f5a30",
+      "inputs": [
+        "0 1 -1\n",
+        "2 2 0\n",
+        "7 3 6\n",
+        "8 1 7\n",
+        "9 2 8\n",
+        "31 3 30\n",
+        "32 1 31\n",
+        "33 2 32\n",
+        "513 3 512\n",
+        "16383 420 8207\n"
+      ],
+      "answers": [
+        "0\n",
+        "8049\n",
+        "-87997\n",
+        "-508430\n",
+        "-968104\n",
+        "-996061\n",
+        "-542740\n",
+        "-139246\n",
+        "-415595\n",
+        "-615636\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "71728afc96b9e9ad775f38c5d82bfb994a83d5d342988a407678042d32bf91dd",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "row_prefix": {
+      "group": "transfer40",
+      "source_sha256": "39c8bd90678d59c1be7e5c986c9a41649d6eec93f76eaed5dc5b743a4330356e",
+      "inputs": [
+        "0 1 0\n",
+        "2 2 7\n",
+        "7 3 3\n",
+        "8 1 5\n",
+        "9 2 1\n",
+        "31 3 6\n",
+        "32 1 7\n",
+        "33 2 4\n",
+        "513 3 2\n",
+        "8192 420 7\n"
+      ],
+      "answers": [
+        "0\n",
+        "1\n",
+        "54\n",
+        "20\n",
+        "22\n",
+        "342\n",
+        "90\n",
+        "184\n",
+        "3759\n",
+        "425497\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "e502a98cc9907a947c41117602680af81d1dde0885e7e366200b612bfa29ec43",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "guarded_run": {
+      "group": "transfer40",
+      "source_sha256": "7b795b57dfaf7d0203f0576240639ddeee1e93fdb184bf5dd060b83c34ec22e1",
+      "inputs": [
+        "0 1\n",
+        "2 2\n",
+        "7 3\n",
+        "8 1\n",
+        "9 2\n",
+        "31 3\n",
+        "32 1\n",
+        "33 2\n",
+        "513 3\n",
+        "32767 360\n"
+      ],
+      "answers": [
+        "1\n",
+        "993\n",
+        "725788\n",
+        "954336\n",
+        "569274\n",
+        "47705\n",
+        "935899\n",
+        "473679\n",
+        "865185\n",
+        "379929\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "4ee2aa9a97d76b2eabb25ec01196508bf921f8f51997a7514660f4aadee55a3b",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "pair_best": {
+      "group": "transfer40",
+      "source_sha256": "853606d7e6f8f72062335c8b0b72ac61414d76f482c05db3f31dfe8781e30d90",
+      "inputs": [
+        "0 1\n",
+        "2 2\n",
+        "7 3\n",
+        "8 1\n",
+        "9 2\n",
+        "31 3\n",
+        "32 1\n",
+        "33 2\n",
+        "513 3\n",
+        "32765 490\n"
+      ],
+      "answers": [
+        "-33001\n",
+        "63568\n",
+        "95352\n",
+        "31784\n",
+        "63568\n",
+        "95352\n",
+        "31784\n",
+        "63568\n",
+        "97425\n",
+        "934265\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "39ec0c8c7d52d4a4a8006553307bee6ff73e47e99b3b1870951b68f111eb5aa6",
+          "errors": [],
+          "vector_lines": 54
+        }
+      },
+      "shared": {}
+    },
+    "pair_stream": {
+      "group": "transfer40",
+      "source_sha256": "68be80a67887a9fcb57127072806538a2647d26911642cd8ad37b32af21ea880",
+      "inputs": [
+        "0 1\n",
+        "2 2\n",
+        "7 3\n",
+        "8 1\n",
+        "9 2\n",
+        "31 3\n",
+        "32 1\n",
+        "33 2\n",
+        "513 3\n",
+        "32763 480\n"
+      ],
+      "answers": [
+        "19\n",
+        "333\n",
+        "4623\n",
+        "1271\n",
+        "4445\n",
+        "23463\n",
+        "5039\n",
+        "17633\n",
+        "29762\n",
+        "4097\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "b5f7efd8b614d56663df8f9841ee26e2873903c22dfe2184b1321b6db9d3ac83",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "positive_edges": {
+      "group": "fresh40",
+      "source_sha256": "8b8682cbcd8e667ea408af63a8a510388caee0a9376e7c95069c2ecee815e839",
+      "inputs": [
+        "0 1\n",
+        "1 2\n",
+        "2 3\n",
+        "7 4\n",
+        "8 1\n",
+        "31 2\n",
+        "32 3\n",
+        "33 4\n",
+        "513 1\n",
+        "16383 900\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "0\n",
+        "1817\n",
+        "801\n",
+        "5042\n",
+        "8030\n",
+        "10340\n",
+        "5842\n",
+        "5396\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "1f4fa607412b5a890bfc36ba810e2cd907ba0519288e0341afa2e3b73dc4623e",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "clipped_counts": {
+      "group": "fresh40",
+      "source_sha256": "3fc895ab310473e76dc2fc307709da621e15e2281d9f09a4df8959a7203ede35",
+      "inputs": [
+        "0 1\n",
+        "1 2\n",
+        "2 3\n",
+        "7 4\n",
+        "8 1\n",
+        "31 2\n",
+        "32 3\n",
+        "33 4\n",
+        "513 1\n",
+        "8192 480\n"
+      ],
+      "answers": [
+        "0\n",
+        "7\n",
+        "15\n",
+        "55\n",
+        "20\n",
+        "99\n",
+        "151\n",
+        "203\n",
+        "762\n",
+        "5915485\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "87bb3a47a8c8a49c4310ad29250b4f91852c96bed667c5f6ba0da95971d41482",
+          "errors": [],
+          "vector_lines": 31
+        }
+      },
+      "shared": {}
+    },
+    "periodic_steps": {
+      "group": "fresh40",
+      "source_sha256": "20709802791f32ed28056da02e79d6c9cba41c76f7cb927e2fd4e163231fb040",
+      "inputs": [
+        "0 1 1\n",
+        "1 2 2\n",
+        "2 3 1\n",
+        "7 4 2\n",
+        "8 1 7\n",
+        "31 2 8\n",
+        "32 3 31\n",
+        "33 4 32\n",
+        "513 1 63\n",
+        "16382 1060 31\n"
+      ],
+      "answers": [
+        "171\n",
+        "2924\n",
+        "49739\n",
+        "927791\n",
+        "381965\n",
+        "984420\n",
+        "553176\n",
+        "405229\n",
+        "769452\n",
+        "264069\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "55f8353b5a3a3970b0c7288bf53cc4420e9dd2fbb153d95cd07b9d0f09b03ee9",
+          "errors": [],
+          "vector_lines": 30
+        }
+      },
+      "shared": {}
+    },
+    "catalog_compare": {
+      "group": "fresh40",
+      "source_sha256": "58bff46110517c52dda6c61385e30d9fab01d7ba1870b42aac5697d3b905b6ad",
+      "inputs": [
+        "0 1 5\n",
+        "1 2 4\n",
+        "2 3 1\n",
+        "7 4 2\n",
+        "8 1 3\n",
+        "31 2 5\n",
+        "32 3 4\n",
+        "33 4 0\n",
+        "513 1 5\n",
+        "8191 720 5\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "1\n4\n",
+        "5\n5\n",
+        "23\n50\n",
+        "5\n18\n",
+        "33\n225\n",
+        "62\n302\n",
+        "132\n0\n",
+        "278\n1860\n",
+        "3087623\n20968218\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a0cd200cdde34f66243890433d45d966246fe65a721a13e5544d65a0caa4bdc0",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "pair_floor": {
+      "group": "fresh40",
+      "source_sha256": "0fe3ca9907d75416618d8d556c15ba761ddd2efcf144ef4f933c3ea655cf39cb",
+      "inputs": [
+        "0 1\n",
+        "1 2\n",
+        "2 3\n",
+        "7 4\n",
+        "8 1\n",
+        "31 2\n",
+        "32 3\n",
+        "33 4\n",
+        "513 1\n",
+        "32765 880\n"
+      ],
+      "answers": [
+        "20000\n",
+        "40000\n",
+        "-12525\n",
+        "-30252\n",
+        "-7895\n",
+        "-15458\n",
+        "-23021\n",
+        "-30252\n",
+        "-7905\n",
+        "-6966960\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "2382e96c942a0b72a33faadb98ab4681cbf68047869d06baa9b9557a5e02e8c2",
+          "errors": [],
+          "vector_lines": 49
+        }
+      },
+      "shared": {}
+    },
+    "jump_queue": {
+      "group": "flowtests",
+      "source_sha256": "6b602aad0069b44036fd83356d1b4168b524058af51ea785035d6219c9079a73",
+      "inputs": [
+        "1 1\n",
+        "2 2\n",
+        "3 3\n",
+        "5 4\n",
+        "7 5\n",
+        "8 1\n",
+        "13 2\n",
+        "31 3\n",
+        "257 4\n",
+        "16381 145\n"
+      ],
+      "answers": [
+        "0\n",
+        "2\n",
+        "7\n",
+        "25\n",
+        "50\n",
+        "11\n",
+        "54\n",
+        "227\n",
+        "4102\n",
+        "871280\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d525d92089b85fcd12f46a1e1aed3238ea054cdca4d6b39d5011306d5009f2c4",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "hot_buckets": {
+      "group": "flowtests",
+      "source_sha256": "2dd5de7a6802dc109ab8ea165baef3bc7d1fa9ecf5098f8a0fa6a06570563c40",
+      "inputs": [
+        "0 1 1\n",
+        "2 2 2\n",
+        "3 3 7\n",
+        "5 4 9\n",
+        "7 5 16\n",
+        "8 1 4\n",
+        "13 2 64\n",
+        "31 3 511\n",
+        "257 4 1024\n",
+        "8191 325 47\n"
+      ],
+      "answers": [
+        "0\n0\n0\n",
+        "2\n450\n29\n",
+        "5\n861\n21\n",
+        "14\n2043\n18\n",
+        "25\n3574\n11\n",
+        "5\n853\n19\n",
+        "4\n2115\n24\n",
+        "11\n7122\n0\n",
+        "479\n101411\n35\n",
+        "2374259\n287582608\n25\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "152cba83d502b4459fd98f3bac9cbb80b649158e9364e6b91be21ae1a34064ba",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "cold_stop": {
+      "group": "flowtests",
+      "source_sha256": "db1ac6a3fe7ac361c2f950320a15d4c85dbcdaddd622200595e2ac3e78c75abc",
+      "inputs": [
+        "0 1 -1\n",
+        "2 2 0\n",
+        "3 3 1\n",
+        "5 4 4\n",
+        "7 5 6\n",
+        "8 1 11\n",
+        "13 2 12\n",
+        "31 3 5\n",
+        "257 4 8\n",
+        "32767 210 7\n"
+      ],
+      "answers": [
+        "0\n",
+        "0\n",
+        "2\n",
+        "20\n",
+        "51\n",
+        "33\n",
+        "126\n",
+        "91\n",
+        "2512\n",
+        "11262304\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 safe skip=none",
+          "ir_sha256": "47a2d310baf4ad8b1787607fa26ba9569fad97be99a75436a27c5c7be6db8122",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "run_roll": {
+      "group": "flowtests",
+      "source_sha256": "98ae204c5da1bb9aca163b019dfcac65978a7dae1a5665c77c41c915493b72fa",
+      "inputs": [
+        "0 1\n",
+        "2 2\n",
+        "3 3\n",
+        "5 4\n",
+        "7 5\n",
+        "8 1\n",
+        "13 2\n",
+        "31 3\n",
+        "257 4\n",
+        "16381 230\n"
+      ],
+      "answers": [
+        "0\n",
+        "432\n",
+        "866\n",
+        "2059\n",
+        "3892\n",
+        "870\n",
+        "2620\n",
+        "9984\n",
+        "112889\n",
+        "426459108\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "6e479b07811a825fbec7109e47b11fb970bbb8daa5fcae9e24dcfe55ed26eeb5",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "trimmed_min": {
+      "group": "flowtests",
+      "source_sha256": "09201cfef10b5072f0a048f6127e2ebc2a9afead2d809979e53debd59d377db5",
+      "inputs": [
+        "0 1\n",
+        "2 2\n",
+        "3 3\n",
+        "5 4\n",
+        "7 5\n",
+        "8 1\n",
+        "13 2\n",
+        "31 3\n",
+        "257 4\n",
+        "8191 520\n"
+      ],
+      "answers": [
+        "0\n",
+        "820\n",
+        "1583\n",
+        "1082\n",
+        "2545\n",
+        "677\n",
+        "2093\n",
+        "9017\n",
+        "96422\n",
+        "398077550\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "0ac2d363c5d96a625ce04800a19aaab961d97f162f9bfd941f6555fee4b1ed68",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "ragged_sum": {
+      "group": "flowtests",
+      "source_sha256": "e016af9ff85917e14e44a7fae42d605f263b3db3336bcde3dbb533718c25c46f",
+      "inputs": [
+        "0 1\n",
+        "2 2\n",
+        "3 3\n",
+        "5 4\n",
+        "7 5\n",
+        "8 1\n",
+        "13 2\n",
+        "31 3\n",
+        "257 4\n",
+        "16381 230\n"
+      ],
+      "answers": [
+        "0\n",
+        "457\n",
+        "4577\n",
+        "8146\n",
+        "14881\n",
+        "1764\n",
+        "6757\n",
+        "40961\n",
+        "393941\n",
+        "738530\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 safe skip=none",
+          "ir_sha256": "97360fed7b3afe7961db14265a9c9f96928ca0a1ee1f5d1515fcef9f91c28126",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "tap_mix": {
+      "group": "flowtests",
+      "source_sha256": "164e325aefae5f696e12b3fe5bfc8b0f62b1d100c3f9a4f8eb6cd1854cf8c819",
+      "inputs": [
+        "0 1\n",
+        "1 2\n",
+        "2 3\n",
+        "3 4\n",
+        "4 5\n",
+        "7 1\n",
+        "8 2\n",
+        "16 3\n",
+        "23 4\n",
+        "13 6200000\n"
+      ],
+      "answers": [
+        "319\n",
+        "5366\n",
+        "29691\n",
+        "-94652\n",
+        "-9369\n",
+        "-570\n",
+        "-18196\n",
+        "-551\n",
+        "99005\n",
+        "98657\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "a19467e5865fb9e19e582bfc586e0001bc4cb4e79d3503703d701c16f4cb704e",
+          "errors": [],
+          "vector_lines": 36
+        }
+      },
+      "shared": {}
+    },
+    "pop_runs": {
+      "group": "flowtests",
+      "source_sha256": "b50d5ab3e29b6f6ac12ccd44985528fc0f3c35094211a1d6afdc5abe549622e9",
+      "inputs": [
+        "0 1\n",
+        "2 2\n",
+        "3 3\n",
+        "5 4\n",
+        "7 5\n",
+        "8 1\n",
+        "13 2\n",
+        "31 3\n",
+        "257 4\n",
+        "32767 155\n"
+      ],
+      "answers": [
+        "0\n",
+        "5\n",
+        "14\n",
+        "43\n",
+        "98\n",
+        "12\n",
+        "58\n",
+        "359\n",
+        "5843\n",
+        "32169752\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "76ddcde6fe271b95e4d234730907d1f9df604c732ad6d2e88088434f88f33049",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "merge_limits": {
+      "group": "b04",
+      "source_sha256": "8db95dd500ed7dcd355e848e9596383900ab044487b413f31700307f5b89d591",
+      "inputs": [
+        "0 0 1 0\n",
+        "0 8 2 5\n",
+        "9 0 1 -10\n",
+        "1 1 17 0\n",
+        "6 3 2 -5\n",
+        "45 718 5 33\n",
+        "2049 4000 3 -300000\n",
+        "4001 2021 5 300000\n",
+        "317 57 3 17\n",
+        "32765 32767 101 7\n"
+      ],
+      "answers": [
+        "0\n",
+        "640840\n",
+        "785665\n",
+        "48216\n",
+        "-168016\n",
+        "746424\n",
+        "-363557\n",
+        "397224\n",
+        "530999\n",
+        "677358\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 safe skip=none",
+          "ir_sha256": "1b2c97145ed4b4d608364ce2ac1e65a55e34821283fb7fa8318cefdcd99552d3",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "merge_tails": {
+      "group": "b04",
+      "source_sha256": "7ac7f0481f694819559078e731ca4d8d854f5d9b678c42349400be8c578f2d5a",
+      "inputs": [
+        "0 0 1 0\n",
+        "0 8 2 5\n",
+        "9 0 1 -10\n",
+        "1 1 17 0\n",
+        "6 3 2 -5\n",
+        "45 718 5 33\n",
+        "2049 4000 3 -300000\n",
+        "4001 2021 5 300000\n",
+        "317 57 3 17\n",
+        "32765 32767 101 7\n"
+      ],
+      "answers": [
+        "0\n",
+        "640840\n",
+        "785665\n",
+        "48216\n",
+        "-168016\n",
+        "746424\n",
+        "-363557\n",
+        "397224\n",
+        "530999\n",
+        "677358\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "d199a79c4040242e9a144ee251cc465a41b0a71e780a02df72407a20b29541c5",
+          "errors": [],
+          "vector_lines": 10
+        }
+      },
+      "shared": {}
+    },
+    "merge_reverse": {
+      "group": "b04",
+      "source_sha256": "5492591f818279713fad6cec84668c164855ba276faa58e93f29e7f44fa6f356",
+      "inputs": [
+        "0 0 1 0\n",
+        "0 8 2 5\n",
+        "9 0 1 -10\n",
+        "1 1 17 0\n",
+        "6 3 2 -5\n",
+        "45 718 5 33\n",
+        "2049 4000 3 -300000\n",
+        "4001 2021 5 300000\n",
+        "317 57 3 17\n",
+        "32765 32767 101 7\n"
+      ],
+      "answers": [
+        "0\n",
+        "640840\n",
+        "785665\n",
+        "48216\n",
+        "-168016\n",
+        "746424\n",
+        "-363557\n",
+        "397224\n",
+        "530999\n",
+        "677358\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 safe skip=none",
+          "ir_sha256": "b4a6c247c29cb23d4b50d089311f9cba30c1ded0fa6ef12c5ebeb351e2bd3b5d",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "merge_nested": {
+      "group": "b04",
+      "source_sha256": "c637479a1e3b0d9ff02f996c684e8c7a3a9a8ebe978112911a0cc9b0fbce5331",
+      "inputs": [
+        "0 0 1 0\n",
+        "0 8 2 5\n",
+        "9 0 1 -10\n",
+        "1 1 17 0\n",
+        "6 3 2 -5\n",
+        "45 718 5 33\n",
+        "2049 4000 3 -300000\n",
+        "4001 2021 5 300000\n",
+        "317 57 3 17\n",
+        "32765 32767 101 7\n"
+      ],
+      "answers": [
+        "0\n",
+        "640840\n",
+        "785665\n",
+        "48216\n",
+        "-168016\n",
+        "746424\n",
+        "-363557\n",
+        "397224\n",
+        "530999\n",
+        "677358\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 safe skip=none",
+          "ir_sha256": "9282829ef3cfca62ec764844b1fa089e08953ed6d04501bd3a234368fdb2bf5c",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "cut_inner": {
+      "group": "b04",
+      "source_sha256": "e4913ccf58d19cc896e1ccfdc7ef2dd88d9eef7633f50a735868bbbe45981bbb",
+      "inputs": [
+        "0 1 0\n",
+        "1 2 32\n",
+        "7 3 0\n",
+        "8 3 1\n",
+        "11 7 31\n",
+        "19 13 11\n",
+        "513 5 0\n",
+        "4096 10 29\n",
+        "8192 13 2\n",
+        "32765 220 14\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "-91\n10\n",
+        "-79\n10\n",
+        "0\n0\n",
+        "282\n70\n",
+        "-10151\n1028\n",
+        "37540\n2500\n",
+        "-295211\n38579\n",
+        "10660572\n2052580\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "389af54032f2626a423345ac4a686a97e119bf4e748ff1303f72f4419ee28c49",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "cut_outer": {
+      "group": "b04",
+      "source_sha256": "4328cc03cf1290ffda6655b40a6dbaeb32d992d8aa547806b3b5d96bc98abfd0",
+      "inputs": [
+        "0 1 0\n",
+        "1 2 32\n",
+        "7 3 0\n",
+        "8 3 1\n",
+        "11 7 31\n",
+        "19 13 11\n",
+        "513 5 0\n",
+        "4096 10 29\n",
+        "8192 13 2\n",
+        "32765 220 14\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "-91\n10\n",
+        "-79\n10\n",
+        "0\n0\n",
+        "282\n70\n",
+        "-10151\n1028\n",
+        "37540\n2500\n",
+        "-295211\n38579\n",
+        "10660572\n2052580\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "42e917e58723255dcb8da6f1d00392f5ebc2ffdb4df20de14d586447a27fbc29",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "cut_order": {
+      "group": "b04",
+      "source_sha256": "e02abd8502c5139d7405412eaf3522a398d3470baa17acd1648425fdac32b87b",
+      "inputs": [
+        "0 1 0\n",
+        "1 2 32\n",
+        "7 3 0\n",
+        "8 3 1\n",
+        "11 7 31\n",
+        "19 13 11\n",
+        "513 5 0\n",
+        "4096 10 29\n",
+        "8192 13 2\n",
+        "32765 220 14\n"
+      ],
+      "answers": [
+        "0\n0\n",
+        "0\n0\n",
+        "-91\n10\n",
+        "-79\n10\n",
+        "0\n0\n",
+        "282\n70\n",
+        "-10151\n1028\n",
+        "37540\n2500\n",
+        "-295211\n38579\n",
+        "10660572\n2052580\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 skip=none",
+          "ir_sha256": "08482b2ec609d45f87d40489300981f65c79671a05f00b589453ba41b59153b2",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "rows_end": {
+      "group": "b04",
+      "source_sha256": "0766b872138261487e24f501c507333682d731b9b0ee211c04b5e82453e0b8e6",
+      "inputs": [
+        "0 1 1\n",
+        "1 4 9\n",
+        "3 2 2\n",
+        "7 3 1\n",
+        "21 13 4\n",
+        "127 5 7\n",
+        "257 6 2\n",
+        "4096 2 5\n",
+        "16384 2 8\n",
+        "16381 380 9\n"
+      ],
+      "answers": [
+        "17\n",
+        "-748\n",
+        "-41\n",
+        "17\n",
+        "-18361\n",
+        "-30904\n",
+        "4276\n",
+        "149135\n",
+        "-35622\n",
+        "334489\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 safe skip=none",
+          "ir_sha256": "928e80c6ee61c82b8ccfb8c89243c7679dcbdd4a33766d704d8614bf1ed01982",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "rows_local": {
+      "group": "b04",
+      "source_sha256": "b5389853a3790430dd9883ef4f8f0e03cc3449f718b505cb20293e356132c0e7",
+      "inputs": [
+        "0 1 1\n",
+        "1 4 9\n",
+        "3 2 2\n",
+        "7 3 1\n",
+        "21 13 4\n",
+        "127 5 7\n",
+        "257 6 2\n",
+        "4096 2 5\n",
+        "16384 2 8\n",
+        "16381 380 9\n"
+      ],
+      "answers": [
+        "17\n",
+        "-748\n",
+        "-41\n",
+        "17\n",
+        "-18361\n",
+        "-30904\n",
+        "4276\n",
+        "149135\n",
+        "-35622\n",
+        "334489\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 safe skip=none",
+          "ir_sha256": "88439828ebb9b8984a4226e7864fb361938f8a4991827006f8e82720c8f97638",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    },
+    "rows_reverse": {
+      "group": "b04",
+      "source_sha256": "3cc52baa842a6d6acc5f4f55ab4513db7b90208353f417594960a69c0dfd9c81",
+      "inputs": [
+        "0 1 1\n",
+        "1 4 9\n",
+        "3 2 2\n",
+        "7 3 1\n",
+        "21 13 4\n",
+        "127 5 7\n",
+        "257 6 2\n",
+        "4096 2 5\n",
+        "16384 2 8\n",
+        "16381 380 9\n"
+      ],
+      "answers": [
+        "17\n",
+        "-748\n",
+        "-41\n",
+        "17\n",
+        "-18361\n",
+        "-30904\n",
+        "4276\n",
+        "149135\n",
+        "-35622\n",
+        "334489\n"
+      ],
+      "ubsan_failures": [],
+      "builds": {
+        "fusionTest": {
+          "compiler": "[P6-OPT] lvl=2 safe skip=none",
+          "ir_sha256": "928e80c6ee61c82b8ccfb8c89243c7679dcbdd4a33766d704d8614bf1ed01982",
+          "errors": [],
+          "vector_lines": 0
+        }
+      },
+      "shared": {}
+    }
+  }
+}
