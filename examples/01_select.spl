@@ -1,0 +1,6 @@
+int main0() {
+    int x = read();
+    if (x < 0) { x = 0 - x; }
+    write(x);
+    return 0;
+}

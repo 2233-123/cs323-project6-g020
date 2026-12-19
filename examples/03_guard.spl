@@ -1,0 +1,11 @@
+int main0() {
+    int a[3];
+    a[0] = 4;
+    a[1] = 2;
+    a[2] = 9;
+    int n = read();
+    int i = 0;
+    while (i < n && a[i] > 0) { i = i + 1; }
+    write(i);
+    return 0;
+}

@@ -1,0 +1,17 @@
+int main0() {
+    int a[1024];
+    int n = read();
+    int i = 0;
+    while (i < n) {
+        a[i] = i - 3;
+        i = i + 1;
+    }
+    int sum = 0;
+    i = 0;
+    while (i < n) {
+        if (a[i] > 0) { sum = (sum + a[i]) % 97; }
+        i = i + 1;
+    }
+    write(sum);
+    return 0;
+}
